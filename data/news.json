@@ -1,5 +1,5 @@
 {
-"pulled":"2026-11-29T20:30:25Z",
+"pulled":"2026-11-30T08:21:26Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -11,10 +11,194 @@
 "items":[
 {
 "k":"football",
+"t":"Brazil legend Neymar passes 500 career goals",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+"d":"2026-11-30T08:07:46Z",
+"n":[
+"brazil",
+"neymar",
+"santos"
+]
+},
+{
+"k":"football",
+"t":"Premier League: 10 talking points from the weekend’s action",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/nov/30/premier-league-10-talking-points-from-the-weekend-action",
+"d":"2026-11-30T08:00:33Z",
+"n":[
+"barcola",
+"bradley",
+"brentford",
+"city",
+"daily",
+"emirates",
+"enzo",
+"get",
+"manchester",
+"maresca",
+"top",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Podcast: Weekend debrief - Why McPake is Impossible to ignore and is Scottish football actually improving?",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sounds/play/p0pqk0vs?at_medium=RSS&at_campaign=rss",
+"d":"2026-11-30T08:00:00Z",
+"n":[
+"impossible",
+"josh",
+"mcpake",
+"premiership",
+"scottish",
+"weekend"
+]
+},
+{
+"k":"football",
+"t":"Handball, fury and conspiracies: This was the night VAR hit rock bottom",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/gyokeres-handball-arsenal-var-premier-league-b3093608.html",
+"d":"2026-11-30T07:38:13Z",
+"n":[
+"emirates",
+"gyokeres",
+"handball",
+"lawrence",
+"ostlere",
+"stadium",
+"var"
+]
+},
+{
+"k":"football",
+"t":"In-form McBurnie leading 'surprise package' Hull's rise",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
+"d":"2026-11-30T07:37:15Z",
+"n":[
+"bbc",
+"city",
+"hull",
+"in-form",
+"mcburnie",
+"oli",
+"sport"
+]
+},
+{
+"k":"football",
+"t":"Hassan removes Celtic mentions from social media - gossip",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cmvg2jne58qpo?at_medium=RSS&at_campaign=rss",
+"d":"2026-11-30T07:33:05Z",
+"n":[
+"celtic",
+"dundee",
+"hassan",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Why were Man City denied ‘blatant’ penalty for Viktor Gyokeres handball?",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/gyokeres-handball-penalty-arsenal-man-city-why-b3093538.html",
+"d":"2026-11-30T07:18:14Z",
+"n":[
+"city",
+"gvardiol",
+"gyokeres",
+"josko",
+"man",
+"var",
+"viktor"
+]
+},
+{
+"k":"football",
+"t":"Controversial end to Arsenal v Man City was the Premier League in a nutshell",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/arsenal-man-city-premier-league-result-gyokeres-handball-b3093570.html",
+"d":"2026-11-30T07:15:41Z",
+"n":[
+"arsenal",
+"city",
+"controversial",
+"emirates",
+"man",
+"manchester"
+]
+},
+{
+"k":"football",
+"t":"Papers: Man City rivals want owners forced to sell club",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13618258/manchester-city-transfer-news-premier-league-rivals-want-owners-forced-to-sell-club-over-financial-rule-breaches",
+"d":"2026-11-30T07:00:00Z",
+"n":[
+"city",
+"man",
+"monday",
+"papers"
+]
+},
+{
+"k":"football",
+"t":"Who am I? Plus today's other quizzes",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cmp3vep47pk0o?at_medium=RSS&at_campaign=rss",
+"d":"2026-11-30T06:13:33Z",
+"n":[
+"am",
+"brainteaser",
+"five",
+"plus",
+"test"
+]
+},
+{
+"k":"football",
+"t":"Underdogs Wales aim to take down 'top dogs' Norway",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/c3y0xq4050z5o?at_medium=RSS&at_campaign=rss",
+"d":"2026-11-30T05:19:59Z",
+"n":[
+"cardiff",
+"griffiths",
+"mared",
+"norway",
+"underdogs",
+"wales",
+"world"
+]
+},
+{
+"k":"football",
+"t":"Liverpool left with one regret after spurning derby opportunity in Everton stalemate",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/liverpool-everton-jeremie-frimpong-ronald-araujo-iraola-b3093450.html",
+"d":"2026-11-30T03:17:41Z",
+"n":[
+"araujo",
+"dominik",
+"everton",
+"frimpong",
+"jeremie",
+"liverpool",
+"ronald",
+"szoboszlai"
+]
+},
+{
+"k":"football",
 "t":"Man City release statement on VAR controversy as Arsenal survive ‘blatant’ handball - latest",
 "s":"The Independent",
 "u":"https://www.independent.co.uk/sport/football/arsenal-man-city-penalty-handball-gyokeres-premier-league-b3093543.html",
-"d":"2026-11-29T20:27:39Z",
+"d":"2026-11-30T03:10:56Z",
 "n":[
 "arsenal",
 "city",
@@ -22,6 +206,356 @@
 "man",
 "manchester",
 "var"
+]
+},
+{
+"k":"football",
+"t":"Football Daily",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sounds/play/p0pqk4wf?at_medium=RSS&at_campaign=rss",
+"d":"2026-11-30T01:06:00Z",
+"n":[
+"adam",
+"arsenal",
+"city",
+"crafton",
+"daily",
+"dale",
+"johnson",
+"lars",
+"lloyd",
+"man",
+"rick",
+"sivertsen"
+]
+},
+{
+"k":"football",
+"t":"Did 'brilliant' Maddison mean to score direct from corner?",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/c9zr51lmpj88o?at_medium=RSS&at_campaign=rss",
+"d":"2026-11-30T00:21:19Z",
+"n":[
+"day",
+"did",
+"given",
+"james",
+"maddison",
+"match",
+"shay",
+"sunderland",
+"tottenham"
+]
+},
+{
+"k":"football",
+"t":"Did Gabriel foul Donnarumma on Arsenal equaliser?",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/cqvg2mx322z5o?at_medium=RSS&at_campaign=rss",
+"d":"2026-11-30T00:05:05Z",
+"n":[
+"arsenal",
+"city",
+"day",
+"did",
+"donnarumma",
+"gabriel",
+"gianluigi",
+"given",
+"man",
+"match",
+"shay",
+"var"
+]
+},
+{
+"k":"football",
+"t":"'Clear as day!' - pundits baffled by Gyokeres handball call",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/ck4gnjw29lw8o?at_medium=RSS&at_campaign=rss",
+"d":"2026-11-30T00:05:03Z",
+"n":[
+"arsenal",
+"city",
+"clear",
+"coady",
+"conor",
+"day",
+"gabby",
+"given",
+"gyokeres",
+"logan",
+"man",
+"match",
+"shay",
+"viktor"
+]
+},
+{
+"k":"football",
+"t":"Enzo Fernandez embraces role as Manchester City villain amid Arsenal’s rage",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/enzo-fernandez-arsenal-man-city-goal-b3093493.html",
+"d":"2026-11-29T23:43:46Z",
+"n":[
+"arsenal",
+"city",
+"enzo",
+"fernandez",
+"manchester"
+]
+},
+{
+"k":"football",
+"t":"Has Scotland got another three-team title race on its hands?",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
+"d":"2026-11-29T23:16:23Z",
+"n":[
+"celtic",
+"heart",
+"midlothian",
+"premiership",
+"rangers",
+"scotland",
+"scottish"
+]
+},
+{
+"k":"football",
+"t":"European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
+"d":"2026-11-29T23:09:40Z",
+"n":[
+"atletico",
+"barcelona",
+"como",
+"coruna",
+"dani",
+"deportivo",
+"dortmund",
+"european",
+"flick",
+"hansi",
+"juventus",
+"la",
+"lamine",
+"leverkusen",
+"liga",
+"madrid",
+"napoli",
+"olmo",
+"raphinha",
+"riazor",
+"sassuolo",
+"yamal"
+]
+},
+{
+"k":"football",
+"t":"Bournemouth extend club-record streak to 11 wins with victory at Fulham",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/bournemouth-champions-league-alex-scott-craven-cottage-fulham-b3093490.html",
+"d":"2026-11-29T22:56:17Z",
+"n":[
+"bournemouth",
+"cottage",
+"craven",
+"fulham",
+"justin",
+"kluivert"
+]
+},
+{
+"k":"football",
+"t":"Hearts supporter arrested after Celtic star Yang Hyun Jun alleges racial abuse",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/hearts-celtic-yang-hyun-jun-fan-abuse-b3093498.html",
+"d":"2026-11-29T22:33:08Z",
+"n":[
+"celtic",
+"hearts",
+"hyun",
+"jun",
+"korea",
+"south",
+"tynecastle",
+"yang"
+]
+},
+{
+"k":"football",
+"t":"Liverpool latest: Carra on 'major full-back issues' and poor forwards in derby",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2026-11-29T22:15:00Z",
+"n":[
+"carra",
+"liverpool"
+]
+},
+{
+"k":"football",
+"t":"Gyökeres hands us the perfect finale to a Premier League age of rage classic | Barney Ronay",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-viktor-gyokeres-handball-penalty-premier-league",
+"d":"2026-11-29T21:50:01Z",
+"n":[
+"arsenal",
+"barney",
+"but",
+"city",
+"emirates",
+"entertainmo-ball",
+"gyokeres",
+"humdinger",
+"manchester",
+"real",
+"rolling",
+"ronay"
+]
+},
+{
+"k":"football",
+"t":"Ref Watch: Send your questions in for Dermot after Arsenal-Man City drama!",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
+"d":"2026-11-29T21:50:00Z",
+"n":[
+"arsenal-man",
+"city",
+"dermot",
+"ref",
+"send"
+]
+},
+{
+"k":"football",
+"t":"Man Utd latest: Club needs better defenders, says Nev",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2026-11-29T21:40:00Z",
+"n":[
+"club",
+"man",
+"nev",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"Erling Haaland shares five-word response to Arsenal penalty controversy",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/erling-haaland-aflie-arsenal-man-city-handball-penalty-b3093563.html",
+"d":"2026-11-29T21:36:15Z",
+"n":[
+"anderson",
+"arsenal",
+"city",
+"elliot",
+"erling",
+"grealish",
+"gyokeres",
+"haaland",
+"jack",
+"viktor"
+]
+},
+{
+"k":"football",
+"t":"Who has made Troy's Premier League team of the week?",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=RSS&at_campaign=rss",
+"d":"2026-11-29T21:32:07Z",
+"n":[
+"deeney",
+"do",
+"troy"
+]
+},
+{
+"k":"football",
+"t":"Did Jurrien Timber escape a red card for pulling Jeremy Doku’s hair?",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/jurrien-timber-jeremy-doku-hair-arsenal-man-city-b3093505.html",
+"d":"2026-11-29T21:30:40Z",
+"n":[
+"did",
+"doku",
+"jeremy",
+"jurrien",
+"officials",
+"timber"
+]
+},
+{
+"k":"football",
+"t":"Watch highlights as Hearts beat Celtic in Scottish Premiership",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/videos/cmrlg2n5egpxo?at_medium=RSS&at_campaign=rss",
+"d":"2026-11-29T21:20:47Z",
+"n":[
+"celtic",
+"heart",
+"hearts",
+"midlothian",
+"premiership",
+"rangers",
+"scottish"
+]
+},
+{
+"k":"football",
+"t":"Richarlison on Man Utd's radar for January - Monday's gossip",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+"d":"2026-11-29T21:16:24Z",
+"n":[
+"alejandro",
+"aston",
+"chelsea",
+"garnacho",
+"joshua",
+"man",
+"manchester",
+"monday",
+"richarlison",
+"serie",
+"united",
+"utd",
+"villa",
+"zirkzee"
+]
+},
+{
+"k":"football",
+"t":"Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+"d":"2026-11-29T20:44:18Z",
+"n":[
+"arsenal",
+"blatant",
+"city",
+"foul",
+"hair",
+"man",
+"manchester"
+]
+},
+{
+"k":"football",
+"t":"Arsenal not at their best - but do they have realistic title rivals?",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
+"d":"2026-11-29T20:30:23Z",
+"n":[
+"arsenal",
+"bbc",
+"city",
+"manchester",
+"sport"
 ]
 },
 {
@@ -55,54 +589,6 @@
 "madrid",
 "raphinha",
 "real"
-]
-},
-{
-"k":"football",
-"t":"Erling Haaland shares five-word response to Arsenal penalty controversy",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/erling-haaland-aflie-arsenal-man-city-handball-penalty-b3093563.html",
-"d":"2026-11-29T20:12:09Z",
-"n":[
-"anderson",
-"arsenal",
-"city",
-"elliot",
-"erling",
-"grealish",
-"gyokeres",
-"haaland",
-"jack",
-"viktor"
-]
-},
-{
-"k":"football",
-"t":"Man Utd latest: Keane questions if players are 'up for the fight'",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2026-11-29T20:05:00Z",
-"n":[
-"keane",
-"man",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Hated by Arsenal, adored by Maresca: Enzo Fernandez embraces villain role at enraged Emirates",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/enzo-fernandez-arsenal-man-city-goal-b3093493.html",
-"d":"2026-11-29T20:04:56Z",
-"n":[
-"arsenal",
-"city",
-"emirates",
-"enzo",
-"fernandez",
-"hated",
-"manchester",
-"maresca"
 ]
 },
 {
@@ -219,22 +705,6 @@
 },
 {
 "k":"football",
-"t":"Why were Man City denied ‘blatant’ penalty for Viktor Gyokeres handball?",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/gyokeres-handball-penalty-arsenal-man-city-why-b3093538.html",
-"d":"2026-11-29T19:53:27Z",
-"n":[
-"city",
-"gvardiol",
-"gyokeres",
-"josko",
-"man",
-"var",
-"viktor"
-]
-},
-{
-"k":"football",
 "t":"'We made life very difficult for ourselves' - Arteta",
 "s":"BBC Sport",
 "u":"https://www.bbc.co.uk/sport/football/videos/cmd71yq0e71qo?at_medium=RSS&at_campaign=rss",
@@ -286,16 +756,15 @@
 },
 {
 "k":"football",
-"t":"Man City latest: 'Very difficult' to speak about referee in Arsenal draw - Maresca",
+"t":"Man City latest: Club to demand 'full explanation' over refereeing calls in Arsenal draw",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
 "d":"2026-11-29T19:15:00Z",
 "n":[
 "arsenal",
 "city",
-"man",
-"maresca",
-"very"
+"club",
+"man"
 ]
 },
 {
@@ -313,7 +782,7 @@
 },
 {
 "k":"football",
-"t":"Liverpool remain in transition as Maddison's magic helping Spurs revival",
+"t":"Liverpool remain in transition as Maddison's magic helps Spurs revival",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/news/11095/13618057/liverpool-remain-in-transition-as-magic-james-maddison-keeps-spurs-moving-upwards-premier-league-hits-and-misses",
 "d":"2026-11-29T19:00:00Z",
@@ -483,64 +952,6 @@
 },
 {
 "k":"football",
-"t":"When is a hair pull not a hair pull? Why Timber didn't see red for Arsenal",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
-"d":"2026-11-29T17:52:23Z",
-"n":[
-"arsenal",
-"city",
-"doku",
-"jeremy",
-"jurrien",
-"manchester",
-"timber"
-]
-},
-{
-"k":"football",
-"t":"Did Jurrien Timber escape a red card for pulling Jeremy Doku’s hair?",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/jurrien-timber-jeremy-doku-hair-arsenal-man-city-b3093505.html",
-"d":"2026-11-29T17:48:31Z",
-"n":[
-"did",
-"doku",
-"jeremy",
-"jurrien",
-"officials",
-"timber"
-]
-},
-{
-"k":"football",
-"t":"European football: Raphinha scores hat-trick as five-star Barcelona thrash Deportivo",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
-"d":"2026-11-29T17:42:42Z",
-"n":[
-"atletico",
-"barcelona",
-"coruna",
-"dani",
-"deportivo",
-"european",
-"flick",
-"hansi",
-"la",
-"lamine",
-"liga",
-"madrid",
-"napoli",
-"olmo",
-"raphinha",
-"riazor",
-"sassuolo",
-"yamal"
-]
-},
-{
-"k":"football",
 "t":"Wasteful, ill-disciplined Sunderland are own worst enemies",
 "s":"BBC Sport",
 "u":"https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=RSS&at_campaign=rss",
@@ -549,23 +960,6 @@
 "england",
 "sunderland",
 "wasteful"
-]
-},
-{
-"k":"football",
-"t":"Hearts supporter arrested after Celtic star Yang Hyun Jun alleges racial abuse",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/hearts-celtic-yang-hyun-jun-fan-abuse-b3093498.html",
-"d":"2026-11-29T17:31:46Z",
-"n":[
-"celtic",
-"hearts",
-"hyun",
-"jun",
-"korea",
-"south",
-"tynecastle",
-"yang"
 ]
 },
 {
@@ -942,23 +1336,6 @@
 "england",
 "everton",
 "kiernan"
-]
-},
-{
-"k":"football",
-"t":"Liverpool left with one regret after spurning derby opportunity in Everton stalemate",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/liverpool-everton-jeremie-frimpong-ronald-araujo-iraola-b3093450.html",
-"d":"2026-11-29T15:35:13Z",
-"n":[
-"araujo",
-"dominik",
-"everton",
-"frimpong",
-"jeremie",
-"liverpool",
-"ronald",
-"szoboszlai"
 ]
 },
 {
@@ -1591,17 +1968,14 @@
 },
 {
 "k":"football",
-"t":"Bellingham sent off as Alaves beat Real Madrid, Kimmich dismissed in Bayern draw",
+"t":"Raphinha hat-trick as Barcelona thrash Deportivo",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
 "d":"2026-11-28T21:59:00Z",
 "n":[
-"alaves",
-"bayern",
-"bellingham",
-"kimmich",
-"madrid",
-"real"
+"barcelona",
+"deportivo",
+"raphinha"
 ]
 },
 {
@@ -3510,18 +3884,6 @@
 "fernandes",
 "manchester",
 "united"
-]
-},
-{
-"k":"football",
-"t":"Liverpool latest: Iraola gives injury update on trio ahead of Merseyside derby",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2026-11-27T14:15:00Z",
-"n":[
-"iraola",
-"liverpool",
-"merseyside"
 ]
 },
 {
@@ -6098,382 +6460,6 @@
 "glasner",
 "nottingham",
 "oliver"
-]
-},
-{
-"k":"football",
-"t":"John Motson’s legendary voice resurrected by AI for EA FC 27",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/news/john-motson-voice-ai-ea-fc-b3091506.html",
-"d":"2026-11-25T18:12:06Z",
-"n":[
-"ai",
-"ea",
-"fc",
-"john",
-"motson",
-"sports"
-]
-},
-{
-"k":"football",
-"t":"Liverpool pushing to extend lead at Club Brugge LIVE!",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/club-brugge-vs-liverpool/live/577679",
-"d":"2026-11-25T17:58:00Z",
-"n":[
-"brugge",
-"club",
-"live",
-"liverpool"
-]
-},
-{
-"k":"football",
-"t":"Man Utd come from behind to lead Sporting after FREAK Fernandes goal LIVE!",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/sporting-lisbon-vs-manchester-united/live/577686",
-"d":"2026-11-25T17:51:00Z",
-"n":[
-"fernandes",
-"freak",
-"live",
-"man",
-"sporting",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Peter Storey obituary",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/nov/25/peter-storey-obituary",
-"d":"2026-11-25T17:40:02Z",
-"n":[
-"arsenal",
-"division",
-"england",
-"fa",
-"peter",
-"storey"
-]
-},
-{
-"k":"football",
-"t":"'Justice for sport' - Afcon reaction as Senegal reinstated as winners",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/c6vg2e32e7vno?at_medium=RSS&at_campaign=rss",
-"d":"2026-11-25T17:32:30Z",
-"n":[
-"afcon",
-"africans",
-"justice",
-"morocco",
-"players",
-"senegal",
-"west"
-]
-},
-{
-"k":"football",
-"t":"Wirtz unlocking Isak, plus a signing of the season contender",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13616467/florian-wirtz-helping-to-unlock-alexander-isak-at-liverpool-as-antonio-silva-shines-for-bournemouth-the-radar",
-"d":"2026-11-25T17:18:00Z",
-"n":[
-"isak",
-"wirtz"
-]
-},
-{
-"k":"football",
-"t":"Alejandro Garnacho and the curious case of Aston Villa’s outcast loanees | Ben Fisher",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/nov/25/alejandro-garnacho-aston-villa-loanees-unai-emery",
-"d":"2026-11-25T17:00:31Z",
-"n":[
-"aaron",
-"alejandro",
-"aston",
-"ben",
-"elliott",
-"emery",
-"fisher",
-"galatasaray",
-"garnacho",
-"harvey",
-"istanbul",
-"lindelof",
-"manchester",
-"unai",
-"united",
-"victor",
-"villa",
-"wan-bissaka"
-]
-},
-{
-"k":"football",
-"t":"'Best midfielder in the world' - where does Bellingham rank?",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cmkgdjkr2y70o?at_medium=RSS&at_campaign=rss",
-"d":"2026-11-25T16:46:36Z",
-"n":[
-"bellingham",
-"best",
-"jose",
-"jude",
-"madrid",
-"mourinho",
-"real"
-]
-},
-{
-"k":"football",
-"t":"Confusion and anger - Yoro red card rescinded, but row goes on",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cvze7y6n2redo?at_medium=RSS&at_campaign=rss",
-"d":"2026-11-25T16:28:10Z",
-"n":[
-"confusion",
-"leny",
-"liverpool",
-"man",
-"pro",
-"ref",
-"utd",
-"yoro"
-]
-},
-{
-"k":"football",
-"t":"Leicester no longer for sale as owner looks to future",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/ck1l0j77j43eo?at_medium=RSS&at_campaign=rss",
-"d":"2026-11-25T16:19:45Z",
-"n":[
-"aiyawatt",
-"khun",
-"leicester",
-"srivaddhanaprabha",
-"top"
-]
-},
-{
-"k":"football",
-"t":"Why do teams mark man-to-man? Watch Affengruber's masterclass against Haaland",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13616072/david-affengruber-masterclass-against-erling-haaland-showed-why-man-to-man-marking-is-popular-in-premier-league",
-"d":"2026-11-25T16:00:00Z",
-"n":[
-"affengruber",
-"alexander",
-"de",
-"dutchman",
-"haaland",
-"isak",
-"ligt",
-"matthijs"
-]
-},
-{
-"k":"football",
-"t":"Scotcast: Is hosting the World Cup a game-changer?",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sounds/play/m0034nqc?at_medium=RSS&at_campaign=rss",
-"d":"2026-11-25T16:00:00Z",
-"n":[
-"scotcast",
-"uk",
-"world"
-]
-},
-{
-"k":"football",
-"t":"Saudi Arabia’s PIF looking to sell 25% of Newcastle through share issue",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/nov/25/saudi-arabia-pif-newcastle-share-issue",
-"d":"2026-11-25T15:36:32Z",
-"n":[
-"arabia",
-"fifa",
-"fund",
-"investment",
-"jp",
-"morgan",
-"newcastle",
-"pif",
-"public",
-"saudi",
-"united",
-"york-based"
-]
-},
-{
-"k":"football",
-"t":"Newcastle’s Saudi owners PIF pursue selling significant part of club",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/newcastle-sale-saudi-arabia-pif-jp-morgan-yasir-al-rumayyan-b3091532.html",
-"d":"2026-11-25T15:31:08Z",
-"n":[
-"arabia",
-"newcastle",
-"pif",
-"saudi"
-]
-},
-{
-"k":"football",
-"t":"Why wasn't Szoboszlai's free-kick ruled out vs Man Utd?",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13616388/dominik-szoboszlai-free-kick-for-liverpool-vs-man-utd-reveals-grey-area-as-mauricio-pochettino-questions-decision",
-"d":"2026-11-25T15:15:00Z",
-"n":[
-"dominik",
-"leny",
-"liverpool",
-"man",
-"manchester",
-"mauricio",
-"pochettino",
-"szoboszlai",
-"united",
-"utd",
-"yoro"
-]
-},
-{
-"k":"football",
-"t":"Botty? AI helps resurrect voice of John Motson for football video game",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/media/2026/nov/25/ai-helps-resurrect-voice-john-motson-football-video-game-fc27",
-"d":"2026-11-25T15:13:10Z",
-"n":[
-"ai",
-"bbc",
-"botty",
-"ea",
-"fc27",
-"garbo",
-"greta",
-"john",
-"kilmer",
-"late",
-"motson",
-"motty",
-"sports",
-"val"
-]
-},
-{
-"k":"football",
-"t":"Football Daily | Manchester City get that empty feeling as they fail to win again",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/nov/25/manchester-city-empty-feeling-football-daily-newsletter",
-"d":"2026-11-25T15:13:01Z",
-"n":[
-"chesham",
-"city",
-"daily",
-"early",
-"manchester",
-"media",
-"national",
-"plainmoor",
-"sign",
-"social",
-"south",
-"tannoy",
-"torquay",
-"united"
-]
-},
-{
-"k":"football",
-"t":"More than the Score",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sounds/play/w3ct9tpd?at_medium=RSS&at_campaign=rss",
-"d":"2026-11-25T14:57:00Z",
-"n":[
-"africa",
-"arbitration",
-"court",
-"nations",
-"score",
-"senegal",
-"sport"
-]
-},
-{
-"k":"football",
-"t":"Premier League’s burst of early sendings-off may not last – but red cards are on the rise for a reason",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/nov/25/premier-league-red-cards-costinha-leny-yoro-james-tarkowski-referees",
-"d":"2026-11-25T14:46:33Z",
-"n":[
-"brighton",
-"costinha",
-"hull",
-"leny",
-"liverpool",
-"off",
-"while",
-"yoro"
-]
-},
-{
-"k":"football",
-"t":"Jose Mourinho reveals unusual half-time team talk that sparked Real Madrid’s Champions League comeback",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/jose-mourinho-real-madrid-psv-champions-league-b3091511.html",
-"d":"2026-11-25T14:42:06Z",
-"n":[
-"jose",
-"madrid",
-"mourinho",
-"real"
-]
-},
-{
-"k":"football",
-"t":"Premier League sides stumble in Europe and Bellingham brilliance | Football Weekly video",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/video/2026/nov/25/premier-league-sides-stumble-in-europe-and-bellingham-brilliance-football-weekly-video",
-"d":"2026-11-25T14:38:54Z",
-"n":[
-"bandini",
-"barry",
-"bellingham",
-"city",
-"continue",
-"europe",
-"glendenning",
-"jonathan",
-"liew",
-"manchester",
-"max",
-"napoli",
-"nicky",
-"rushden",
-"weekly"
-]
-},
-{
-"k":"football",
-"t":"Pep Guardiola says next coaching role will be with a national team amid USA links",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/nov/25/pep-guardiola-coaching-job-usmnt-italy",
-"d":"2026-11-25T14:07:50Z",
-"n":[
-"barcelona",
-"coach",
-"guardiola",
-"italy",
-"pep",
-"pochettino",
-"romario",
-"usa",
-"usmnt"
 ]
 },
 {
