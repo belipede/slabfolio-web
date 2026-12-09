@@ -1,5 +1,5 @@
 {
-"pulled":"2026-12-08T18:25:26Z",
+"pulled":"2026-12-09T11:21:07Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -11,16 +11,834 @@
 "items":[
 {
 "k":"football",
-"t":"Barcelona v Manchester City LIVE: Visitors in Champions League action after bombshell unredacted verdict",
+"t":"Man City wrongly denied penalty after Gyokeres handball, rules panel",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13621840/man-city-should-have-been-awarded-penalty-vs-arsenal-after-viktor-gyokeres-handball-rules-key-match-incidents-panel",
+"d":"2026-12-09T10:30:00Z",
+"n":[
+"arsenal",
+"city",
+"gyokeres",
+"man",
+"manchester",
+"viktor"
+]
+},
+{
+"k":"football",
+"t":"Arsenal equaliser v Man City among VAR errors - Premier League panel",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-09T10:22:54Z",
+"n":[
+"arsenal",
+"city",
+"donnarumma",
+"gianluigi",
+"kmi",
+"man",
+"manchester",
+"panel",
+"var"
+]
+},
+{
+"k":"football",
+"t":"Arsenal vs Real Madrid Prediction, Betting Tips & Odds",
 "s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/barcelona-man-city-live-score-result-champions-league-b3098210.html",
-"d":"2026-12-08T18:19:33Z",
+"u":"https://www.independent.co.uk/sport/football/arsenal-vs-real-madrid-prediction-betting-tips-champions-league-odds-preview-team-news-lineups-9-12-26-b3099141.html",
+"d":"2026-12-09T10:13:59Z",
+"n":[
+"arsenal",
+"betting",
+"emirates",
+"follow",
+"madrid",
+"odds",
+"prediction",
+"real",
+"tips"
+]
+},
+{
+"k":"football",
+"t":"Man City's attacking drop-off proving costly",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13621820/man-city-attacking-stats-have-dropped-off-and-cost-them-in-recent-premier-league-and-champions-league-run",
+"d":"2026-12-09T09:33:00Z",
+"n":[
+"city",
+"man"
+]
+},
+{
+"k":"football",
+"t":"How Bellingham is building a brand beyond the game",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-09T08:26:17Z",
+"n":[
+"bellingham",
+"jude",
+"so"
+]
+},
+{
+"k":"football",
+"t":"What xG tells us about how well Premier League teams are playing",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-09T08:24:05Z",
+"n":[
+"bbc",
+"sport"
+]
+},
+{
+"k":"football",
+"t":"Has any football team come back from 3-0 down to win after the 72nd minute? | The Knowledge",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/09/come-back-3-0-down-to-win-72nd-minute-the-knowledge",
+"d":"2026-12-09T08:00:02Z",
+"n":[
+"eddie",
+"knowledge",
+"langran",
+"mail",
+"oxford",
+"plus",
+"tv",
+"united",
+"wycombe"
+]
+},
+{
+"k":"football",
+"t":"Podcast: Thistle's title test & the unstoppable Ross County",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sounds/play/p0ps7wpn?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-09T08:00:00Z",
+"n":[
+"conor",
+"county",
+"ferocious",
+"gayfield",
+"ross",
+"sammon",
+"thistle"
+]
+},
+{
+"k":"football",
+"t":"Arteta meets Mourinho having won in England the 'Jose way'",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13621267/arsenal-vs-real-madrid-mikel-arteta-meets-jose-mourinho-with-similar-coaching-philosophies-clashing-in-the-champions-league",
+"d":"2026-12-09T08:00:00Z",
+"n":[
+"arsenal",
+"arteta",
+"but",
+"england",
+"it",
+"jose",
+"london",
+"mourinho",
+"tottenham"
+]
+},
+{
+"k":"football",
+"t":"The 100 best female footballers in the world 2026 – Nos 100-41",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
+"d":"2026-12-09T07:59:51Z",
+"n":[
+"bethune",
+"clara",
+"continue",
+"croix",
+"goalposts",
+"meet",
+"moving",
+"nos",
+"olivia",
+"serrajordi",
+"smith",
+"subscribe"
+]
+},
+{
+"k":"football",
+"t":"Man Utd latest: Longest run without a clean sheet for 62 years",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2026-12-09T07:39:00Z",
+"n":[
+"longest",
+"man",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"Dundee United prepare for possible Cameron recall to Rangers - recall",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/c6gm3p4rp8n2o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-09T07:37:47Z",
+"n":[
+"cameron",
+"celtic",
+"dundee",
+"johnstone",
+"rangers",
+"st",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Liverpool ready to avoid repeating key mistake as Andoni Iraola puts faith in the hands of Alisson",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/alisson-becker-liverpool-goalkeeper-contract-news-b3099036.html",
+"d":"2026-12-09T07:25:18Z",
+"n":[
+"alisson",
+"andoni",
+"becker",
+"brazilian",
+"iraola",
+"liverpool"
+]
+},
+{
+"k":"football",
+"t":"Thibaut Courtois: Premier League clubs have a financial advantage - even Real Madrid struggle to keep up",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/thibaut-courtois-interview-real-madrid-chelsea-b3099113.html",
+"d":"2026-12-09T07:13:57Z",
+"n":[
+"courtois",
+"delaney",
+"lisbon",
+"madrid",
+"miguel",
+"one",
+"real",
+"summit",
+"thibaut",
+"web"
+]
+},
+{
+"k":"football",
+"t":"Is Arsenal vs Real Madrid on TV? Channel, kick-off time and how to watch Champions League clash",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/arsenal-real-madrid-tv-channel-live-stream-champions-league-b3098188.html",
+"d":"2026-12-09T07:13:38Z",
+"n":[
+"arsenal",
+"channel",
+"everything",
+"madrid",
+"real",
+"tv"
+]
+},
+{
+"k":"football",
+"t":"Who am I? Plus today's other quizzes",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/c9e852zp0rryo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-09T07:06:53Z",
+"n":[
+"am",
+"brainteaser",
+"five",
+"plus",
+"test"
+]
+},
+{
+"k":"football",
+"t":"CL talking points: Lewis-Skelly must play for Arsenal, can Barcola make amends?",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13621154/champions-league-talking-points-arsenal-must-turn-to-myles-lewis-skelly-and-can-liverpools-bradley-barcola-make-amends-for-his-chelsea-red",
+"d":"2026-12-09T06:27:00Z",
+"n":[
+"arsenal",
+"barcola",
+"cl",
+"lewis-skelly"
+]
+},
+{
+"k":"football",
+"t":"Loss to Barca shows how Man City have fallen behind - and they could fall further",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-09T00:07:34Z",
+"n":[
+"barca",
+"barcelona",
+"city",
+"europe",
+"loss",
+"man",
+"manchester"
+]
+},
+{
+"k":"football",
+"t":"Vertical Aston Villa put down a marker and make life hard for Paris Saint-Germain | Nick Ames",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-germain-psg-champions-league",
+"d":"2026-12-08T23:59:40Z",
+"n":[
+"akliouche",
+"ames",
+"aston",
+"john",
+"just",
+"maghnes",
+"mcginn",
+"nick",
+"parc",
+"paris",
+"princes",
+"psg",
+"saint-germain",
+"vertical",
+"villa"
+]
+},
+{
+"k":"football",
+"t":"Football Daily",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sounds/play/p0ps6r8z?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-08T23:56:00Z",
+"n":[
+"cates",
+"daily",
+"kelly"
+]
+},
+{
+"k":"football",
+"t":"No protests, but no win - Man Utd take precautions after fan unrest",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-08T23:51:39Z",
+"n":[
+"leipzig",
+"man",
+"manchester",
+"rb",
+"trafford",
+"united",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"Alarming stats highlight Man Utd's need for defensive signings in January",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13621591/man-utd-1-1-rb-leipzig-alarming-defensive-stats-highlight-mauricio-pochettinos-need-for-signings-in-january-transfer-window",
+"d":"2026-12-08T23:51:00Z",
+"n":[
+"alarming",
+"leipzig",
+"man",
+"manchester",
+"rb",
+"united",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"The unlikely hero that emerged as second-best Man Utd avoided defeat again",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/man-united-rb-leipzig-report-score-result-champions-league-b3099171.html",
+"d":"2026-12-08T23:08:16Z",
+"n":[
+"leipzig",
+"man",
+"manchester",
+"mason",
+"mauricio",
+"mount",
+"pochettino",
+"rb",
+"united",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"Champions League: Bayern Munich stunned in eight-goal Slavia Prague thriller",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/08/champions-league-bayern-munich-stunned-in-eight-goal-slavia-prague-thriller",
+"d":"2026-12-08T23:04:22Z",
+"n":[
+"aek",
+"athens",
+"bayern",
+"bundesliga",
+"czech",
+"galatasaray",
+"harry",
+"jamal",
+"kane",
+"kompany",
+"munich",
+"prague",
+"slavia",
+"vincent"
+]
+},
+{
+"k":"football",
+"t":"Mauricio Pochettino says Man Utd players drove Old Trafford separately under security advice",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/man-utd-fan-disruption-carrington-pochettino-leipzig-b3099185.html",
+"d":"2026-12-08T22:58:30Z",
+"n":[
+"argentine",
+"man",
+"mauricio",
+"pochettino",
+"trafford",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"Greedy Wrexham take nothing for granted amid upturn",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cqe9kpx151djo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-08T22:48:02Z",
+"n":[
+"championship",
+"david",
+"greedy",
+"jones",
+"wrexham"
+]
+},
+{
+"k":"football",
+"t":"Man United vs RB Leipzig LIVE: Pochettino denied back-to-back wins after Heaven misses late sitter",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/man-united-rb-leipzig-protest-live-stream-updates-champions-league-b3098189.html",
+"d":"2026-12-08T22:47:08Z",
+"n":[
+"heaven",
+"leipzig",
+"live",
+"man",
+"manchester",
+"pochettino",
+"rb",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Bayern Munich slip to shock Slavia Prague defeat without Harry Kane in eight-goal thriller",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/bayern-vs-slavia-praha-harry-kane-champions-league-b3099181.html",
+"d":"2026-12-08T22:40:29Z",
+"n":[
+"bayern",
+"harry",
+"kane",
+"munich",
+"prague",
+"slavia"
+]
+},
+{
+"k":"football",
+"t":"Villa latest: 'We were the better team,' say McGinn and Goretzka after PSG draw",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2026-12-08T22:33:00Z",
+"n":[
+"goretzka",
+"mcginn",
+"psg",
+"villa"
+]
+},
+{
+"k":"football",
+"t":"Man City latest: Maresca admits City have to be more clinical after Barca defeat",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2026-12-08T22:30:00Z",
+"n":[
+"barca",
+"city",
+"man",
+"maresca"
+]
+},
+{
+"k":"football",
+"t":"EFL latest: Baffled Morrison seeking clarity over West Brom penalty U-turn",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+"d":"2026-12-08T22:30:00Z",
+"n":[
+"baffled",
+"brom",
+"efl",
+"morrison",
+"u-turn",
+"west"
+]
+},
+{
+"k":"football",
+"t":"Raphinha seals Barcelona win over Manchester City in entertaining Champions League tussle",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/barcelona-man-city-champions-league-result-raphinha-haaland-b3099174.html",
+"d":"2026-12-08T22:29:47Z",
 "n":[
 "barcelona",
 "city",
+"manchester",
+"raphinha"
+]
+},
+{
+"k":"football",
+"t":"Aston Villa suffer late heartbreak as PSG snatch Champions League draw",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/aston-villa-vs-psg-score-goretzka-pacho-b3099169.html",
+"d":"2026-12-08T22:15:05Z",
+"n":[
+"aston",
+"emery",
+"psg",
+"unai",
+"villa"
+]
+},
+{
+"k":"football",
+"t":"LATE DRAMA! West Brom given stoppage-time penalty... but ref overturns decision!",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/watch/video/13621706/west-brom-vs-cardiff-city-west-brom-given-stoppage-time-penalty-before-ref-overturns-decision",
+"d":"2026-12-08T22:12:00Z",
+"n":[
+"brom",
+"cardiff",
+"city",
+"drama",
+"duckworth",
+"ed",
+"late",
+"referee",
+"west"
+]
+},
+{
+"k":"football",
+"t":"Ayden Heaven rues late miss but United show renewed spirit in RB Leipzig draw",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report",
+"d":"2026-12-08T22:11:21Z",
+"n":[
+"ayden",
+"baku",
+"heaven",
+"leipzig",
+"mason",
+"mauricio",
+"mount",
+"pochettino",
+"rb",
+"ridle",
+"trafford",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Raphinha sinks Manchester City after Haaland makes impression at Barcelona",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report",
+"d":"2026-12-08T22:05:59Z",
+"n":[
+"barcelona",
+"camp",
+"city",
+"erling",
+"haaland",
+"manchester",
+"norwegian",
+"nou",
+"raphinha"
+]
+},
+{
+"k":"football",
+"t":"Victor Montagliani to be re-elected unopposed as Concacaf president",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/08/victor-montagliani-reelected-concacaf-president",
+"d":"2026-12-08T22:00:49Z",
+"n":[
+"canadian",
+"concacaf",
+"fifa",
+"guardian",
+"infantino",
+"mexico",
+"montagliani",
+"victor",
+"wedne"
+]
+},
+{
+"k":"football",
+"t":"Lankshear and Joseph strike to reward slick Middlesbrough and deepen West Ham’s woes",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/08/west-ham-middlesbrough-championship-match-report",
+"d":"2026-12-08T22:00:45Z",
+"n":[
+"brady",
+"ham",
+"hammers",
+"joseph",
+"karren",
+"lankshear",
+"middlesbrough",
+"never",
+"park",
+"ten",
+"upton",
+"west"
+]
+},
+{
+"k":"football",
+"t":"Man Utd battle to valiant draw with RB Leipzig despite conceding 28 shots",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/manchester-united-vs-rb-leipzig/report/577691",
+"d":"2026-12-08T22:00:00Z",
+"n":[
+"leipzig",
+"man",
+"manchester",
+"rb",
+"united",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"Man City 'angry' after Raphinha fires Barcelona to statement victory",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/barcelona-vs-manchester-city/report/577689",
+"d":"2026-12-08T22:00:00Z",
+"n":[
+"barcelona",
+"city",
+"enzo",
+"fernandez",
+"man",
+"manchester",
+"raphinha"
+]
+},
+{
+"k":"football",
+"t":"Late PSG leveller 'feels like defeat' for Aston Villa",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/report/577688",
+"d":"2026-12-08T22:00:00Z",
+"n":[
+"aston",
+"late",
+"pacho",
+"paris",
+"psg",
+"saint-germain",
+"villa",
+"willian"
+]
+},
+{
+"k":"football",
+"t":"Barcelona v Manchester City LIVE: Hosts cling on to seal win despite late barrage of pressure",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/barcelona-man-city-live-score-result-champions-league-b3098210.html",
+"d":"2026-12-08T21:59:32Z",
+"n":[
+"barcelona",
+"city",
+"hosts",
 "live",
 "manchester",
-"visitors"
+"raphinha"
+]
+},
+{
+"k":"football",
+"t":"Lankshear nets free-kick as Boro win at struggling West Ham",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/west-ham-united-vs-middlesbrough/report/560732",
+"d":"2026-12-08T21:30:00Z",
+"n":[
+"boro",
+"championship",
+"ham",
+"lankshear",
+"london",
+"middlesbrough",
+"stadium",
+"west"
+]
+},
+{
+"k":"football",
+"t":"Jose jokes with Bernardo Silva over 2018 Premier League title winner's medal",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13621684/man-city-verdicts-jose-mourinho-jokes-bernardo-silva-can-give-me-his-medal-if-club-stripped-of-2018-premier-league-title",
+"d":"2026-12-08T21:10:00Z",
+"n":[
+"bernardo",
+"city",
+"jose",
+"manchester",
+"mourinho",
+"silva"
+]
+},
+{
+"k":"football",
+"t":"Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-08T21:06:21Z",
+"n":[
+"alphadjo",
+"brighton",
+"cisse",
+"city",
+"destiny",
+"enzo",
+"man",
+"maresca",
+"spurs",
+"udogie",
+"utd",
+"wednesday"
+]
+},
+{
+"k":"football",
+"t":"José Mourinho claims 2018 title should go to his Manchester United side after City verdict",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/08/jose-mourinho-claims-2018-title-should-go-to-his-manchester-united-side-after-city-verdict",
+"d":"2026-12-08T20:56:34Z",
+"n":[
+"barcelona",
+"bernardo",
+"city",
+"english",
+"jose",
+"madrid",
+"manchester",
+"mourinho",
+"real",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Jose Mourinho jokes Bernardo Silva can ‘give me his medal’ if Man City title stripped",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/jose-mourinho-bernardo-silva-man-city-title-stripped-guilty-verdict-b3099126.html",
+"d":"2026-12-08T20:28:23Z",
+"n":[
+"bernardo",
+"city",
+"jose",
+"man",
+"manchester",
+"mourinho",
+"silva",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Man Utd make major change to pre-match plans to avoid repeat of training ground protest",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/manchester-united-vs-leipzig-protests-b3099087.html",
+"d":"2026-12-08T18:53:54Z",
+"n":[
+"leipzig",
+"man",
+"mauricio",
+"pochettino",
+"rb",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"‘We need to always remember Diogo’: Alisson’s Jota pledge before Anfield tribute",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/08/we-need-to-always-remember-diogo-alissons-jota-pledge-before-anfield-tribute",
+"d":"2026-12-08T18:53:13Z",
+"n":[
+"alisson",
+"anfield",
+"becker",
+"costa",
+"dijk",
+"diogo",
+"forward",
+"jota",
+"liverpool",
+"porto",
+"two",
+"van",
+"virgil"
+]
+},
+{
+"k":"football",
+"t":"Leaders Wolves win; Boro win at West Ham - Championship highlights",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13621602/west-ham-vs-middlesbrough-live-championship-match-updates-score-stream-and-free-highlights",
+"d":"2026-12-08T18:50:00Z",
+"n":[
+"boro",
+"championship",
+"ham",
+"leaders",
+"west",
+"wolves"
+]
+},
+{
+"k":"football",
+"t":"Keane in talks over New York City FC head coach job",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-08T18:38:32Z",
+"n":[
+"city",
+"fc",
+"keane",
+"major",
+"robbie",
+"york"
 ]
 },
 {
@@ -51,23 +869,6 @@
 },
 {
 "k":"football",
-"t":"Man United latest: Players ‘drive separately to Old Trafford’ for RB Leipzig clash amid protest fear",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/man-united-rb-leipzig-protest-live-stream-updates-champions-league-b3098189.html",
-"d":"2026-12-08T17:57:23Z",
-"n":[
-"carrington",
-"coventry",
-"leipzig",
-"man",
-"players",
-"rb",
-"trafford",
-"united"
-]
-},
-{
-"k":"football",
 "t":"Braintree Town chairman resigns after players say wages have not been paid",
 "s":"The Independent",
 "u":"https://www.independent.co.uk/sport/football/braintree-town-chairman-resigns-players-wages-paid-b3099050.html",
@@ -92,7 +893,7 @@
 },
 {
 "k":"football",
-"t":"How Man City plan to appeal verdicts",
+"t":"How Man City plan to appeal against verdicts",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/news/11095/13621616/man-city-findings-premier-league-club-set-to-argue-they-should-be-cleared-of-all-financial-charges",
 "d":"2026-12-08T17:11:00Z",
@@ -385,18 +1186,6 @@
 },
 {
 "k":"football",
-"t":"Man Utd latest: Yoro's injury timeline revealed",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2026-12-08T14:51:00Z",
-"n":[
-"man",
-"utd",
-"yoro"
-]
-},
-{
-"k":"football",
 "t":"Championship refereeing standards must improve - Mousinho",
 "s":"BBC Sport",
 "u":"https://www.bbc.co.uk/sport/football/articles/c6r7gpnkneg2o?at_medium=RSS&at_campaign=rss",
@@ -421,6 +1210,7 @@
 "kerr",
 "matildas",
 "sam",
+"sign",
 "us"
 ]
 },
@@ -443,18 +1233,6 @@
 "d":"2026-12-08T12:54:30Z",
 "n":[
 "football"
-]
-},
-{
-"k":"football",
-"t":"West Ham vs Boro: 75 goals scored... but can either afford another slip?",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-"d":"2026-12-08T12:50:00Z",
-"n":[
-"boro",
-"ham",
-"west"
 ]
 },
 {
@@ -657,18 +1435,20 @@
 },
 {
 "k":"football",
-"t":"Declan Rice commits long-term future to Arsenal by signing contract to 2031",
+"t":"Arteta concedes Declan Rice’s workload needs care as midfielder commits to 2031",
 "s":"The Guardian",
 "u":"https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
 "d":"2026-12-08T10:25:43Z",
 "n":[
 "arsenal",
+"arteta",
 "declan",
-"emirates",
 "england",
+"madrid",
+"mikel",
+"real",
 "rice",
-"saka",
-"securing"
+"saka"
 ]
 },
 {
@@ -893,27 +1673,6 @@
 "south",
 "st",
 "winners"
-]
-},
-{
-"k":"football",
-"t":"The 100 best female footballers in the world 2026 – Nos 100-71",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
-"d":"2026-12-08T08:00:54Z",
-"n":[
-"bernadette",
-"cantore",
-"continue",
-"gaupset",
-"goalposts",
-"kakounan",
-"meet",
-"moving",
-"nos",
-"signe",
-"sofia",
-"subscribe"
 ]
 },
 {
@@ -2247,18 +3006,6 @@
 },
 {
 "k":"football",
-"t":"Man City latest: Maresca 'trusts' ownership despite judgement",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2026-12-07T13:15:00Z",
-"n":[
-"city",
-"man",
-"maresca"
-]
-},
-{
-"k":"football",
 "t":"David Raya hoping Declan Rice can go one better than free-kick double against Real Madrid",
 "s":"The Independent",
 "u":"https://www.independent.co.uk/sport/football/arsenal-real-madrid-david-raya-champions-league-b3098044.html",
@@ -2517,6 +3264,18 @@
 "weston",
 "world",
 "year"
+]
+},
+{
+"k":"football",
+"t":"Stoke have won the joint-most league games in top four divisions - is this their season?",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13612835/stoke-city-mark-robins-potters-in-championship-promotion-race-is-this-finally-the-season-they-secure-premier-league-return",
+"d":"2026-12-07T10:00:00Z",
+"n":[
+"bouncing",
+"but",
+"stoke"
 ]
 },
 {
@@ -5671,739 +6430,6 @@
 "estevao",
 "liverpool",
 "moises"
-]
-},
-{
-"k":"football",
-"t":"Chelsea thrash Liverpool after Barcola is sent off",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/chelsea-vs-liverpool/report/559577",
-"d":"2026-12-05T14:30:00Z",
-"n":[
-"alonso",
-"barcola",
-"chelsea",
-"liverpool",
-"xabi"
-]
-},
-{
-"k":"football",
-"t":"All done deals from September-December 2026",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-05T13:44:24Z",
-"n":[
-"check",
-"efl",
-"premiership",
-"scottish",
-"september-december",
-"super",
-"women"
-]
-},
-{
-"k":"football",
-"t":"Man Utd kick-off delayed after team bus blocked by protesters",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
-"d":"2026-12-05T12:54:00Z",
-"n":[
-"carrington",
-"coventry",
-"man",
-"manchester",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Poch remonstrates with protesters as team bus blocked at Carrington",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/watch/video/13620237/mauricio-pochettino-remonstrates-with-protesters-as-man-utd-team-bus-blocked-at-carrington-training-ground",
-"d":"2026-12-05T12:45:00Z",
-"n":[
-"carrington",
-"coventry",
-"man",
-"poch",
-"saturday",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Man Utd protest: Fans make clear next targets after Jason Wilcox sacking",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/man-united-protest-jason-wilcox-omar-berrada-b3097275.html",
-"d":"2026-12-05T12:04:17Z",
-"n":[
-"fans",
-"jason",
-"man",
-"under-fire",
-"united",
-"utd",
-"wilcox"
-]
-},
-{
-"k":"football",
-"t":"Wolves hammer Saints to go top; WBA, Stoke win - Championship highlights",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13620002/middlesbrough-vs-derby-county-live-championship-match-updates-score-stream-and-free-highlights",
-"d":"2026-12-05T12:00:00Z",
-"n":[
-"championship",
-"saints",
-"stoke",
-"wba",
-"wolves"
-]
-},
-{
-"k":"football",
-"t":"Burn extends Newcastle deal until summer of 2028",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-05T11:41:23Z",
-"n":[
-"burn",
-"dan",
-"newcastle",
-"united"
-]
-},
-{
-"k":"football",
-"t":"One game from Brazil - can Republic of Ireland reach World Cup?",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-05T10:09:37Z",
-"n":[
-"brazil",
-"captain",
-"cups",
-"ireland",
-"katie",
-"mccabe",
-"one",
-"poland",
-"republic",
-"world"
-]
-},
-{
-"k":"football",
-"t":"Manchester United relegation tracker: What Premier League history tells us about the unthinkable",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/man-utd-relegation-premier-league-odds-chances-points-b3095946.html",
-"d":"2026-12-05T09:38:47Z",
-"n":[
-"manchester",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Andoni Iraola reveals Bournemouth lesson that will make Liverpool stronger",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/liverpool-chelsea-andoni-iraola-premier-league-preview-b3096798.html",
-"d":"2026-12-05T09:10:13Z",
-"n":[
-"andoni",
-"bournemouth",
-"iraola",
-"liverpool"
-]
-},
-{
-"k":"football",
-"t":"Why Liverpool ‘dodged a bullet’ on Xabi Alonso – but it can still work for Chelsea",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/xabi-alonso-chelsea-liverpool-andoni-iraola-b3097250.html",
-"d":"2026-12-05T09:06:46Z",
-"n":[
-"alonso",
-"anfield",
-"basque",
-"bridge",
-"chelsea",
-"liverpool",
-"recent",
-"stamford",
-"xabi"
-]
-},
-{
-"k":"football",
-"t":"Toone's England comeback a show of character",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-05T08:00:37Z",
-"n":[
-"ella",
-"england",
-"greece",
-"toone",
-"women",
-"world"
-]
-},
-{
-"k":"football",
-"t":"De Zerbi is forging steel and style to offer Spurs hope before Arsenal test",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
-"d":"2026-12-05T08:00:21Z",
-"n":[
-"arsenal",
-"de",
-"donetsk",
-"hotspur",
-"italian",
-"london",
-"roberto",
-"shakhtar",
-"spurs",
-"stadium",
-"tottenham",
-"zerbi"
-]
-},
-{
-"k":"football",
-"t":"Who am I? Guess WSL star No 14",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-05T07:31:09Z",
-"n":[
-"guess",
-"work",
-"wsl"
-]
-},
-{
-"k":"football",
-"t":"Man-management is harder without full control of your club - Pulis",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-05T07:12:34Z",
-"n":[
-"bbc",
-"man-management",
-"pulis",
-"sport",
-"tony"
-]
-},
-{
-"k":"football",
-"t":"Goalkeepers Union! How Donnarumma uses his Man City mates to defy doubters",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13620079/man-city-goalkeepers-interview-gianluigi-donnarumma-geronimo-rulli-and-marcus-bettinelli-discuss-how-they-drive-each-other-on",
-"d":"2026-12-05T07:00:00Z",
-"n":[
-"city",
-"donnarumma",
-"even",
-"goalkeepers",
-"man",
-"manchester",
-"union"
-]
-},
-{
-"k":"football",
-"t":"Who am I? Plus today's other quizzes",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cr4gnv1ld82no?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-05T06:53:35Z",
-"n":[
-"am",
-"brainteaser",
-"five",
-"plus",
-"test"
-]
-},
-{
-"k":"football",
-"t":"From Anfield to Harvard: Origi on Liverpool and life after football",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-05T06:47:58Z",
-"n":[
-"anfield",
-"bbc",
-"divock",
-"harvard",
-"liverpool",
-"origi",
-"sport"
-]
-},
-{
-"k":"football",
-"t":"'I drove 4,000 miles to every club that signed me in football game'",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-05T06:30:58Z",
-"n":[
-"european",
-"raison",
-"toby"
-]
-},
-{
-"k":"football",
-"t":"Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
-"d":"2026-12-05T06:00:21Z",
-"n":[
-"alan",
-"chapecoense",
-"ruschel"
-]
-},
-{
-"k":"football",
-"t":"MK Dons beat League One rivals Wycombe to reach FA Cup third round",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-04T23:36:57Z",
-"n":[
-"aaron",
-"ben",
-"collins",
-"dons",
-"fa",
-"mk",
-"one",
-"wanderers",
-"wiles",
-"wycombe"
-]
-},
-{
-"k":"football",
-"t":"Bradford beat seventh-tier Wimborne to book third-round spot",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-04T23:23:04Z",
-"n":[
-"bradford",
-"city",
-"fa",
-"town",
-"wimborne"
-]
-},
-{
-"k":"football",
-"t":"European football: Bayern scrape past Paderborn as Ulreich evokes memories of late son",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
-"d":"2026-12-04T23:05:26Z",
-"n":[
-"bayern",
-"berlin",
-"bologna",
-"bundesliga",
-"european",
-"german",
-"hertha",
-"munich",
-"olise",
-"paderborn",
-"pobega",
-"roma",
-"serie",
-"sven",
-"ulreich"
-]
-},
-{
-"k":"football",
-"t":"European giants eye Donnarumma - Saturday's gossip",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-04T22:51:24Z",
-"n":[
-"abraham",
-"araujo",
-"aston",
-"city",
-"donnarumma",
-"european",
-"gianluigi",
-"liverpool",
-"manchester",
-"napoli",
-"ronald",
-"saturday",
-"tammy",
-"villa"
-]
-},
-{
-"k":"football",
-"t":"Van Dijk feels club museum visit helps players learn ‘good things and tragedy’ at Liverpool",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
-"d":"2026-12-04T22:34:18Z",
-"n":[
-"captain",
-"cups",
-"dijk",
-"european",
-"hillsborough",
-"liverpool",
-"nyoni",
-"trey",
-"van",
-"virgil"
-]
-},
-{
-"k":"football",
-"t":"Premier League news: Maresca tells Pro Ref to release tapes; Moyes restricted in hunt for striker",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/04/premier-league-news-the-talk-manchester-city-arsenal-tottenham",
-"d":"2026-12-04T22:31:02Z",
-"n":[
-"arsenal",
-"continue",
-"david",
-"enzo",
-"everton",
-"maresca",
-"moyes",
-"pro",
-"ref",
-"var"
-]
-},
-{
-"k":"football",
-"t":"Joao Pedro in contention to return from injury for Chelsea’s trip to Man City",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/joao-pedro-injury-latest-return-chelsea-man-city-b3096951.html",
-"d":"2026-12-04T22:30:42Z",
-"n":[
-"chelsea",
-"city",
-"joao",
-"man",
-"pedro"
-]
-},
-{
-"k":"football",
-"t":"Controversial goals and sending off as West Ham draw at Sheff Utd",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/sheffield-united-vs-west-ham-united/report/560722",
-"d":"2026-12-04T22:00:00Z",
-"n":[
-"bet",
-"championship",
-"controversial",
-"ham",
-"sheff",
-"sheffield",
-"sky",
-"united",
-"utd",
-"west"
-]
-},
-{
-"k":"football",
-"t":"Saudi official Alalshikh to revive interest in Derby takeover",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-04T21:58:19Z",
-"n":[
-"alalshikh",
-"arabia",
-"championship",
-"county",
-"derby",
-"saudi",
-"turki"
-]
-},
-{
-"k":"football",
-"t":"Watch the goals as Livingston come from behind to beat Raith Rovers",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-04T21:55:35Z",
-"n":[
-"championship",
-"livingston",
-"raith",
-"rovers",
-"scottish"
-]
-},
-{
-"k":"football",
-"t":"Just 12 to go... Ronaldo closes in on 1,000 goals as Al Nassr edge Al Qadsiah",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
-"d":"2026-12-04T21:30:00Z",
-"n":[
-"al",
-"just",
-"nassr",
-"qadsiah",
-"ronaldo"
-]
-},
-{
-"k":"football",
-"t":"Bristol Rovers appoint Evatt as boss",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-04T20:48:21Z",
-"n":[
-"bristol",
-"evatt",
-"ian",
-"rovers"
-]
-},
-{
-"k":"football",
-"t":"Michel Platini files lawsuit against Fifa over derailed presidential bid",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/michel-platini-sues-fifa-lawsuit-b3097140.html",
-"d":"2026-12-04T20:40:57Z",
-"n":[
-"fifa",
-"michel",
-"platini",
-"uefa"
-]
-},
-{
-"k":"football",
-"t":"Gareth Southgate ‘not surprised’ Man Utd axed inexperienced Jason Wilcox",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/jason-wilcox-sacked-man-united-gareth-southgate-b3097119.html",
-"d":"2026-12-04T20:00:17Z",
-"n":[
-"gareth",
-"jason",
-"man",
-"southgate",
-"united",
-"utd",
-"wilcox"
-]
-},
-{
-"k":"football",
-"t":"Manchester United should be relegated. It would be good for football and good for the world | Barney Ronay",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
-"d":"2026-12-04T20:00:05Z",
-"n":[
-"barney",
-"because",
-"but",
-"manchester",
-"ronay",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Andrews reveals secrets of why the elite fear Brentford",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13619894/keith-andrews-exclusive-interview-how-fearless-brentford-are-disrupting-the-premier-leagues-elite",
-"d":"2026-12-04T19:29:00Z",
-"n":[
-"andrews",
-"arsenal",
-"brentford",
-"keith",
-"manchester",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Pochettino warns Fernandes to improve his 'manners' with referees",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13620070/bruno-fernandes-mauricio-pochettino-tells-man-utd-captain-to-improve-his-manners-with-referees",
-"d":"2026-12-04T19:02:00Z",
-"n":[
-"bruno",
-"fernandes",
-"manchester",
-"mauricio",
-"newcastle",
-"pochettino",
-"united",
-"wednesday"
-]
-},
-{
-"k":"football",
-"t":"Xabi Alonso struggles to silence critics before Chelsea’s key Liverpool test",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/04/chelsea-coach-xabi-alonso-critics-liverpool-premier-league",
-"d":"2026-12-04T19:00:04Z",
-"n":[
-"alonso",
-"bridge",
-"chelsea",
-"crystal",
-"leaky",
-"liverpool",
-"palace",
-"stamford",
-"there",
-"xabi"
-]
-},
-{
-"k":"football",
-"t":"‘We cannot remain silent’: Senegal protest as Morocco dominate African awards",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/04/senegal-protest-morocco-africa-awards-ceremony-caf-afcon",
-"d":"2026-12-04T18:52:35Z",
-"n":[
-"afcon",
-"africa",
-"african",
-"caf",
-"morocco",
-"natio",
-"officials",
-"senegal"
-]
-},
-{
-"k":"football",
-"t":"Fans will start to trust me when Man Utd win games - Pochettino",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-04T18:49:00Z",
-"n":[
-"devils",
-"fans",
-"man",
-"manchester",
-"mauricio",
-"pochettino",
-"red",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Controversial Bamford opener has Sheff Utd in front vs West Ham LIVE!",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/sheffield-united-vs-west-ham-united/live/560722",
-"d":"2026-12-04T18:30:00Z",
-"n":[
-"bamford",
-"controversial",
-"ham",
-"live",
-"sheff",
-"utd",
-"west"
-]
-},
-{
-"k":"football",
-"t":"Premier League team news: predicted lineups for the weekend action",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/04/premier-league-team-news-predicted-lineups-weekend",
-"d":"2026-12-04T18:12:32Z",
-"n":[
-"bridge",
-"chelsea",
-"continue",
-"liverpool",
-"london",
-"sports",
-"stamford",
-"tnt",
-"tyne-wear",
-"venue"
-]
-},
-{
-"k":"football",
-"t":"Football Daily",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sounds/play/m00352d9?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-04T17:42:00Z",
-"n":[
-"daily",
-"john",
-"murray",
-"tcv"
-]
-},
-{
-"k":"football",
-"t":"Sunderland in choppy waters as Jaissle eyes ‘big chance’ to end Newcastle’s wait",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/04/newcastle-sunderland-regis-le-bris-matthias-jaissle-premier-league",
-"d":"2026-12-04T17:40:39Z",
-"n":[
-"bris",
-"brittany",
-"jaissle",
-"le",
-"magpies",
-"newcastle",
-"regis",
-"sunderland",
-"tyne-wear"
-]
-},
-{
-"k":"football",
-"t":"Xabi Alonso dismisses noise of Chelsea job being in jeopardy as ‘paper talk’",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/xabi-alonso-press-conference-chelsea-liverpool-b3097058.html",
-"d":"2026-12-04T17:35:06Z",
-"n":[
-"alonso",
-"chelsea",
-"palace",
-"xabi"
-]
-},
-{
-"k":"football",
-"t":"Wilfried Nancy tapped to lead LAFC in first job since 33-day stint at Celtic",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/04/wilfried-nancy-lafc-mls-job-celtic",
-"d":"2026-12-04T17:34:48Z",
-"n":[
-"angeles",
-"celtic",
-"columbus",
-"fc",
-"head",
-"lafc",
-"los",
-"major",
-"mls",
-"nancy",
-"wilfried"
 ]
 },
 {
