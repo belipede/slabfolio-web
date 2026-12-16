@@ -1,0 +1,902 @@
+{
+ "updated_at": "2026-12-16T04:00:00Z",
+ "fx": {
+  "rates": {
+   "GBP": 1.72,
+   "USD": 1.34,
+   "EUR": 1.46,
+   "AUD": 0.86
+  },
+  "fetched_at": "2026-12-16T04:00:00Z",
+  "source": "Frankfurter (ECB reference rates)",
+  "stale": false
+ },
+ "last_run": {
+  "at": "2026-12-16T04:00:00Z",
+  "ok": true,
+  "errors": [],
+  "checked": 5,
+  "new_alerts": 6
+ },
+ "watches": {
+  "W001": {
+   "last_checked_at": "2026-12-16T04:00:00Z",
+   "last_ok_at": "2026-12-16T04:00:00Z",
+   "last_error": null,
+   "best_landed_sgd": 2.99,
+   "matches": 1,
+   "needs_checking": 1
+  },
+  "W002": {
+   "last_checked_at": "2026-12-16T04:00:00Z",
+   "last_ok_at": "2026-12-16T04:00:00Z",
+   "last_error": null,
+   "best_landed_sgd": 2.84,
+   "matches": 1,
+   "needs_checking": 0
+  },
+  "W004": {
+   "last_checked_at": "2026-12-16T04:00:00Z",
+   "last_ok_at": "2026-12-16T04:00:00Z",
+   "last_error": null,
+   "best_landed_sgd": 2.67,
+   "matches": 1,
+   "needs_checking": 0
+  },
+  "W007": {
+   "last_checked_at": "2026-12-16T04:00:00Z",
+   "last_ok_at": "2026-12-16T04:00:00Z",
+   "last_error": null,
+   "best_landed_sgd": 2.92,
+   "matches": 1,
+   "needs_checking": 0
+  },
+  "W016": {
+   "last_checked_at": "2026-12-16T04:00:00Z",
+   "last_ok_at": "2026-12-16T04:00:00Z",
+   "last_error": null,
+   "best_landed_sgd": 82.56,
+   "matches": 2,
+   "needs_checking": 0
+  }
+ },
+ "matches": {
+  "W001|ebay:3001": {
+   "external_id": "3001",
+   "title": "Topps Merlin Premier League 2025/26 Base #24 Amadou Onana Aston Villa",
+   "url": "https://www.ebay.co.uk/itm/3001",
+   "image_url": null,
+   "seller_name": "merlin_mike",
+   "seller_feedback_pct": 99.8,
+   "seller_country": "GB",
+   "listing_type": "BIN",
+   "ends_at": null,
+   "marketplace": "EBAY_GB",
+   "price_original": 0.99,
+   "currency_original": "GBP",
+   "shipping_original": 0.75,
+   "price_sgd": 1.7,
+   "shipping_sgd": 1.29,
+   "fees_sgd": 0.0,
+   "landed_sgd": 2.99,
+   "source": "ebay",
+   "id": "W001|ebay:3001",
+   "watch_id": "W001",
+   "first_seen_at": "2026-12-16T04:00:00Z",
+   "last_seen_at": "2026-12-16T04:00:00Z",
+   "status": "new",
+   "price_history": [
+    {
+     "at": "2026-12-16T04:00:00Z",
+     "price_sgd": 1.7,
+     "landed_sgd": 2.99
+    }
+   ],
+   "alerted_landed_sgd": 2.99
+  },
+  "W002|ebay:3101": {
+   "external_id": "3101",
+   "title": "Topps Merlin 2025-26 Nathan Collins Brentford #39 Base",
+   "url": "https://www.ebay.co.uk/itm/3101",
+   "image_url": null,
+   "seller_name": "merlin_mike",
+   "seller_feedback_pct": 99.8,
+   "seller_country": "GB",
+   "listing_type": "BIN",
+   "ends_at": null,
+   "marketplace": "EBAY_GB",
+   "price_original": 0.8,
+   "currency_original": "GBP",
+   "shipping_original": 0.85,
+   "price_sgd": 1.38,
+   "shipping_sgd": 1.46,
+   "fees_sgd": 0.0,
+   "landed_sgd": 2.84,
+   "source": "ebay",
+   "id": "W002|ebay:3101",
+   "watch_id": "W002",
+   "first_seen_at": "2026-12-16T04:00:00Z",
+   "last_seen_at": "2026-12-16T04:00:00Z",
+   "status": "new",
+   "price_history": [
+    {
+     "at": "2026-12-16T04:00:00Z",
+     "price_sgd": 1.38,
+     "landed_sgd": 2.84
+    }
+   ],
+   "alerted_landed_sgd": 2.84
+  },
+  "W004|ebay:3201": {
+   "external_id": "3201",
+   "title": "Topps UEFA Club Competitions 2025-26 Flagship Base #111",
+   "url": "https://www.ebay.co.uk/itm/3201",
+   "image_url": null,
+   "seller_name": "ucc_dealer",
+   "seller_feedback_pct": 99.8,
+   "seller_country": "GB",
+   "listing_type": "Best Offer",
+   "ends_at": null,
+   "marketplace": "EBAY_GB",
+   "price_original": 0.75,
+   "currency_original": "GBP",
+   "shipping_original": 0.8,
+   "price_sgd": 1.29,
+   "shipping_sgd": 1.38,
+   "fees_sgd": 0.0,
+   "landed_sgd": 2.67,
+   "source": "ebay",
+   "id": "W004|ebay:3201",
+   "watch_id": "W004",
+   "first_seen_at": "2026-12-16T04:00:00Z",
+   "last_seen_at": "2026-12-16T04:00:00Z",
+   "status": "new",
+   "price_history": [
+    {
+     "at": "2026-12-16T04:00:00Z",
+     "price_sgd": 1.29,
+     "landed_sgd": 2.67
+    }
+   ],
+   "alerted_landed_sgd": 2.67
+  },
+  "W007|ebay:3301": {
+   "external_id": "3301",
+   "title": "Topps Disney Neon #39 Base Card",
+   "url": "https://www.ebay.co.uk/itm/3301",
+   "image_url": null,
+   "seller_name": "mouse_cards",
+   "seller_feedback_pct": 99.8,
+   "seller_country": "GB",
+   "listing_type": "BIN",
+   "ends_at": null,
+   "marketplace": "EBAY_GB",
+   "price_original": 1.1,
+   "currency_original": "GBP",
+   "shipping_original": 0.6,
+   "price_sgd": 1.89,
+   "shipping_sgd": 1.03,
+   "fees_sgd": 0.0,
+   "landed_sgd": 2.92,
+   "source": "ebay",
+   "id": "W007|ebay:3301",
+   "watch_id": "W007",
+   "first_seen_at": "2026-12-16T04:00:00Z",
+   "last_seen_at": "2026-12-16T04:00:00Z",
+   "status": "new",
+   "price_history": [
+    {
+     "at": "2026-12-16T04:00:00Z",
+     "price_sgd": 1.89,
+     "landed_sgd": 2.92
+    }
+   ],
+   "alerted_landed_sgd": 2.92
+  },
+  "W016|ebay:3401": {
+   "external_id": "3401",
+   "title": "2024-25 Topps Chrome UCC Archie Gray #170 Rookie PSA 10 Gem Mint",
+   "url": "https://www.ebay.co.uk/itm/3401",
+   "image_url": "display/img/gray-1.webp",
+   "seller_name": "slab_house",
+   "seller_feedback_pct": 100.0,
+   "seller_country": "GB",
+   "listing_type": "BIN",
+   "ends_at": null,
+   "marketplace": "EBAY_GB",
+   "price_original": 58.0,
+   "currency_original": "GBP",
+   "shipping_original": 8.5,
+   "price_sgd": 99.76,
+   "shipping_sgd": 14.62,
+   "fees_sgd": 0.0,
+   "landed_sgd": 114.38,
+   "source": "ebay",
+   "id": "W016|ebay:3401",
+   "watch_id": "W016",
+   "first_seen_at": "2026-12-16T04:00:00Z",
+   "last_seen_at": "2026-12-16T04:00:00Z",
+   "status": "new",
+   "price_history": [
+    {
+     "at": "2026-12-16T04:00:00Z",
+     "price_sgd": 99.76,
+     "landed_sgd": 114.38
+    }
+   ],
+   "alerted_landed_sgd": 114.38
+  },
+  "W016|ebay:3404": {
+   "external_id": "3404",
+   "title": "2024-25 Topps Chrome UCC Archie Gray #170 RC PSA 10",
+   "url": "https://www.ebay.co.uk/itm/3404",
+   "image_url": "display/img/gray-1.webp",
+   "seller_name": "auction_al",
+   "seller_feedback_pct": 99.8,
+   "seller_country": "GB",
+   "listing_type": "auction",
+   "ends_at": "2026-12-16T09:00:00Z",
+   "marketplace": "EBAY_GB",
+   "price_original": 40.0,
+   "currency_original": "GBP",
+   "shipping_original": 8.0,
+   "price_sgd": 68.8,
+   "shipping_sgd": 13.76,
+   "fees_sgd": 0.0,
+   "landed_sgd": 82.56,
+   "source": "ebay",
+   "id": "W016|ebay:3404",
+   "watch_id": "W016",
+   "first_seen_at": "2026-12-16T04:00:00Z",
+   "last_seen_at": "2026-12-16T04:00:00Z",
+   "status": "new",
+   "price_history": [
+    {
+     "at": "2026-12-16T04:00:00Z",
+     "price_sgd": 68.8,
+     "landed_sgd": 82.56
+    }
+   ],
+   "alerted_landed_sgd": 82.56
+  }
+ },
+ "needs_checking": [
+  {
+   "external_id": "3003",
+   "title": "Topps Merlin 2025/26 Amadou Onana Base Card No. 24",
+   "url": "https://www.ebay.co.uk/itm/3003",
+   "image_url": null,
+   "seller_name": "nogo_cards",
+   "seller_feedback_pct": 99.8,
+   "seller_country": "GB",
+   "listing_type": "BIN",
+   "ends_at": null,
+   "marketplace": "EBAY_GB",
+   "price_original": 1.1,
+   "currency_original": "GBP",
+   "shipping_original": null,
+   "price_sgd": 1.89,
+   "shipping_sgd": null,
+   "fees_sgd": 0.0,
+   "landed_sgd": null,
+   "source": "ebay",
+   "id": "W001|ebay:3003",
+   "watch_id": "W001",
+   "seen_at": "2026-12-16T04:00:00Z"
+  }
+ ],
+ "alerts": [
+  {
+   "id": "W001|ebay:3001|2026-12-16T04:00:00Z",
+   "match_id": "W001|ebay:3001",
+   "watch_id": "W001",
+   "kind": "new",
+   "at": "2026-12-16T04:00:00Z",
+   "landed_sgd": 2.99,
+   "max_buy_sgd": 3.0,
+   "under_sgd": 0.01,
+   "under_pct": 0.3,
+   "prev_landed_sgd": null,
+   "seller_name": "merlin_mike",
+   "catchup": false,
+   "pushed_at": "2026-12-16T04:00:00Z",
+   "digest": false
+  },
+  {
+   "id": "W002|ebay:3101|2026-12-16T04:00:00Z",
+   "match_id": "W002|ebay:3101",
+   "watch_id": "W002",
+   "kind": "new",
+   "at": "2026-12-16T04:00:00Z",
+   "landed_sgd": 2.84,
+   "max_buy_sgd": 3.0,
+   "under_sgd": 0.16,
+   "under_pct": 5.3,
+   "prev_landed_sgd": null,
+   "seller_name": "merlin_mike",
+   "catchup": false,
+   "pushed_at": "2026-12-16T04:00:00Z",
+   "digest": false
+  },
+  {
+   "id": "W004|ebay:3201|2026-12-16T04:00:00Z",
+   "match_id": "W004|ebay:3201",
+   "watch_id": "W004",
+   "kind": "new",
+   "at": "2026-12-16T04:00:00Z",
+   "landed_sgd": 2.67,
+   "max_buy_sgd": 3.0,
+   "under_sgd": 0.33,
+   "under_pct": 11.0,
+   "prev_landed_sgd": null,
+   "seller_name": "ucc_dealer",
+   "catchup": false,
+   "pushed_at": "2026-12-16T04:00:00Z",
+   "digest": false
+  },
+  {
+   "id": "W007|ebay:3301|2026-12-16T04:00:00Z",
+   "match_id": "W007|ebay:3301",
+   "watch_id": "W007",
+   "kind": "new",
+   "at": "2026-12-16T04:00:00Z",
+   "landed_sgd": 2.92,
+   "max_buy_sgd": 3.0,
+   "under_sgd": 0.08,
+   "under_pct": 2.7,
+   "prev_landed_sgd": null,
+   "seller_name": "mouse_cards",
+   "catchup": false,
+   "pushed_at": "2026-12-16T04:00:00Z",
+   "digest": false
+  },
+  {
+   "id": "W016|ebay:3401|2026-12-16T04:00:00Z",
+   "match_id": "W016|ebay:3401",
+   "watch_id": "W016",
+   "kind": "new",
+   "at": "2026-12-16T04:00:00Z",
+   "landed_sgd": 114.38,
+   "max_buy_sgd": 120.0,
+   "under_sgd": 5.62,
+   "under_pct": 4.7,
+   "prev_landed_sgd": null,
+   "seller_name": "slab_house",
+   "catchup": false,
+   "pushed_at": "2026-12-16T04:00:00Z",
+   "digest": false
+  },
+  {
+   "id": "W016|ebay:3404|2026-12-16T04:00:00Z",
+   "match_id": "W016|ebay:3404",
+   "watch_id": "W016",
+   "kind": "new",
+   "at": "2026-12-16T04:00:00Z",
+   "landed_sgd": 82.56,
+   "max_buy_sgd": 120.0,
+   "under_sgd": 37.44,
+   "under_pct": 31.2,
+   "prev_landed_sgd": null,
+   "seller_name": "auction_al",
+   "catchup": false,
+   "pushed_at": "2026-12-16T04:00:00Z",
+   "digest": false
+  }
+ ],
+ "deliveries": [
+  {
+   "at": "2026-12-16T04:00:00Z",
+   "digest": false,
+   "count": 6,
+   "text": "Cappd Price Watch: 6 new\n\n• Topps Chrome UCC 24/25 #170 Archie Gray PSA 10: S$82.56 landed vs max S$120.00, S$37.44 under\n  S$68.80 (£40.00) + ship S$13.76 (£8.00) + fees S$0.00 · auction_al (99.8%) · auction, ends in 5h\n  https://www.ebay.co.uk/itm/3404\n• Topps Flagship 25/26 #111: S$2.67 landed vs max S$3.00, S$0.33 under\n  S$1.29 (£0.75) + ship S$1.38 (£0.80) + fees S$0.00 · ucc_dealer (99.8%) · Best Offer\n  https://www.ebay.co.uk/itm/3201\n\nSame seller (merlin_mike), ask for combined shipping:\n• Topps Merlin 25/26 #39 Nathan Collins: S$2.84 landed vs max S$3.00, S$0.16 under\n  S$1.38 (£0.80) + ship S$1.46 (£0.85) + fees S$0.00 · merlin_mike (99.8%) · BIN\n  https://www.ebay.co.uk/itm/3101\n• Topps Merlin 25/26 #24 Amadou Onana: S$2.99 landed vs max S$3.00, S$0.01 under\n  S$1.70 (£0.99) + ship S$1.29 (£0.75) + fees S$0.00 · merlin_mike (99.8%) · BIN\n  https://www.ebay.co.uk/itm/3001\n• Topps Chrome UCC 24/25 #170 Archie Gray PSA 10: S$114.38 landed vs max S$120.00, S$5.62 under\n  S$99.76 (£58.00) + ship S$14.62 (£8.50) + fees S$0.00 · slab_house (100.0%) · BIN\n  https://www.ebay.co.uk/itm/3401\n• Topps Disney Neon #39: S$2.92 landed vs max S$3.00, S$0.08 under\n  S$1.89 (£1.10) + ship S$1.03 (£0.60) + fees S$0.00 · mouse_cards (99.8%) · BIN\n  https://www.ebay.co.uk/itm/3301"
+  }
+ ],
+ "calls": {
+  "2026-12-16": 5
+ },
+ "carousell": {
+  "W001": "https://www.carousell.sg/search/Topps%20Merlin%2025-26%2024%20Amadou%20Onana?sort_by=3",
+  "W002": "https://www.carousell.sg/search/Topps%20Merlin%2025-26%2039%20Nathan%20Collins?sort_by=3",
+  "W003": "https://www.carousell.sg/search/Topps%20Merlin%2025-26%2071%20Daniel%20Munoz?sort_by=3",
+  "W004": "https://www.carousell.sg/search/Topps%20Flagship%2025-26%20111?sort_by=3",
+  "W005": "https://www.carousell.sg/search/Topps%20Flagship%2025-26%20187?sort_by=3",
+  "W006": "https://www.carousell.sg/search/Topps%20Flagship%2025-26%20191?sort_by=3",
+  "W007": "https://www.carousell.sg/search/Topps%20Disney%20Neon%2039?sort_by=3",
+  "W008": "https://www.carousell.sg/search/Topps%20Disney%20Neon%2040?sort_by=3",
+  "W009": "https://www.carousell.sg/search/Topps%20Disney%20Neon%2071?sort_by=3",
+  "W010": "https://www.carousell.sg/search/Topps%20Disney%20Neon%2077?sort_by=3",
+  "W011": "https://www.carousell.sg/search/Topps%20Disney%20Neon%2078?sort_by=3",
+  "W012": "https://www.carousell.sg/search/Topps%20Disney%20Neon%20103?sort_by=3",
+  "W013": "https://www.carousell.sg/search/Topps%20Disney%20Neon%20160?sort_by=3",
+  "W014": "https://www.carousell.sg/search/Topps%20Disney%20Neon%20173?sort_by=3",
+  "W015": "https://www.carousell.sg/search/Topps%20Disney%20Neon%20197?sort_by=3",
+  "W016": "https://www.carousell.sg/search/Topps%20Chrome%20UCC%2024-25%20170%20Archie%20Gray%20PSA%2010?sort_by=3"
+ },
+ "demo": true,
+ "demo_watches": {
+  "version": 1,
+  "updated_at": "2026-12-16T03:00:00Z",
+  "watches": [
+   {
+    "id": "W001",
+    "created_at": "2026-12-16T03:00:00Z",
+    "updated_at": "2026-12-16T03:00:00Z",
+    "card_ref": "merlin|Base|24",
+    "set_name": "Topps Merlin 25/26",
+    "card_number": "24",
+    "player_name": "Amadou Onana",
+    "variant": "base",
+    "grade": null,
+    "max_buy_sgd": 3.0,
+    "include_shipping": true,
+    "sources": [
+     "ebay",
+     "carousell_manual"
+    ],
+    "auctions": false,
+    "active": true,
+    "paused_until": null,
+    "exclude_keywords": [
+     "lot",
+     "reprint",
+     "custom",
+     "digital",
+     "proxy",
+     "you pick",
+     "choose"
+    ],
+    "search_query": "Topps Merlin 25-26 24 Amadou Onana"
+   },
+   {
+    "id": "W002",
+    "created_at": "2026-12-16T03:00:00Z",
+    "updated_at": "2026-12-16T03:00:00Z",
+    "card_ref": "merlin|Base|39",
+    "set_name": "Topps Merlin 25/26",
+    "card_number": "39",
+    "player_name": "Nathan Collins",
+    "variant": "base",
+    "grade": null,
+    "max_buy_sgd": 3.0,
+    "include_shipping": true,
+    "sources": [
+     "ebay",
+     "carousell_manual"
+    ],
+    "auctions": false,
+    "active": true,
+    "paused_until": null,
+    "exclude_keywords": [
+     "lot",
+     "reprint",
+     "custom",
+     "digital",
+     "proxy",
+     "you pick",
+     "choose"
+    ],
+    "search_query": "Topps Merlin 25-26 39 Nathan Collins"
+   },
+   {
+    "id": "W003",
+    "created_at": "2026-12-16T03:00:00Z",
+    "updated_at": "2026-12-16T03:00:00Z",
+    "card_ref": "merlin|Base|71",
+    "set_name": "Topps Merlin 25/26",
+    "card_number": "71",
+    "player_name": "Daniel Munoz",
+    "variant": "base",
+    "grade": null,
+    "max_buy_sgd": 3.0,
+    "include_shipping": true,
+    "sources": [
+     "ebay",
+     "carousell_manual"
+    ],
+    "auctions": false,
+    "active": false,
+    "paused_until": null,
+    "exclude_keywords": [
+     "lot",
+     "reprint",
+     "custom",
+     "digital",
+     "proxy",
+     "you pick",
+     "choose"
+    ],
+    "search_query": "Topps Merlin 25-26 71 Daniel Munoz"
+   },
+   {
+    "id": "W004",
+    "created_at": "2026-12-16T03:00:00Z",
+    "updated_at": "2026-12-16T03:00:00Z",
+    "card_ref": null,
+    "set_name": "Topps Flagship 25/26",
+    "card_number": "111",
+    "player_name": "",
+    "variant": "base",
+    "grade": null,
+    "max_buy_sgd": 3.0,
+    "include_shipping": true,
+    "sources": [
+     "ebay",
+     "carousell_manual"
+    ],
+    "auctions": false,
+    "active": true,
+    "paused_until": null,
+    "exclude_keywords": [
+     "lot",
+     "reprint",
+     "custom",
+     "digital",
+     "proxy",
+     "you pick",
+     "choose"
+    ],
+    "search_query": "Topps Flagship 25-26 111"
+   },
+   {
+    "id": "W005",
+    "created_at": "2026-12-16T03:00:00Z",
+    "updated_at": "2026-12-16T03:00:00Z",
+    "card_ref": null,
+    "set_name": "Topps Flagship 25/26",
+    "card_number": "187",
+    "player_name": "",
+    "variant": "base",
+    "grade": null,
+    "max_buy_sgd": 3.0,
+    "include_shipping": true,
+    "sources": [
+     "ebay",
+     "carousell_manual"
+    ],
+    "auctions": false,
+    "active": false,
+    "paused_until": null,
+    "exclude_keywords": [
+     "lot",
+     "reprint",
+     "custom",
+     "digital",
+     "proxy",
+     "you pick",
+     "choose"
+    ],
+    "search_query": "Topps Flagship 25-26 187"
+   },
+   {
+    "id": "W006",
+    "created_at": "2026-12-16T03:00:00Z",
+    "updated_at": "2026-12-16T03:00:00Z",
+    "card_ref": null,
+    "set_name": "Topps Flagship 25/26",
+    "card_number": "191",
+    "player_name": "",
+    "variant": "base",
+    "grade": null,
+    "max_buy_sgd": 3.0,
+    "include_shipping": true,
+    "sources": [
+     "ebay",
+     "carousell_manual"
+    ],
+    "auctions": false,
+    "active": false,
+    "paused_until": null,
+    "exclude_keywords": [
+     "lot",
+     "reprint",
+     "custom",
+     "digital",
+     "proxy",
+     "you pick",
+     "choose"
+    ],
+    "search_query": "Topps Flagship 25-26 191"
+   },
+   {
+    "id": "W007",
+    "created_at": "2026-12-16T03:00:00Z",
+    "updated_at": "2026-12-16T03:00:00Z",
+    "card_ref": null,
+    "set_name": "Topps Disney Neon",
+    "card_number": "39",
+    "player_name": "",
+    "variant": "base",
+    "grade": null,
+    "max_buy_sgd": 3.0,
+    "include_shipping": true,
+    "sources": [
+     "ebay",
+     "carousell_manual"
+    ],
+    "auctions": false,
+    "active": true,
+    "paused_until": null,
+    "exclude_keywords": [
+     "lot",
+     "reprint",
+     "custom",
+     "digital",
+     "proxy",
+     "you pick",
+     "choose"
+    ],
+    "search_query": "Topps Disney Neon 39"
+   },
+   {
+    "id": "W008",
+    "created_at": "2026-12-16T03:00:00Z",
+    "updated_at": "2026-12-16T03:00:00Z",
+    "card_ref": null,
+    "set_name": "Topps Disney Neon",
+    "card_number": "40",
+    "player_name": "",
+    "variant": "base",
+    "grade": null,
+    "max_buy_sgd": 3.0,
+    "include_shipping": true,
+    "sources": [
+     "ebay",
+     "carousell_manual"
+    ],
+    "auctions": false,
+    "active": false,
+    "paused_until": null,
+    "exclude_keywords": [
+     "lot",
+     "reprint",
+     "custom",
+     "digital",
+     "proxy",
+     "you pick",
+     "choose"
+    ],
+    "search_query": "Topps Disney Neon 40"
+   },
+   {
+    "id": "W009",
+    "created_at": "2026-12-16T03:00:00Z",
+    "updated_at": "2026-12-16T03:00:00Z",
+    "card_ref": null,
+    "set_name": "Topps Disney Neon",
+    "card_number": "71",
+    "player_name": "",
+    "variant": "base",
+    "grade": null,
+    "max_buy_sgd": 3.0,
+    "include_shipping": true,
+    "sources": [
+     "ebay",
+     "carousell_manual"
+    ],
+    "auctions": false,
+    "active": false,
+    "paused_until": null,
+    "exclude_keywords": [
+     "lot",
+     "reprint",
+     "custom",
+     "digital",
+     "proxy",
+     "you pick",
+     "choose"
+    ],
+    "search_query": "Topps Disney Neon 71"
+   },
+   {
+    "id": "W010",
+    "created_at": "2026-12-16T03:00:00Z",
+    "updated_at": "2026-12-16T03:00:00Z",
+    "card_ref": null,
+    "set_name": "Topps Disney Neon",
+    "card_number": "77",
+    "player_name": "",
+    "variant": "base",
+    "grade": null,
+    "max_buy_sgd": 3.0,
+    "include_shipping": true,
+    "sources": [
+     "ebay",
+     "carousell_manual"
+    ],
+    "auctions": false,
+    "active": false,
+    "paused_until": null,
+    "exclude_keywords": [
+     "lot",
+     "reprint",
+     "custom",
+     "digital",
+     "proxy",
+     "you pick",
+     "choose"
+    ],
+    "search_query": "Topps Disney Neon 77"
+   },
+   {
+    "id": "W011",
+    "created_at": "2026-12-16T03:00:00Z",
+    "updated_at": "2026-12-16T03:00:00Z",
+    "card_ref": null,
+    "set_name": "Topps Disney Neon",
+    "card_number": "78",
+    "player_name": "",
+    "variant": "base",
+    "grade": null,
+    "max_buy_sgd": 3.0,
+    "include_shipping": true,
+    "sources": [
+     "ebay",
+     "carousell_manual"
+    ],
+    "auctions": false,
+    "active": false,
+    "paused_until": null,
+    "exclude_keywords": [
+     "lot",
+     "reprint",
+     "custom",
+     "digital",
+     "proxy",
+     "you pick",
+     "choose"
+    ],
+    "search_query": "Topps Disney Neon 78"
+   },
+   {
+    "id": "W012",
+    "created_at": "2026-12-16T03:00:00Z",
+    "updated_at": "2026-12-16T03:00:00Z",
+    "card_ref": null,
+    "set_name": "Topps Disney Neon",
+    "card_number": "103",
+    "player_name": "",
+    "variant": "base",
+    "grade": null,
+    "max_buy_sgd": 3.0,
+    "include_shipping": true,
+    "sources": [
+     "ebay",
+     "carousell_manual"
+    ],
+    "auctions": false,
+    "active": false,
+    "paused_until": null,
+    "exclude_keywords": [
+     "lot",
+     "reprint",
+     "custom",
+     "digital",
+     "proxy",
+     "you pick",
+     "choose"
+    ],
+    "search_query": "Topps Disney Neon 103"
+   },
+   {
+    "id": "W013",
+    "created_at": "2026-12-16T03:00:00Z",
+    "updated_at": "2026-12-16T03:00:00Z",
+    "card_ref": null,
+    "set_name": "Topps Disney Neon",
+    "card_number": "160",
+    "player_name": "",
+    "variant": "base",
+    "grade": null,
+    "max_buy_sgd": 3.0,
+    "include_shipping": true,
+    "sources": [
+     "ebay",
+     "carousell_manual"
+    ],
+    "auctions": false,
+    "active": false,
+    "paused_until": null,
+    "exclude_keywords": [
+     "lot",
+     "reprint",
+     "custom",
+     "digital",
+     "proxy",
+     "you pick",
+     "choose"
+    ],
+    "search_query": "Topps Disney Neon 160"
+   },
+   {
+    "id": "W014",
+    "created_at": "2026-12-16T03:00:00Z",
+    "updated_at": "2026-12-16T03:00:00Z",
+    "card_ref": null,
+    "set_name": "Topps Disney Neon",
+    "card_number": "173",
+    "player_name": "",
+    "variant": "base",
+    "grade": null,
+    "max_buy_sgd": 3.0,
+    "include_shipping": true,
+    "sources": [
+     "ebay",
+     "carousell_manual"
+    ],
+    "auctions": false,
+    "active": false,
+    "paused_until": null,
+    "exclude_keywords": [
+     "lot",
+     "reprint",
+     "custom",
+     "digital",
+     "proxy",
+     "you pick",
+     "choose"
+    ],
+    "search_query": "Topps Disney Neon 173"
+   },
+   {
+    "id": "W015",
+    "created_at": "2026-12-16T03:00:00Z",
+    "updated_at": "2026-12-16T03:00:00Z",
+    "card_ref": null,
+    "set_name": "Topps Disney Neon",
+    "card_number": "197",
+    "player_name": "",
+    "variant": "base",
+    "grade": null,
+    "max_buy_sgd": 3.0,
+    "include_shipping": true,
+    "sources": [
+     "ebay",
+     "carousell_manual"
+    ],
+    "auctions": false,
+    "active": false,
+    "paused_until": null,
+    "exclude_keywords": [
+     "lot",
+     "reprint",
+     "custom",
+     "digital",
+     "proxy",
+     "you pick",
+     "choose"
+    ],
+    "search_query": "Topps Disney Neon 197"
+   },
+   {
+    "id": "W016",
+    "created_at": "2026-12-16T03:00:00Z",
+    "updated_at": "2026-12-16T03:00:00Z",
+    "card_ref": null,
+    "set_name": "Topps Chrome UCC 24/25",
+    "card_number": "170",
+    "player_name": "Archie Gray",
+    "variant": "base",
+    "grade": "PSA 10",
+    "max_buy_sgd": 120.0,
+    "include_shipping": true,
+    "sources": [
+     "ebay",
+     "carousell_manual"
+    ],
+    "auctions": true,
+    "active": true,
+    "paused_until": null,
+    "exclude_keywords": [
+     "lot",
+     "reprint",
+     "custom",
+     "digital",
+     "proxy",
+     "you pick",
+     "choose"
+    ],
+    "search_query": "Topps Chrome UCC 24-25 170 Archie Gray PSA 10"
+   }
+  ]
+ }
+}

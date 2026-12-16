@@ -1,0 +1,84 @@
+name: Price Watch
+
+# Checks your watches on eBay (official Browse API) and writes data/price-watch.json for the app.
+# Changes from the app arrive as issues with the "cappd-watch" marker and are applied to data/watches.json.
+# Never buys anything. Keys live in repo secrets: EBAY_CLIENT_ID, EBAY_CLIENT_SECRET (+ optional TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID).
+
+on:
+  workflow_dispatch:          # "Check now"
+  issues:
+    types: [opened]
+  pull_request:
+    paths: ['scripts/price_watch*.py', 'tests/test_price_watch.py', 'tests/fixtures/price-watch/**', '.github/workflows/price-watch.yml']
+  # The schedule is OFF until you turn it on. To turn it on, remove the # from the two lines below.
+  # Runs every 30 minutes; the script itself waits for your check interval (Settings, default 2 hours).
+  # schedule:
+  #   - cron: '*/30 * * * *'
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m unittest tests/test_price_watch.py -v
+      - run: python3 scripts/price_watch.py --fixtures tests/fixtures/price-watch --dry-run --now 2026-12-16T04:00:00Z
+
+  apply-change:
+    # only Price Watch issues from the repo owner (the script checks the author too)
+    if: github.event_name == 'issues' && contains(github.event.issue.body, 'cappd-watch') && github.event.issue.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Apply the change
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/price_watch_cmds.py --event "$GITHUB_EVENT_PATH"
+      - name: Commit if changed
+        run: |
+          git diff --quiet data/watches.json data/price-watch-settings.json && exit 0
+          git config user.name 'cappd-bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/watches.json data/price-watch-settings.json
+          git commit -m 'Update price watches'
+          git pull --rebase origin main && git push
+
+  check:
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Unit tests
+        run: python3 -m unittest tests/test_price_watch.py
+      - name: Check listings
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 scripts/price_watch.py ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
+      - name: Commit if changed
+        run: |
+          git diff --quiet data/price-watch.json && exit 0
+          git config user.name 'cappd-bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/price-watch.json
+          git commit -m 'Price Watch check'
+          git pull --rebase origin main && git push
