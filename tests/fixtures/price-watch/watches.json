@@ -1,0 +1,326 @@
+{
+ "version": 1,
+ "updated_at": "2026-12-16T03:00:00Z",
+ "watches": [
+  {
+   "id": "W001",
+   "created_at": "2026-12-16T03:00:00Z",
+   "updated_at": "2026-12-16T03:00:00Z",
+   "card_ref": "merlin|Base|24",
+   "set_name": "Topps Merlin 25/26",
+   "card_number": "24",
+   "player_name": "Amadou Onana",
+   "variant": "base",
+   "grade": null,
+   "max_buy_sgd": 3.0,
+   "include_shipping": true,
+   "sources": [
+    "ebay",
+    "carousell_manual"
+   ],
+   "auctions": false,
+   "active": true,
+   "paused_until": null
+  },
+  {
+   "id": "W002",
+   "created_at": "2026-12-16T03:00:00Z",
+   "updated_at": "2026-12-16T03:00:00Z",
+   "card_ref": "merlin|Base|39",
+   "set_name": "Topps Merlin 25/26",
+   "card_number": "39",
+   "player_name": "Nathan Collins",
+   "variant": "base",
+   "grade": null,
+   "max_buy_sgd": 3.0,
+   "include_shipping": true,
+   "sources": [
+    "ebay",
+    "carousell_manual"
+   ],
+   "auctions": false,
+   "active": true,
+   "paused_until": null
+  },
+  {
+   "id": "W003",
+   "created_at": "2026-12-16T03:00:00Z",
+   "updated_at": "2026-12-16T03:00:00Z",
+   "card_ref": "merlin|Base|71",
+   "set_name": "Topps Merlin 25/26",
+   "card_number": "71",
+   "player_name": "Daniel Munoz",
+   "variant": "base",
+   "grade": null,
+   "max_buy_sgd": 3.0,
+   "include_shipping": true,
+   "sources": [
+    "ebay",
+    "carousell_manual"
+   ],
+   "auctions": false,
+   "active": false,
+   "paused_until": null
+  },
+  {
+   "id": "W004",
+   "created_at": "2026-12-16T03:00:00Z",
+   "updated_at": "2026-12-16T03:00:00Z",
+   "card_ref": null,
+   "set_name": "Topps Flagship 25/26",
+   "card_number": "111",
+   "player_name": "",
+   "variant": "base",
+   "grade": null,
+   "max_buy_sgd": 3.0,
+   "include_shipping": true,
+   "sources": [
+    "ebay",
+    "carousell_manual"
+   ],
+   "auctions": false,
+   "active": true,
+   "paused_until": null
+  },
+  {
+   "id": "W005",
+   "created_at": "2026-12-16T03:00:00Z",
+   "updated_at": "2026-12-16T03:00:00Z",
+   "card_ref": null,
+   "set_name": "Topps Flagship 25/26",
+   "card_number": "187",
+   "player_name": "",
+   "variant": "base",
+   "grade": null,
+   "max_buy_sgd": 3.0,
+   "include_shipping": true,
+   "sources": [
+    "ebay",
+    "carousell_manual"
+   ],
+   "auctions": false,
+   "active": false,
+   "paused_until": null
+  },
+  {
+   "id": "W006",
+   "created_at": "2026-12-16T03:00:00Z",
+   "updated_at": "2026-12-16T03:00:00Z",
+   "card_ref": null,
+   "set_name": "Topps Flagship 25/26",
+   "card_number": "191",
+   "player_name": "",
+   "variant": "base",
+   "grade": null,
+   "max_buy_sgd": 3.0,
+   "include_shipping": true,
+   "sources": [
+    "ebay",
+    "carousell_manual"
+   ],
+   "auctions": false,
+   "active": false,
+   "paused_until": null
+  },
+  {
+   "id": "W007",
+   "created_at": "2026-12-16T03:00:00Z",
+   "updated_at": "2026-12-16T03:00:00Z",
+   "card_ref": null,
+   "set_name": "Topps Disney Neon",
+   "card_number": "39",
+   "player_name": "",
+   "variant": "base",
+   "grade": null,
+   "max_buy_sgd": 3.0,
+   "include_shipping": true,
+   "sources": [
+    "ebay",
+    "carousell_manual"
+   ],
+   "auctions": false,
+   "active": true,
+   "paused_until": null
+  },
+  {
+   "id": "W008",
+   "created_at": "2026-12-16T03:00:00Z",
+   "updated_at": "2026-12-16T03:00:00Z",
+   "card_ref": null,
+   "set_name": "Topps Disney Neon",
+   "card_number": "40",
+   "player_name": "",
+   "variant": "base",
+   "grade": null,
+   "max_buy_sgd": 3.0,
+   "include_shipping": true,
+   "sources": [
+    "ebay",
+    "carousell_manual"
+   ],
+   "auctions": false,
+   "active": false,
+   "paused_until": null
+  },
+  {
+   "id": "W009",
+   "created_at": "2026-12-16T03:00:00Z",
+   "updated_at": "2026-12-16T03:00:00Z",
+   "card_ref": null,
+   "set_name": "Topps Disney Neon",
+   "card_number": "71",
+   "player_name": "",
+   "variant": "base",
+   "grade": null,
+   "max_buy_sgd": 3.0,
+   "include_shipping": true,
+   "sources": [
+    "ebay",
+    "carousell_manual"
+   ],
+   "auctions": false,
+   "active": false,
+   "paused_until": null
+  },
+  {
+   "id": "W010",
+   "created_at": "2026-12-16T03:00:00Z",
+   "updated_at": "2026-12-16T03:00:00Z",
+   "card_ref": null,
+   "set_name": "Topps Disney Neon",
+   "card_number": "77",
+   "player_name": "",
+   "variant": "base",
+   "grade": null,
+   "max_buy_sgd": 3.0,
+   "include_shipping": true,
+   "sources": [
+    "ebay",
+    "carousell_manual"
+   ],
+   "auctions": false,
+   "active": false,
+   "paused_until": null
+  },
+  {
+   "id": "W011",
+   "created_at": "2026-12-16T03:00:00Z",
+   "updated_at": "2026-12-16T03:00:00Z",
+   "card_ref": null,
+   "set_name": "Topps Disney Neon",
+   "card_number": "78",
+   "player_name": "",
+   "variant": "base",
+   "grade": null,
+   "max_buy_sgd": 3.0,
+   "include_shipping": true,
+   "sources": [
+    "ebay",
+    "carousell_manual"
+   ],
+   "auctions": false,
+   "active": false,
+   "paused_until": null
+  },
+  {
+   "id": "W012",
+   "created_at": "2026-12-16T03:00:00Z",
+   "updated_at": "2026-12-16T03:00:00Z",
+   "card_ref": null,
+   "set_name": "Topps Disney Neon",
+   "card_number": "103",
+   "player_name": "",
+   "variant": "base",
+   "grade": null,
+   "max_buy_sgd": 3.0,
+   "include_shipping": true,
+   "sources": [
+    "ebay",
+    "carousell_manual"
+   ],
+   "auctions": false,
+   "active": false,
+   "paused_until": null
+  },
+  {
+   "id": "W013",
+   "created_at": "2026-12-16T03:00:00Z",
+   "updated_at": "2026-12-16T03:00:00Z",
+   "card_ref": null,
+   "set_name": "Topps Disney Neon",
+   "card_number": "160",
+   "player_name": "",
+   "variant": "base",
+   "grade": null,
+   "max_buy_sgd": 3.0,
+   "include_shipping": true,
+   "sources": [
+    "ebay",
+    "carousell_manual"
+   ],
+   "auctions": false,
+   "active": false,
+   "paused_until": null
+  },
+  {
+   "id": "W014",
+   "created_at": "2026-12-16T03:00:00Z",
+   "updated_at": "2026-12-16T03:00:00Z",
+   "card_ref": null,
+   "set_name": "Topps Disney Neon",
+   "card_number": "173",
+   "player_name": "",
+   "variant": "base",
+   "grade": null,
+   "max_buy_sgd": 3.0,
+   "include_shipping": true,
+   "sources": [
+    "ebay",
+    "carousell_manual"
+   ],
+   "auctions": false,
+   "active": false,
+   "paused_until": null
+  },
+  {
+   "id": "W015",
+   "created_at": "2026-12-16T03:00:00Z",
+   "updated_at": "2026-12-16T03:00:00Z",
+   "card_ref": null,
+   "set_name": "Topps Disney Neon",
+   "card_number": "197",
+   "player_name": "",
+   "variant": "base",
+   "grade": null,
+   "max_buy_sgd": 3.0,
+   "include_shipping": true,
+   "sources": [
+    "ebay",
+    "carousell_manual"
+   ],
+   "auctions": false,
+   "active": false,
+   "paused_until": null
+  },
+  {
+   "id": "W016",
+   "created_at": "2026-12-16T03:00:00Z",
+   "updated_at": "2026-12-16T03:00:00Z",
+   "card_ref": null,
+   "set_name": "Topps Chrome UCC 24/25",
+   "card_number": "170",
+   "player_name": "Archie Gray",
+   "variant": "base",
+   "grade": "PSA 10",
+   "max_buy_sgd": 120.0,
+   "include_shipping": true,
+   "sources": [
+    "ebay",
+    "carousell_manual"
+   ],
+   "auctions": true,
+   "active": true,
+   "paused_until": null
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "interval_minutes": 120,
+ "quiet_hours": {
+  "start": "23:00",
+  "end": "08:00"
+ },
+ "fx_refresh_hours": 24,
+ "fx_stale_hours": 48,
+ "max_results": 20,
+ "daily_call_budget": 4500,
+ "price_drop_realert": 0.1,
+ "max_pushes_per_run": 10,
+ "default_exclude_keywords": [
+  "lot",
+  "reprint",
+  "custom",
+  "digital",
+  "proxy",
+  "you pick",
+  "choose"
+ ],
+ "sources": {
+  "ebay": {
+   "enabled": true,
+   "marketplaces": [
+    "EBAY_GB"
+   ],
+   "fee_pct": 0,
+   "fee_flat_sgd": 0
+  },
+  "carousell_manual": {
+   "enabled": true
+  }
+ },
+ "telegram": {
+  "enabled": false
+ },
+ "allowed_users": []
+}

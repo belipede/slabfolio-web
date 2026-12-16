@@ -1,0 +1,13 @@
+{
+ "updated_at": null,
+ "fx": {
+  "rates": {}
+ },
+ "last_run": null,
+ "watches": {},
+ "matches": {},
+ "needs_checking": [],
+ "alerts": [],
+ "deliveries": [],
+ "calls": {}
+}
