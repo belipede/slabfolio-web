@@ -1,5 +1,5 @@
 {
-"pulled":"2026-12-16T21:03:57Z",
+"pulled":"2026-12-17T05:51:49Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -27,6 +27,397 @@
 },
 {
 "k":"football",
+"t":"The consequence of the Premier League’s latest revolution",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/premier-league-arsenal-manchester-united-liverpool-chelsea-transfers-b3103751.html",
+"d":"2026-12-17T04:31:44Z",
+"n":[
+"delaney",
+"english",
+"europe",
+"miguel"
+]
+},
+{
+"k":"football",
+"t":"How Liverpool’s unlikely lads shone to continue great Carabao Cup tradition",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/liverpool-bournemouth-carabao-cup-result-report-b3104189.html",
+"d":"2026-12-17T04:26:36Z",
+"n":[
+"andoni",
+"bournemouth",
+"carabao",
+"iraola",
+"james",
+"jurgen",
+"klopp",
+"liverpool",
+"mcconnell"
+]
+},
+{
+"k":"football",
+"t":"Why Arsenal & Man City enter play-offs without fear",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-17T00:20:59Z",
+"n":[
+"arsenal",
+"city",
+"man",
+"manchester",
+"women"
+]
+},
+{
+"k":"football",
+"t":"'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-16T23:56:54Z",
+"n":[
+"anfield",
+"efl",
+"liverpool",
+"nyoni",
+"special",
+"teenager",
+"trey"
+]
+},
+{
+"k":"football",
+"t":"Earps saves FIVE penalties after London City return",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
+"d":"2026-12-16T23:42:00Z",
+"n":[
+"city",
+"earps",
+"five",
+"london"
+]
+},
+{
+"k":"football",
+"t":"Alessia Russo grabs Champions League hat-trick but Man City drop into play-offs",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/womens-champions-league-arsenal-man-city-chelsea-b3104214.html",
+"d":"2026-12-16T23:24:37Z",
+"n":[
+"alessia",
+"barcelona",
+"bayern",
+"chelsea",
+"city",
+"lyonnes",
+"man",
+"munich",
+"ol",
+"russo",
+"second"
+]
+},
+{
+"k":"football",
+"t":"Man Utd target Schlotterbeck move - Thursday's gossip",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-16T23:24:15Z",
+"n":[
+"arsenal",
+"borussia",
+"dortmund",
+"havertz",
+"kai",
+"man",
+"manchester",
+"martin",
+"nico",
+"odegaard",
+"schlotterbeck",
+"thursday",
+"united",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"Barca suffer Bayern defeat for first time since 2025 WCL final",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
+"d":"2026-12-16T23:15:00Z",
+"n":[
+"barca",
+"bayern",
+"wcl"
+]
+},
+{
+"k":"football",
+"t":"Redknapp: Nyoni could be Liverpool's No 6 for next decade",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp",
+"d":"2026-12-16T23:11:00Z",
+"n":[
+"jamie",
+"liverpool",
+"nyoni",
+"redknapp",
+"trey"
+]
+},
+{
+"k":"football",
+"t":"Scott McTominay sent off and left bloodied in heated Coppa Italia clash",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/scott-mctominay-red-card-napoli-fiorentina-b3104210.html",
+"d":"2026-12-16T23:07:42Z",
+"n":[
+"coppa",
+"fernandes",
+"fiorentina",
+"italia",
+"mctominay",
+"scotland",
+"scott",
+"viery"
+]
+},
+{
+"k":"football",
+"t":"Papers: Man Utd make Dortmund defender prime January target",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13624651/xxxx-paper-talk",
+"d":"2026-12-16T23:00:00Z",
+"n":[
+"dortmund",
+"man",
+"papers",
+"thursday",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"Carabao Cup draw: Start time, ball numbers and how to watch as teams learn semi-final fate",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/carabao-cup-semi-final-draw-date-time-watch-b3103663.html",
+"d":"2026-12-16T22:14:43Z",
+"n":[
+"carabao",
+"city",
+"man",
+"start",
+"wembley"
+]
+},
+{
+"k":"football",
+"t":"Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
+"d":"2026-12-16T22:02:35Z",
+"n":[
+"austria",
+"bayern",
+"carlotta",
+"chelsea",
+"city",
+"goals",
+"khadija",
+"manches",
+"manchester",
+"munich",
+"shaw",
+"vienna",
+"wamser",
+"wcl",
+"women"
+]
+},
+{
+"k":"football",
+"t":"Liverpool latest: Munoz can make difference up top, says Iraola",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2026-12-16T22:00:00Z",
+"n":[
+"iraola",
+"liverpool",
+"munoz"
+]
+},
+{
+"k":"football",
+"t":"Arsenal latest: Quinten Timber hails twin Jurrien as world's best right-back",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2026-12-16T22:00:00Z",
+"n":[
+"arsenal",
+"jurrien",
+"quinten",
+"timber"
+]
+},
+{
+"k":"football",
+"t":"Sunderland latest: Talbi out for up to four weeks as Isidor faces assessment",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2026-12-16T22:00:00Z",
+"n":[
+"isidor",
+"sunderland",
+"talbi"
+]
+},
+{
+"k":"football",
+"t":"Chelsea emphatically secure WCL quarters spot with big win in Belgium",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/oud-heverlee-leuven-ladies-vs-chelsea-women/report/578281",
+"d":"2026-12-16T22:00:00Z",
+"n":[
+"belgium",
+"chelsea",
+"leuven",
+"oh",
+"wcl",
+"women"
+]
+},
+{
+"k":"football",
+"t":"Russo nets hat-trick as Arsenal earn place in WCL knockout play-offs",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/report/578279",
+"d":"2026-12-16T22:00:00Z",
+"n":[
+"alessia",
+"arsenal",
+"inter",
+"milan",
+"russo",
+"wcl",
+"women"
+]
+},
+{
+"k":"football",
+"t":"Man City drop into WCL play-offs despite Austria Wien victory",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/manchester-city-women-vs-austria-wien-women/report/578280",
+"d":"2026-12-16T22:00:00Z",
+"n":[
+"austria",
+"city",
+"joie",
+"man",
+"stadium",
+"wcl",
+"wien",
+"women"
+]
+},
+{
+"k":"football",
+"t":"Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
+"d":"2026-12-16T21:58:46Z",
+"n":[
+"andoni",
+"anfield",
+"bournemouth",
+"carabao",
+"frustrations",
+"iraola",
+"liverpool",
+"munoz"
+]
+},
+{
+"k":"football",
+"t":"Munoz scores twice to help Liverpool into Carabao Cup semi-finals",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
+"d":"2026-12-16T21:57:00Z",
+"n":[
+"anfield",
+"bournemouth",
+"carabao",
+"liverpool",
+"munoz",
+"victor"
+]
+},
+{
+"k":"football",
+"t":"Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
+"d":"2026-12-16T21:41:46Z",
+"n":[
+"but",
+"carabao",
+"conference",
+"crystal",
+"fa",
+"frank",
+"palace",
+"quinten",
+"sunderland",
+"thomas",
+"timber"
+]
+},
+{
+"k":"football",
+"t":"Palace latest: Have Eagles gained edge over Sunderland in battle of strugglers?",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+"d":"2026-12-16T21:40:00Z",
+"n":[
+"eagles",
+"palace",
+"sunderland"
+]
+},
+{
+"k":"football",
+"t":"Crystal Palace seal Carabao Cup semi-final place with victory over Sunderland",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/crystal-palace-sunderland-carabao-cup-semi-finals-b3104179.html",
+"d":"2026-12-16T21:38:41Z",
+"n":[
+"carabao",
+"crystal",
+"palace",
+"quinten",
+"sunderland",
+"timber"
+]
+},
+{
+"k":"football",
+"t":"Timber stunner sends Palace past Sunderland into Carabao Cup semis",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/crystal-palace-vs-sunderland/report/579048",
+"d":"2026-12-16T21:36:00Z",
+"n":[
+"carabao",
+"crystal",
+"palace",
+"quinten",
+"sunderland",
+"timber"
+]
+},
+{
+"k":"football",
 "t":"Liverpool v Bournemouth LIVE: James McConnell sparks two-goal Reds blitz in Carabao Cup quarter-final",
 "s":"The Independent",
 "u":"https://www.independent.co.uk/sport/football/liverpool-bournemouth-live-score-updates-carabao-cup-result-b3104055.html",
@@ -46,25 +437,15 @@
 },
 {
 "k":"football",
-"t":"Man Utd target Schlotterbeck move - Thursday's gossip",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-16T20:49:20Z",
+"t":"Ronaldo reaches 990 career goals in Al Nassr win – or is it 991?",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13624564/cristiano-ronaldo-al-nassr-forward-reaches-990-career-goals-with-saudi-pro-league-double-or-is-it-991",
+"d":"2026-12-16T21:00:00Z",
 "n":[
-"arsenal",
-"borussia",
-"dortmund",
-"havertz",
-"kai",
-"man",
-"manchester",
-"martin",
-"nico",
-"odegaard",
-"schlotterbeck",
-"thursday",
-"united",
-"utd"
+"al",
+"cristiano",
+"nassr",
+"ronaldo"
 ]
 },
 {
@@ -466,20 +847,6 @@
 },
 {
 "k":"football",
-"t":"Carabao Cup draw: Start time, ball numbers and how to watch as teams learn semi-final fate",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/carabao-cup-semi-final-draw-date-time-watch-b3103663.html",
-"d":"2026-12-16T16:08:04Z",
-"n":[
-"carabao",
-"city",
-"man",
-"start",
-"wembley"
-]
-},
-{
-"k":"football",
 "t":"Fifa to revamp Peace Prize after Trump controversy",
 "s":"BBC Sport",
 "u":"https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
@@ -785,19 +1152,6 @@
 "project",
 "st",
 "united"
-]
-},
-{
-"k":"football",
-"t":"The consequence of the Premier League’s latest revolution",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/premier-league-arsenal-manchester-united-liverpool-chelsea-transfers-b3103751.html",
-"d":"2026-12-16T12:15:47Z",
-"n":[
-"delaney",
-"english",
-"europe",
-"miguel"
 ]
 },
 {
@@ -1350,20 +1704,6 @@
 },
 {
 "k":"football",
-"t":"Sunderland latest: Le Bris missing Le Fee and Xhaka for quarter-final",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2026-12-15T22:00:00Z",
-"n":[
-"bris",
-"fee",
-"le",
-"sunderland",
-"xhaka"
-]
-},
-{
-"k":"football",
 "t":"Swansea City stronger after Matos exit - Gorringe",
 "s":"BBC Sport",
 "u":"https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o?at_medium=RSS&at_campaign=rss",
@@ -1464,17 +1804,6 @@
 },
 {
 "k":"football",
-"t":"Carpenter ready for Chelsea's 'must-win' match in Champions League",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
-"d":"2026-12-15T18:00:00Z",
-"n":[
-"carpenter",
-"chelsea"
-]
-},
-{
-"k":"football",
 "t":"Rui Pinto to lose safe house after Portuguese authorities confirm end of protected status",
 "s":"The Guardian",
 "u":"https://www.theguardian.com/football/2026/dec/15/rui-pinto-lose-safe-house-portuguese-authorities-end-protected-witness-status-whistleblower-manchester-city",
@@ -1513,19 +1842,6 @@
 "emery",
 "talk",
 "villa"
-]
-},
-{
-"k":"football",
-"t":"Arsenal latest: Gunners intensifying Nusa interest - Transfer Talk Podcast",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2026-12-15T17:00:00Z",
-"n":[
-"arsenal",
-"gunners",
-"nusa",
-"talk"
 ]
 },
 {
@@ -1639,17 +1955,6 @@
 "bournemouth",
 "cherries",
 "rose"
-]
-},
-{
-"k":"football",
-"t":"Palace latest: Frank wants two-legged semi-finals scrapped",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-"d":"2026-12-15T16:00:00Z",
-"n":[
-"frank",
-"palace"
 ]
 },
 {
@@ -1811,20 +2116,6 @@
 "intercontinental",
 "sign",
 "world"
-]
-},
-{
-"k":"football",
-"t":"Liverpool latest: Van Dijk and Gravenberch not ready to return vs Bournemouth",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2026-12-15T13:50:00Z",
-"n":[
-"bournemouth",
-"dijk",
-"gravenberch",
-"liverpool",
-"van"
 ]
 },
 {
@@ -6199,269 +6490,6 @@
 "ham",
 "parker",
 "west"
-]
-},
-{
-"k":"football",
-"t":"England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-11T17:44:45Z",
-"n":[
-"colombia",
-"denmark",
-"england",
-"lionesses",
-"morocco",
-"women",
-"world"
-]
-},
-{
-"k":"football",
-"t":"Coventry to file report to Premier League over Man United delay",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/coventry-man-united-protest-delay-frank-lampard-premier-league-b3101321.html",
-"d":"2026-12-11T17:44:29Z",
-"n":[
-"coventry",
-"frank",
-"lampard",
-"man",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Clubs reminded kicking spare balls will be punished",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-11T17:42:04Z",
-"n":[
-"clubs"
-]
-},
-{
-"k":"football",
-"t":"Netflix wins US broadcast rights for 2030 and 2034 World Cups after $4 billion bid",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/netflix-usa-world-cup-broadcasting-rights-b3101341.html",
-"d":"2026-12-11T17:38:16Z",
-"n":[
-"cups",
-"netflix",
-"us",
-"world"
-]
-},
-{
-"k":"football",
-"t":"Premier League news: standards are ‘monster we created’, says Arteta; display at Chelsea was ‘red flag’, says Iraola",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
-"d":"2026-12-11T17:13:38Z",
-"n":[
-"arsenal",
-"arteta",
-"chelsea",
-"continue",
-"iraola",
-"liverpool"
-]
-},
-{
-"k":"football",
-"t":"Fernandez pays tribute to Maresca ahead of Chelsea reunion",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13622733/enzo-fernandez-praises-man-city-boss-enzo-maresca-ahead-of-their-reunion-with-former-club-chelsea",
-"d":"2026-12-11T17:10:00Z",
-"n":[
-"chelsea",
-"city",
-"enzo",
-"fernandez",
-"manchester",
-"maresca"
-]
-},
-{
-"k":"football",
-"t":"Rosenior, a Paris derby and the Ligue 1 title race",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-11T16:57:15Z",
-"n":[
-"fc",
-"liam",
-"ligue",
-"paris",
-"psg",
-"rosenior"
-]
-},
-{
-"k":"football",
-"t":"Fifa abandons plans to introduce Folarin Balogun amendment on red cards",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/11/fifa-abandons-plans-to-introduce-folarin-balogun-amendment-on-red-cards",
-"d":"2026-12-11T16:39:52Z",
-"n":[
-"balogun",
-"belgian",
-"doha",
-"fa",
-"fifa",
-"folarin",
-"guardian",
-"legal",
-"multiple",
-"zurich"
-]
-},
-{
-"k":"football",
-"t":"Man City auditors under investigation by watchdog over financial breaches",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/man-city-accounts-auditors-investigation-frc-b3101282.html",
-"d":"2026-12-11T16:29:16Z",
-"n":[
-"city",
-"man",
-"manchester"
-]
-},
-{
-"k":"football",
-"t":"Man Utd in 'a race to believe' - Pochettino",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-11T16:19:28Z",
-"n":[
-"man",
-"manchester",
-"mauricio",
-"pochettino",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Football Daily",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sounds/play/m0035lts?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-11T16:10:00Z",
-"n":[
-"ali",
-"bruce-ball",
-"daily",
-"dennis",
-"ian",
-"john",
-"murray"
-]
-},
-{
-"k":"football",
-"t":"Hibs & Rangers investigated over pyro incidents",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/ckz7457pqxw8o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-11T16:02:01Z",
-"n":[
-"hibernian",
-"hibs",
-"professional",
-"rangers",
-"scottish",
-"sports"
-]
-},
-{
-"k":"football",
-"t":"Coventry to file report over Man Utd delay",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-11T15:59:58Z",
-"n":[
-"coventry",
-"man",
-"manchester",
-"saturday",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"FA Cup third-round schedule announced as TV picks and kick-off times confirmed",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/fa-cup-third-round-tv-channels-schedule-b3101216.html",
-"d":"2026-12-11T15:57:31Z",
-"n":[
-"fa",
-"fixtures",
-"tv"
-]
-},
-{
-"k":"football",
-"t":"Gray guards against 'knee-jerk' January decisions",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cmkgd0glye7no?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-11T15:47:41Z",
-"n":[
-"david",
-"gray",
-"kilmarnock"
-]
-},
-{
-"k":"football",
-"t":"Investigation opened into auditors of Manchester City’s accounts",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/11/investigation-opened-into-auditors-of-manchester-city-accounts",
-"d":"2026-12-11T15:34:14Z",
-"n":[
-"bdo",
-"city",
-"continue",
-"council",
-"financial",
-"frc",
-"investigation",
-"manchester",
-"reporting"
-]
-},
-{
-"k":"football",
-"t":"Another Liverpool sporting director leaves club after £670m transfer spend",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/liverpool-transfers-pedro-marques-richard-hughes-b3101193.html",
-"d":"2026-12-11T15:00:14Z",
-"n":[
-"another",
-"hughes",
-"liverpool",
-"marques",
-"pedro",
-"richard"
-]
-},
-{
-"k":"football",
-"t":"When is the Women’s World Cup draw? Start time, confirmed pots and England’s special rule",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/womens-world-cup-draw-start-time-pots-b3098998.html",
-"d":"2026-12-11T14:59:32Z",
-"n":[
-"england",
-"lionesses",
-"pot",
-"spain",
-"start",
-"women",
-"world"
 ]
 },
 {
