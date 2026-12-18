@@ -1,5 +1,5 @@
 {
-"pulled":"2026-12-17T22:04:41Z",
+"pulled":"2026-12-18T05:22:25Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -27,6 +27,213 @@
 },
 {
 "k":"football",
+"t":"Premier League: 10 things to look out for this weekend",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
+"d":"2026-12-18T00:01:51Z",
+"n":[
+"although",
+"brentford",
+"buoyant",
+"chelsea",
+"city",
+"di",
+"fofana",
+"griffin",
+"hull",
+"james",
+"malick",
+"newcastle",
+"park",
+"st",
+"sunderland",
+"villa"
+]
+},
+{
+"k":"football",
+"t":"Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
+"d":"2026-12-17T23:52:00Z",
+"n":[
+"ausilio",
+"friday",
+"inter",
+"man",
+"papers",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"Netflix seals US rights for 2030 and 2034 World Cups",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/netflix-fifa-world-cup-usa-rights-deal-infantino-b3104918.html",
+"d":"2026-12-17T23:15:04Z",
+"n":[
+"cups",
+"fifa",
+"netflix",
+"us",
+"world"
+]
+},
+{
+"k":"football",
+"t":"Vrancken's side keep believing to secure landmark win",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-17T23:14:55Z",
+"n":[
+"conference",
+"hearts",
+"vrancken",
+"wouter"
+]
+},
+{
+"k":"football",
+"t":"Netflix wins US rights for 2030 & 2034 World Cups",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-17T23:09:32Z",
+"n":[
+"cups",
+"netflix",
+"states",
+"united",
+"us",
+"world"
+]
+},
+{
+"k":"football",
+"t":"Carabao Cup draw LIVE: Liverpool and Everton denied derby showdown as semi-final ties decided",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/carabao-cup-semi-final-draw-live-fleetwood-everton-liverpool-man-city-b3104805.html",
+"d":"2026-12-17T23:07:17Z",
+"n":[
+"carabao",
+"city",
+"crystal",
+"everton",
+"live",
+"liverpool",
+"manchester",
+"palace"
+]
+},
+{
+"k":"football",
+"t":"Liverpool and Everton denied derby showdown in Carabao Cup semi-final draw",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/carabao-cup-draw-semi-final-liverpool-everton-man-city-palace-b3104934.html",
+"d":"2026-12-17T23:04:14Z",
+"n":[
+"carabao",
+"everton",
+"liverpool",
+"merseyside",
+"wembley"
+]
+},
+{
+"k":"football",
+"t":"Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+"d":"2026-12-17T22:58:00Z",
+"n":[
+"arsenal",
+"centre",
+"live",
+"nusa"
+]
+},
+{
+"k":"football",
+"t":"Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-17T22:30:26Z",
+"n":[
+"carabao",
+"city",
+"crystal",
+"efl",
+"everton",
+"holders",
+"liverpool",
+"man",
+"manchester",
+"palace"
+]
+},
+{
+"k":"football",
+"t":"Hearts win at Pafos to progress to Conference League play-offs",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/pafos-vs-hearts/report/577988",
+"d":"2026-12-17T22:30:00Z",
+"n":[
+"conference",
+"cyprus",
+"hearts",
+"pafos"
+]
+},
+{
+"k":"football",
+"t":"Brighton reach Conference League last-16 with nervy draw against Panathinaikos",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/panathinaikos-vs-brighton-conference-league-result-b3104920.html",
+"d":"2026-12-17T22:27:04Z",
+"n":[
+"brighton",
+"conference",
+"panathinaikos",
+"seagulls"
+]
+},
+{
+"k":"football",
+"t":"Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe: Conference League: league phase finale – as it happened",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
+"d":"2026-12-17T22:22:46Z",
+"n":[
+"ajax",
+"brighton",
+"conference",
+"efl",
+"everton",
+"fleetwood",
+"getafe",
+"hearts",
+"kuopion",
+"kups",
+"palloseura",
+"panathinaikos",
+"town",
+"you"
+]
+},
+{
+"k":"football",
+"t":"Carabao Cup semis confirmed with a possible Merseyside derby final!",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
+"d":"2026-12-17T22:21:00Z",
+"n":[
+"carabao",
+"everton",
+"liverpool",
+"merseyside"
+]
+},
+{
+"k":"football",
 "t":"Fleetwood’s fairytale Carabao Cup run brought to crashing end by Everton",
 "s":"The Independent",
 "u":"https://www.independent.co.uk/sport/football/fleetwood-everton-score-result-carabao-cup-b3104913.html",
@@ -44,21 +251,20 @@
 },
 {
 "k":"football",
-"t":"Carabao Cup draw LIVE: Semi-finalists to learn opponents after Everton thrash minnows Fleetwood",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/carabao-cup-semi-final-draw-live-fleetwood-everton-liverpool-man-city-b3104805.html",
-"d":"2026-12-17T21:57:35Z",
+"t":"Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
+"d":"2026-12-17T21:57:43Z",
 "n":[
+"army",
+"arsenal",
+"barry",
 "carabao",
-"city",
-"crystal",
+"cod",
 "everton",
 "fleetwood",
-"live",
-"liverpool",
-"manchester",
-"palace",
-"semi-finalists"
+"if",
+"two"
 ]
 },
 {
@@ -77,15 +283,17 @@
 },
 {
 "k":"football",
-"t":"Barry scores twice as Everton cruise into Carabao Cup semi-finals",
+"t":"Barry scores twice as Everton ease into Carabao Cup semi-finals",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
 "d":"2026-12-17T21:55:00Z",
 "n":[
 "barry",
 "carabao",
+"city",
 "everton",
 "fleetwood",
+"manchester",
 "thierno",
 "town"
 ]
@@ -118,34 +326,6 @@
 },
 {
 "k":"football",
-"t":"Panathinaikos v Brighton, Ajax v Getafe: Conference League: league phase finale – live",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
-"d":"2026-12-17T21:51:08Z",
-"n":[
-"ajax",
-"brighton",
-"carabao",
-"conference",
-"daily",
-"efl",
-"email",
-"everton",
-"fleetwood",
-"getafe",
-"gmt",
-"kuopion",
-"kups",
-"palloseura",
-"panathinaikos",
-"sarah",
-"town",
-"updates",
-"you"
-]
-},
-{
-"k":"football",
 "t":"RB Leipzig chief insists Arsenal transfer target Antonio Nusa is going nowhere in January",
 "s":"The Independent",
 "u":"https://www.independent.co.uk/sport/football/antonio-nusa-arsenal-transfer-news-rb-leipzig-b3104906.html",
@@ -156,6 +336,18 @@
 "leipzig",
 "nusa",
 "rb"
+]
+},
+{
+"k":"football",
+"t":"Brighton into Conference League last 16 after draw at Panathinaikos",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/panathinaikos-vs-brighton-and-hove-albion/report/577989",
+"d":"2026-12-17T21:30:00Z",
+"n":[
+"brighton",
+"conference",
+"panathinaikos"
 ]
 },
 {
@@ -1325,21 +1517,6 @@
 },
 {
 "k":"football",
-"t":"Transfer Centre LIVE! Barcelona's Balde discusses future amid Man Utd links",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-"d":"2026-12-17T07:40:00Z",
-"n":[
-"balde",
-"barcelona",
-"centre",
-"live",
-"man",
-"utd"
-]
-},
-{
-"k":"football",
 "t":"Tahirovic 'rejected Old Firm' to join Genk - gossip",
 "s":"BBC Sport",
 "u":"https://www.bbc.co.uk/sport/football/articles/cr8688q9yxleo?at_medium=RSS&at_campaign=rss",
@@ -1372,15 +1549,15 @@
 },
 {
 "k":"football",
-"t":"Euro latest: McTominay apologises after violent red card in Coppa Italia loss",
+"t":"Euro latest: Endrick reasserts desire to leave Real Madrid after cup win",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
 "d":"2026-12-17T07:15:00Z",
 "n":[
-"coppa",
+"endrick",
 "euro",
-"italia",
-"mctominay"
+"madrid",
+"real"
 ]
 },
 {
@@ -1619,6 +1796,18 @@
 "wamser",
 "wcl",
 "women"
+]
+},
+{
+"k":"football",
+"t":"Brighton latest: Hurzeler delighted as they ‘finish the job’ in Conference League",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+"d":"2026-12-16T22:00:00Z",
+"n":[
+"brighton",
+"conference",
+"hurzeler"
 ]
 },
 {
@@ -5848,18 +6037,6 @@
 },
 {
 "k":"football",
-"t":"Brighton latest: 'We outplayed Everton for 70 minutes,' says Hurzeler",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-"d":"2026-12-13T16:50:00Z",
-"n":[
-"brighton",
-"everton",
-"hurzeler"
-]
-},
-{
-"k":"football",
 "t":"Brighton rediscover goalscoring touch to sink Everton and soar back up to third",
 "s":"The Guardian",
 "u":"https://www.theguardian.com/football/2026/dec/13/brighton-everton-premier-league-match-report",
@@ -6268,237 +6445,6 @@
 "fulham",
 "keane",
 "lewis-potter"
-]
-},
-{
-"k":"football",
-"t":"Catch up on Saturday's Match of the Day",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/iplayer/episode/m0035m4p?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-12T23:30:45Z",
-"n":[
-"brentford",
-"catch",
-"chelsea",
-"city",
-"day",
-"fulham",
-"ipswich",
-"leeds",
-"liverpool",
-"man",
-"match",
-"newcastle",
-"saturday"
-]
-},
-{
-"k":"football",
-"t":"MacPhee proves key as Chelsea enjoy set-piece success - analysis",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cqp9delrkm3po?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-12T23:30:45Z",
-"n":[
-"austin",
-"chelsea",
-"city",
-"coady",
-"conor",
-"day",
-"hitzlsperger",
-"macphee",
-"manchester",
-"match",
-"speaking",
-"thomas"
-]
-},
-{
-"k":"football",
-"t":"European football: López and Jesus star as Barcelona hit Málaga for six",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
-"d":"2026-12-12T22:31:06Z",
-"n":[
-"adeyemi",
-"augsburg",
-"barca",
-"barcelona",
-"dortmund",
-"european",
-"fermin",
-"flick",
-"gabriel",
-"hansi",
-"jesus",
-"karim",
-"la",
-"liga",
-"ligue",
-"lopez",
-"madrid",
-"malaga",
-"osasuna",
-"paris",
-"psg",
-"raphinha",
-"real",
-"veerman"
-]
-},
-{
-"k":"football",
-"t":"Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13623224/arsenal-transfer-news-real-madrid-star-vinicius-jr-off-the-table-as-club-draw-up-eight-man-january-shortlist-of-forward-targets-paper-talk",
-"d":"2026-12-12T22:10:00Z",
-"n":[
-"arsenal",
-"jr",
-"papers",
-"sunday",
-"vini"
-]
-},
-{
-"k":"football",
-"t":"Gary Neville on Rogers and Palmer",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13623223/gary-neville-says-chelsea-duo-cole-palmer-and-morgan-rogers-must-build-on-man-city-goals-after-difficult-week",
-"d":"2026-12-12T21:49:00Z",
-"n":[
-"chelsea",
-"city",
-"cole",
-"gary",
-"man",
-"morgan",
-"neville",
-"palmer",
-"rogers"
-]
-},
-{
-"k":"football",
-"t":"Drama, chaos and uncertainty - a game to sum up Man City's season",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-12T21:19:01Z",
-"n":[
-"chelsea",
-"city",
-"drama",
-"enzo",
-"man",
-"manchester",
-"maresca"
-]
-},
-{
-"k":"football",
-"t":"Manchester City’s Enzo Maresca will accept long VAR delays if decisions are correct",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/12/manchester-city-enzo-maresca-happy-lengthy-var-delays-if-decisions-correct-chelsea",
-"d":"2026-12-12T21:15:24Z",
-"n":[
-"alonso",
-"chelsea",
-"city",
-"colwill",
-"enzo",
-"manchester",
-"maresca",
-"var"
-]
-},
-{
-"k":"football",
-"t":"No Lankshear, no problem for Boro - Sam Parkin's EFL takeaways",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-12T21:04:19Z",
-"n":[
-"boro",
-"championship",
-"efl",
-"final",
-"lankshear",
-"luton",
-"northampton",
-"one",
-"parkin",
-"sam",
-"swindon",
-"two"
-]
-},
-{
-"k":"football",
-"t":"Man City draw with Chelsea in six-goal thriller after late own goal",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-12T21:01:48Z",
-"n":[
-"chelsea",
-"city",
-"colwill",
-"etihad",
-"levi",
-"man",
-"manchester",
-"stadium"
-]
-},
-{
-"k":"football",
-"t":"Morgan Rogers and Cole Palmer respond after Gary Neville’s ‘arrogance’ claim on hotel incident",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/morgan-rogers-cole-palmer-gary-neville-nightclub-b3101680.html",
-"d":"2026-12-12T20:48:11Z",
-"n":[
-"chelsea",
-"city",
-"cole",
-"gary",
-"manchester",
-"morgan",
-"neville",
-"palmer",
-"rogers"
-]
-},
-{
-"k":"football",
-"t":"Man City and Chelsea show their spirit and expensive flaws in chaotic draw",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/man-city-chelsea-premier-league-result-b3101701.html",
-"d":"2026-12-12T20:46:33Z",
-"n":[
-"alonso",
-"chelsea",
-"city",
-"enzo",
-"man",
-"manchester",
-"maresca",
-"xabi"
-]
-},
-{
-"k":"football",
-"t":"Jesus scores double as Barcelona put six past Malaga",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-12T20:42:26Z",
-"n":[
-"barcelona",
-"fermin",
-"gabriel",
-"jesus",
-"la",
-"liga",
-"lopez",
-"malaga"
 ]
 },
 {
