@@ -1,5 +1,5 @@
 {
-"pulled":"2026-12-19T12:06:12Z",
+"pulled":"2026-12-19T17:04:35Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -23,6 +23,359 @@
 "julia",
 "scheffler",
 "unwrap"
+]
+},
+{
+"k":"football",
+"t":"Watch Open All Mics",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/iplayer/episode/m00361tx?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-19T17:40:00Z",
+"n":[
+"join",
+"mics",
+"open",
+"scottish",
+"sportsound"
+]
+},
+{
+"k":"football",
+"t":"Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
+"d":"2026-12-19T16:55:01Z",
+"n":[
+"anderson",
+"belloumi",
+"cherki",
+"city",
+"continue",
+"dias",
+"doku",
+"donnarumma",
+"efl",
+"fernandez",
+"forest",
+"fulham",
+"guehi",
+"gvardiol",
+"haaland",
+"hull",
+"khusanov",
+"leeds",
+"man",
+"manchester",
+"mcburnie",
+"mohamed",
+"ndiaye",
+"nottingham",
+"oli",
+"rayan",
+"tables",
+"ten",
+"updates"
+]
+},
+{
+"k":"football",
+"t":"Liverpool v Tottenham: Premier League – live",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
+"d":"2026-12-19T16:51:07Z",
+"n":[
+"andy",
+"anfield",
+"brentford",
+"gmt",
+"hunter",
+"liverpool",
+"mail",
+"newcastle",
+"robertson",
+"scott",
+"things",
+"tottenham"
+]
+},
+{
+"k":"football",
+"t":"Chelsea extend lead at top of WSL table with win over Brighton",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/wsl-chelsea-brighton-london-city-results-b3105720.html",
+"d":"2026-12-19T15:48:41Z",
+"n":[
+"aston",
+"brighton",
+"chelsea",
+"city",
+"lionesses",
+"london",
+"villa",
+"wsl"
+]
+},
+{
+"k":"football",
+"t":"Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+"d":"2026-12-19T15:36:58Z",
+"n":[
+"aston",
+"brighton",
+"bristol",
+"chelsea",
+"city",
+"earps",
+"england",
+"former",
+"lionesses",
+"london",
+"lynn",
+"mary",
+"players",
+"villa",
+"wilms"
+]
+},
+{
+"k":"football",
+"t":"As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/19/vancouver-whitecaps-mls-cup-new-england-revolution-mathias-laborda",
+"d":"2026-12-19T15:32:04Z",
+"n":[
+"instead",
+"mls",
+"throughout",
+"vancouver",
+"whitecaps"
+]
+},
+{
+"k":"football",
+"t":"Liverpool vs Tottenham: Szoboszlai at RB, Fernandes starts LIVE!",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600",
+"d":"2026-12-19T15:30:00Z",
+"n":[
+"fernandes",
+"live",
+"liverpool",
+"rb",
+"szoboszlai",
+"tottenham"
+]
+},
+{
+"k":"football",
+"t":"Earps saves ANOTHER penalty in London City win at Villa",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/aston-villa-women-vs-london-city-lionesses/report/575840",
+"d":"2026-12-19T15:30:00Z",
+"n":[
+"another",
+"aston",
+"city",
+"earps",
+"england",
+"former",
+"lionesses",
+"london",
+"mary",
+"villa",
+"wsl"
+]
+},
+{
+"k":"football",
+"t":"Newcastle run riot against Brentford after Caoimhin Kelleher red card",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/brentford-newcastle-premier-league-goals-kelleher-red-card-b3105701.html",
+"d":"2026-12-19T14:50:49Z",
+"n":[
+"brentford",
+"caoimhin",
+"goalkeeper",
+"kelleher",
+"newcastle"
+]
+},
+{
+"k":"football",
+"t":"Championship roundup: Ajala banishes West Ham’s away-day blues at Birmingham",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke",
+"d":"2026-12-19T14:50:40Z",
+"n":[
+"ajala",
+"andrew",
+"birmingham",
+"championship",
+"ham",
+"josh",
+"konstantinos",
+"mavropanos",
+"st",
+"strugglers",
+"watford",
+"west"
+]
+},
+{
+"k":"football",
+"t":"Sakamoto's late header earns Coventry a point at Bournemouth LIVE!",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/bournemouth-vs-coventry-city/live/559595",
+"d":"2026-12-19T14:48:00Z",
+"n":[
+"bournemouth",
+"coventry",
+"live",
+"sakamoto"
+]
+},
+{
+"k":"football",
+"t":"Brentford dealt double blow after Caoimhin Kelleher red card",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/brentford-newcastle-caoimhin-kelleher-red-card-harvey-barnes-goal-b3105678.html",
+"d":"2026-12-19T14:46:10Z",
+"n":[
+"brentford",
+"caoimhin",
+"kelleher",
+"newcastle"
+]
+},
+{
+"k":"football",
+"t":"Former Man United player Antony charged with assaulting girlfriend while in UK",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/antony-charged-assault-girlfriend-brazil-man-united-b3105657.html",
+"d":"2026-12-19T14:42:09Z",
+"n":[
+"antony",
+"former",
+"man",
+"uk",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
+"d":"2026-12-19T14:37:51Z",
+"n":[
+"andrews",
+"brentford",
+"but",
+"caoimhin",
+"keith",
+"kelleher",
+"newcastle",
+"nove"
+]
+},
+{
+"k":"football",
+"t":"Mikel Arteta: Premier League is ‘best standard’ in two decades",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/mikel-arteta-arsenal-premier-league-b3105693.html",
+"d":"2026-12-19T14:27:12Z",
+"n":[
+"arsenal",
+"arteta",
+"english",
+"mikel"
+]
+},
+{
+"k":"football",
+"t":"Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596",
+"d":"2026-12-19T14:20:00Z",
+"n":[
+"barnes",
+"brentford",
+"caoimhin",
+"harvey",
+"kelleher",
+"newcastle"
+]
+},
+{
+"k":"football",
+"t":"Mavropanos scores again as West Ham win at Birmingham",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/birmingham-city-vs-west-ham-united/report/560750",
+"d":"2026-12-19T14:00:00Z",
+"n":[
+"andrew",
+"birmingham",
+"championship",
+"ham",
+"mavropanos",
+"st",
+"west"
+]
+},
+{
+"k":"football",
+"t":"Chelsea edge past Brighton to extend WSL lead ahead of winter break",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/brighton-and-hove-albion-women-vs-chelsea-women/report/575839",
+"d":"2026-12-19T14:00:00Z",
+"n":[
+"brighton",
+"chelsea",
+"christmas",
+"wsl"
+]
+},
+{
+"k":"football",
+"t":"Donnarumma howler but Man City hang on against Hull LIVE!",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/manchester-city-vs-hull-city/live/559601",
+"d":"2026-12-19T13:00:00Z",
+"n":[
+"city",
+"donnarumma",
+"hull",
+"live",
+"man"
+]
+},
+{
+"k":"football",
+"t":"Calvert-Lewin adds cheeky third for Leeds LIVE!",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/leeds-united-vs-fulham/live/559599",
+"d":"2026-12-19T13:00:00Z",
+"n":[
+"calvert-lewin",
+"leeds",
+"live"
+]
+},
+{
+"k":"football",
+"t":"Tom Cleverley misses Plymouth match ahead of Rosenborg switch",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/tom-cleverley-plymouth-rosenborg-latest-b3105668.html",
+"d":"2026-12-19T12:27:06Z",
+"n":[
+"cleverley",
+"home",
+"park",
+"plymouth",
+"rosenborg",
+"tom"
 ]
 },
 {
@@ -101,6 +454,18 @@
 },
 {
 "k":"football",
+"t":"Middlesbrough stay top after edging past Portsmouth LIVE!",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/middlesbrough-vs-portsmouth/live/560754",
+"d":"2026-12-19T11:30:00Z",
+"n":[
+"live",
+"middlesbrough",
+"portsmouth"
+]
+},
+{
+"k":"football",
 "t":"Ajer starts for Brentford against unchanged Newcastle LIVE!",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/brentford-vs-newcastle-united/live/559596",
@@ -114,7 +479,7 @@
 },
 {
 "k":"football",
-"t":"Gauld captains Whitecaps to first MLS Cup victory",
+"t":"Muller and Gauld help Vancouver win first MLS Cup",
 "s":"BBC Sport",
 "u":"https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
 "d":"2026-12-19T10:38:08Z",
@@ -1556,12 +1921,13 @@
 },
 {
 "k":"football",
-"t":"Why this is shaping up to be Premiership season like no other",
+"t":"Why the Scottish Premiership is Europe's most entertaining league",
 "s":"BBC Sport",
 "u":"https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
 "d":"2026-12-18T10:04:51Z",
 "n":[
 "bbc",
+"europe",
 "premiership",
 "scotland",
 "scottish"
@@ -4363,6 +4729,19 @@
 },
 {
 "k":"football",
+"t":"West Ham latest: Parker praises side's humility in Birmingham win",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
+"d":"2026-12-16T12:25:00Z",
+"n":[
+"birmingham",
+"ham",
+"parker",
+"west"
+]
+},
+{
+"k":"football",
 "t":"Prince William admits Aston Villa distracts him while watching George play football",
 "s":"The Independent",
 "u":"https://www.independent.co.uk/news/uk/home-news/prince-william-aston-villa-george-b3103765.html",
@@ -4477,12 +4856,13 @@
 },
 {
 "k":"football",
-"t":"Newcastle latest: Have your say as reasons behind new stadium revealed",
+"t":"Newcastle latest: Wissa hit with one-match ban for disallowed goal celebration",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
 "d":"2026-12-16T12:00:00Z",
 "n":[
-"newcastle"
+"newcastle",
+"wissa"
 ]
 },
 {
@@ -5982,367 +6362,6 @@
 "hull",
 "kinsky",
 "tottenham"
-]
-},
-{
-"k":"football",
-"t":"'Brain team & the professor' - how Hull City are defying the odds",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-14T22:00:38Z",
-"n":[
-"bbc",
-"brain",
-"city",
-"hull",
-"sport",
-"tigers",
-"tottenham"
-]
-},
-{
-"k":"football",
-"t":"Toothless Tottenham hand Hull win as Tigers move up to sixth",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/hull-city-vs-tottenham-hotspur/report/559589",
-"d":"2026-12-14T22:00:00Z",
-"n":[
-"hull",
-"surprise",
-"tigers",
-"toothless",
-"tottenham"
-]
-},
-{
-"k":"football",
-"t":"McBurnie explains Hull's mask celebrations",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-"d":"2026-12-14T21:11:00Z",
-"n":[
-"hull",
-"mcburnie"
-]
-},
-{
-"k":"football",
-"t":"Carra: Man Utd must stop trying to play like a top team away from home",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13623900/manchester-united-have-got-to-stop-playing-like-a-top-team-away-from-home-and-need-to-play-like-a-relegation-side-says-jamie-carragher",
-"d":"2026-12-14T20:04:00Z",
-"n":[
-"carra",
-"carragher",
-"crystal",
-"jamie",
-"man",
-"manchester",
-"palace",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Only two Fifa council members took chance to read World Cup sell-off documents",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents",
-"d":"2026-12-14T19:00:01Z",
-"n":[
-"enterprise",
-"fifa",
-"forward",
-"gianni",
-"hewitt",
-"infantino",
-"montagliani",
-"nda",
-"only",
-"uefa",
-"viewing",
-"world",
-"zurich"
-]
-},
-{
-"k":"football",
-"t":"Charity renews calls for temporary concussion subs",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-14T18:33:28Z",
-"n":[
-"charity",
-"head",
-"headway"
-]
-},
-{
-"k":"football",
-"t":"Champions League jeopardy - Women's Football Weekly podcast",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sounds/play/p0pt7dsp?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-14T18:09:00Z",
-"n":[
-"chelsea",
-"city",
-"lionesses",
-"london",
-"weekly",
-"women",
-"wsl"
-]
-},
-{
-"k":"football",
-"t":"Papers: PSG join race for Arsenal target Nusa",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13623854/arsenal-transfer-news-psg-join-race-for-gunners-target-rb-leipzig-winger-antonio-nusa-paper-talk",
-"d":"2026-12-14T17:18:00Z",
-"n":[
-"arsenal",
-"nusa",
-"papers",
-"psg",
-"tuesday"
-]
-},
-{
-"k":"football",
-"t":"Getafe’s bad boys have lost their bite – and José Bordalás is losing patience",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/14/jose-bordalas-getafe-crisis-relegation-la-liga",
-"d":"2026-12-14T17:09:41Z",
-"n":[
-"bordalas",
-"club",
-"getafe",
-"jose",
-"one",
-"spain",
-"wherever"
-]
-},
-{
-"k":"football",
-"t":"#AskKaveh: Your questions answered on Man Utd, Man City and Arsenal",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more",
-"d":"2026-12-14T16:30:00Z",
-"n":[
-"arsenal",
-"askkaveh",
-"city",
-"man",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/14/manchester-united-defence-mauricio-pochettino-no-easy-fixes",
-"d":"2026-12-14T16:05:44Z",
-"n":[
-"cunha",
-"de",
-"delinquents",
-"fans",
-"here",
-"ligt",
-"london",
-"mainoo",
-"manchester",
-"pochettino",
-"rashford",
-"school",
-"united"
-]
-},
-{
-"k":"football",
-"t":"LaLiga goalkeeper ‘left tied up by thieves’ in latest Spanish football robbery",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/ionut-radu-laliga-robbery-spanish-football-b3102444.html",
-"d":"2026-12-14T15:47:03Z",
-"n":[
-"laliga",
-"spanish"
-]
-},
-{
-"k":"football",
-"t":"VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/14/is-var-worth-the-cost-perhaps-not",
-"d":"2026-12-14T15:34:20Z",
-"n":[
-"anderson",
-"chelsea",
-"city",
-"elliot",
-"incidents",
-"jonathan",
-"man",
-"manchester",
-"perhaps",
-"sign",
-"there",
-"tv",
-"var",
-"wilson"
-]
-},
-{
-"k":"football",
-"t":"Man United fan group calls for new stadium plans to be shelved amid ‘complete breakdown in trust’",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/man-utd-new-stadium-old-trafford-glazers-jim-ratcliffe-b3102418.html",
-"d":"2026-12-14T15:03:35Z",
-"n":[
-"man",
-"manchester",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Rangers and Hibs face pyro sanctions as SPFL aware of sectarian chants",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/news/articles/ckeq48p5v379o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-14T15:02:39Z",
-"n":[
-"fans",
-"hampden",
-"hibs",
-"rangers",
-"spfl",
-"sports"
-]
-},
-{
-"k":"football",
-"t":"Mateta sinks Manchester United and Villa hit Coventry for six | Football Weekly – video",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/video/2026/dec/14/mateta-downs-united-villa-knock-coventry-and-arsenal-blitz-bournemouth-football-weekly-video",
-"d":"2026-12-14T14:23:50Z",
-"n":[
-"bardell",
-"barry",
-"continue",
-"coventry",
-"dan",
-"glendenning",
-"jonathan",
-"manchester",
-"mateta",
-"max",
-"rushden",
-"united",
-"villa",
-"weekly",
-"wilson"
-]
-},
-{
-"k":"football",
-"t":"Why this must be the week for Mauricio Pochettino to save Man United’s season",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/man-united-relegation-mauricio-pochettino-fix-premier-league-arsenal-b3102052.html",
-"d":"2026-12-14T14:18:45Z",
-"n":[
-"christmas",
-"man",
-"mauricio",
-"pochettino",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Bryan Mbeumo explains what Man United must do to stave off relegation threat",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/bryan-mbeumo-man-utd-crystal-palace-premier-league-relegation-b3102362.html",
-"d":"2026-12-14T14:07:30Z",
-"n":[
-"arsenal",
-"bryan",
-"crystal",
-"man",
-"manchester",
-"mbeumo",
-"palace",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Martin on Leicester's young stars",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13622408/russell-martin-interview-the-two-years-that-aged-the-leicester-manager-and-the-young-stars-guiding-the-promotion-push",
-"d":"2026-12-14T14:00:00Z",
-"n":[
-"i'm",
-"leicester",
-"martin"
-]
-},
-{
-"k":"football",
-"t":"Carabao Cup talking points: Opportune timing for Liverpool and Bournemouth",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13623728/man-city-must-avoid-cupset-against-bradford-and-an-opportunity-everton-cannot-miss-carabao-cup-talking-points",
-"d":"2026-12-14T14:00:00Z",
-"n":[
-"bournemouth",
-"carabao",
-"liverpool",
-"opportune"
-]
-},
-{
-"k":"football",
-"t":"Rangers lose £14.7m despite profit on player sales",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-14T13:55:11Z",
-"n":[
-"rangers"
-]
-},
-{
-"k":"football",
-"t":"14 more FA Cup third-round ties to be shown on TV as schedule shaken up",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/fa-cup-third-round-fixtures-tv-channels-schedule-b3102350.html",
-"d":"2026-12-14T13:46:49Z",
-"n":[
-"fa",
-"fixtures",
-"tv"
-]
-},
-{
-"k":"football",
-"t":"Mikey Moore comes of age as Köln rediscover their taste for a Bundesliga party",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/14/mikey-moore-koln-rb-leipzig-bundesliga",
-"d":"2026-12-14T13:42:18Z",
-"n":[
-"bundesliga",
-"cologne",
-"el",
-"koln",
-"leipzig",
-"mala",
-"mikey",
-"moore",
-"said",
-"season",
-"spurs",
-"superfluous",
-"tear",
-"yet"
 ]
 },
 {
