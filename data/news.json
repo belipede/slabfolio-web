@@ -1,5 +1,5 @@
 {
-"pulled":"2026-12-19T05:11:32Z",
+"pulled":"2026-12-19T12:06:12Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -23,6 +23,401 @@
 "julia",
 "scheffler",
 "unwrap"
+]
+},
+{
+"k":"football",
+"t":"Brentford v Newcastle United: Premier League – live",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
+"d":"2026-12-19T11:55:11Z",
+"n":[
+"brentford",
+"division",
+"gmt",
+"latest",
+"magpies",
+"message",
+"newcastle",
+"niall",
+"previously",
+"tables",
+"two",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Liverpool v Spurs buildup as festive season kicks off; Mourinho closes door on Endrick exit – matchday live",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
+"d":"2026-12-19T11:50:28Z",
+"n":[
+"arsenal",
+"billy",
+"cushing",
+"denver",
+"email",
+"endrick",
+"englishman",
+"liverpool",
+"mourinho",
+"nick",
+"spurs",
+"summit",
+"tables",
+"today",
+"top",
+"women"
+]
+},
+{
+"k":"football",
+"t":"Door 'even more closed' on Endrick exit - Mourinho",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-19T11:42:40Z",
+"n":[
+"door",
+"endrick",
+"jose",
+"madrid",
+"mourinho",
+"real"
+]
+},
+{
+"k":"football",
+"t":"Birmingham vs West Ham team news LIVE!",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/birmingham-city-vs-west-ham-united/live/560750",
+"d":"2026-12-19T11:30:00Z",
+"n":[
+"birmingham",
+"ham",
+"live",
+"west"
+]
+},
+{
+"k":"football",
+"t":"Ajer starts for Brentford against unchanged Newcastle LIVE!",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/brentford-vs-newcastle-united/live/559596",
+"d":"2026-12-19T11:00:00Z",
+"n":[
+"ajer",
+"brentford",
+"live",
+"newcastle"
+]
+},
+{
+"k":"football",
+"t":"Gauld captains Whitecaps to first MLS Cup victory",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-19T10:38:08Z",
+"n":[
+"england",
+"former",
+"gauld",
+"germany",
+"mls",
+"muller",
+"revolution",
+"thomas",
+"vancouver",
+"whitecaps"
+]
+},
+{
+"k":"football",
+"t":"Rangers 'deeply concerned' over Rommens penalty denial",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-19T10:29:06Z",
+"n":[
+"hibernian",
+"rangers",
+"rommens",
+"sports",
+"sunday",
+"tuur"
+]
+},
+{
+"k":"football",
+"t":"Jose Mourinho slams door on Endrick’s desired Real Madrid exit",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/endrick-real-madrid-transfer-news-jose-mourinho-b3105644.html",
+"d":"2026-12-19T10:25:37Z",
+"n":[
+"endrick",
+"jose",
+"madrid",
+"mourinho",
+"real"
+]
+},
+{
+"k":"football",
+"t":"Football Daily",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sounds/play/p0ptztml?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-19T10:00:00Z",
+"n":[
+"bournemouth",
+"daily",
+"does",
+"europa"
+]
+},
+{
+"k":"football",
+"t":"'Not many places better than Villa' - McGinn ahead of Rogers & Martinez reunion",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion",
+"d":"2026-12-19T10:00:00Z",
+"n":[
+"aston",
+"chelsea",
+"emiliano",
+"john",
+"martinez",
+"mcginn",
+"morgan",
+"rogers",
+"villa"
+]
+},
+{
+"k":"football",
+"t":"Hull City under investigation by regulator over possible rule ‘infringement’",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/hull-city-investigation-rule-infringement-premier-league-penalty-b3105417.html",
+"d":"2026-12-19T09:43:10Z",
+"n":[
+"act",
+"city",
+"governance",
+"hull"
+]
+},
+{
+"k":"football",
+"t":"Do Celtic face goalkeeping conundrum for critical spell?",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-19T09:40:07Z",
+"n":[
+"bbc",
+"celtic",
+"do",
+"scotland"
+]
+},
+{
+"k":"football",
+"t":"Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+"d":"2026-12-19T09:23:00Z",
+"n":[
+"centre",
+"de",
+"live",
+"richarlison",
+"zerbi"
+]
+},
+{
+"k":"football",
+"t":"Spurs latest: Williams-Barnett to miss Liverpool game with 'fatigue'",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2026-12-19T09:05:00Z",
+"n":[
+"liverpool",
+"spurs",
+"williams-barnett"
+]
+},
+{
+"k":"football",
+"t":"Thomas Muller helps Vancouver Whitecaps to first-ever MLS Cup",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/vancouver-whitecaps-new-england-revolution-mls-cup-final-result-b3105630.html",
+"d":"2026-12-19T09:04:40Z",
+"n":[
+"england",
+"laborda",
+"mathias",
+"mls",
+"muller",
+"revolution",
+"thomas",
+"vancouver",
+"whitecaps"
+]
+},
+{
+"k":"football",
+"t":"Liverpool vs Spurs: Prediction, betting tips and lineups",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/liverpool-spurs-prediction-betting-tips-lineups-premier-league-odds-epl-preview-team-news-b3103271.html",
+"d":"2026-12-19T09:00:12Z",
+"n":[
+"follow",
+"liverpool",
+"prediction",
+"spurs"
+]
+},
+{
+"k":"football",
+"t":"Oliver Glasner gives Morgan Gibbs-White transfer stance amid Forest contract talks",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/morgan-gibbs-white-transfer-news-nottingham-forest-b3105628.html",
+"d":"2026-12-19T08:46:27Z",
+"n":[
+"forest",
+"gibbs-white",
+"glasner",
+"morgan",
+"oliver"
+]
+},
+{
+"k":"football",
+"t":"Roberto De Zerbi provides update on Tottenham exile Richarlison amid Man Utd links",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/roberto-de-zerbi-tottenham-richarlison-latest-b3105626.html",
+"d":"2026-12-19T08:34:18Z",
+"n":[
+"de",
+"man",
+"richarlison",
+"roberto",
+"tottenham",
+"utd",
+"zerbi"
+]
+},
+{
+"k":"football",
+"t":"Is Arsenal vs Man United on TV? Channel, kick-off time and how to watch Premier League clash",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/arsenal-man-united-tv-channel-live-stream-premier-league-b3105624.html",
+"d":"2026-12-19T08:25:45Z",
+"n":[
+"arsenal",
+"channel",
+"everything",
+"man",
+"tv",
+"united"
+]
+},
+{
+"k":"football",
+"t":"'Rangers' Danilo faces doubt over Botafogo future' - gossip",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cmd717epjp9go?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-19T08:12:45Z",
+"n":[
+"botafogo",
+"celtic",
+"danilo",
+"dundee",
+"haissem",
+"hassan",
+"matias",
+"rale",
+"rangers",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Xaver Schlager: ‘We train our body every day but we should also train our mind’",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
+"d":"2026-12-19T08:00:32Z",
+"n":[
+"austrian",
+"forest",
+"glasner",
+"nottingham",
+"oliver",
+"or",
+"schlager",
+"t-shirt",
+"xaver"
+]
+},
+{
+"k":"football",
+"t":"Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
+"d":"2026-12-19T08:00:31Z",
+"n":[
+"bloom",
+"blooms",
+"firm",
+"hearts",
+"ibrox",
+"or",
+"rangers",
+"scottish",
+"title",
+"tony"
+]
+},
+{
+"k":"football",
+"t":"Fernandez v Cherki - Man City's revolving door at number 10",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-19T07:39:44Z",
+"n":[
+"bbc",
+"cherki",
+"city",
+"enzo",
+"fernandez",
+"man",
+"manchester",
+"rayan",
+"sport"
+]
+},
+{
+"k":"football",
+"t":"Who am I? Plus today's other quizzes",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-19T06:30:52Z",
+"n":[
+"am",
+"brainteaser",
+"five",
+"plus",
+"test"
+]
+},
+{
+"k":"football",
+"t":"The people in football with a mission to save lives",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-19T06:18:18Z",
+"n":[
+"against",
+"league",
+"suicide",
+"together"
 ]
 },
 {
@@ -85,19 +480,6 @@
 "euro",
 "frosinone",
 "lazio"
-]
-},
-{
-"k":"football",
-"t":"Tottenham latest: De Zerbi says Richarlison 'decided everything'",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2026-12-18T22:30:00Z",
-"n":[
-"de",
-"richarlison",
-"tottenham",
-"zerbi"
 ]
 },
 {
@@ -186,7 +568,7 @@
 },
 {
 "k":"football",
-"t":"EFL latest: Rosenborg in advanced talks with Plymouth to appoint Cleverley",
+"t":"EFL latest: Cleverley not in charge of Plymouth today as he closes on Rosenborg move",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
 "d":"2026-12-18T21:39:00Z",
@@ -572,19 +954,6 @@
 "nyoni",
 "trey",
 "xi"
-]
-},
-{
-"k":"football",
-"t":"Hull City under investigation by regulator over possible rule ‘infringement’",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/hull-city-investigation-rule-infringement-premier-league-penalty-b3105417.html",
-"d":"2026-12-18T16:54:22Z",
-"n":[
-"act",
-"city",
-"governance",
-"hull"
 ]
 },
 {
@@ -1517,7 +1886,7 @@
 },
 {
 "k":"football",
-"t":"Vrancken's side keep believing to secure landmark win",
+"t":"Vrancken's Hearts keep believing to secure landmark win",
 "s":"BBC Sport",
 "u":"https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
 "d":"2026-12-17T23:14:55Z",
@@ -1572,19 +1941,6 @@
 "liverpool",
 "merseyside",
 "wembley"
-]
-},
-{
-"k":"football",
-"t":"Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-"d":"2026-12-17T22:58:00Z",
-"n":[
-"arsenal",
-"centre",
-"live",
-"nusa"
 ]
 },
 {
@@ -5990,387 +6346,6 @@
 ]
 },
 {
-"k":"football",
-"t":"Three reasons the Premier League is now harder than ever",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/premier-league-table-analysis-arsenal-liverpool-man-city-b3102111.html",
-"d":"2026-12-14T13:42:10Z",
-"n":[
-"braidwood",
-"jamie",
-"three"
-]
-},
-{
-"k":"football",
-"t":"PSG ease to victory against Paris FC in a derby that does not yet really matter",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/14/psg-paris-fc-derby-matter-ligue-1-luis-enrique",
-"d":"2026-12-14T13:39:50Z",
-"n":[
-"aston",
-"barcelona",
-"bratislava",
-"city",
-"enrique",
-"fc",
-"french",
-"get",
-"ligue",
-"luis",
-"manchester",
-"paris",
-"psg",
-"roma",
-"saint-germain",
-"slovan",
-"villa",
-"villarreal"
-]
-},
-{
-"k":"football",
-"t":"Is Rangers' Scottish League Cup triumph the start of a new era?",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13623659/rangers-end-wait-for-silverware-is-league-cup-final-glory-just-the-beginning-of-a-new-era-for-derek-mcinnes-side",
-"d":"2026-12-14T13:29:00Z",
-"n":[
-"rangers",
-"scottish"
-]
-},
-{
-"k":"football",
-"t":"Manchester City lawyer David Pannick confident of winning appeal as hearing begins",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/14/manchester-city-lawyer-lord-pannick-confident-appeal-premier-league-verdict",
-"d":"2026-12-14T13:11:53Z",
-"n":[
-"appeal",
-"city",
-"david",
-"manchester",
-"maresca",
-"pannick"
-]
-},
-{
-"k":"football",
-"t":"WSL talking points: Olsson makes history and Earps watches thrashing from bench",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/14/wsl-talking-points-beata-olsson-mary-earps",
-"d":"2026-12-14T13:11:37Z",
-"n":[
-"beata",
-"birmingham",
-"city",
-"earps",
-"gareth",
-"liverpool",
-"london",
-"olsson",
-"swede",
-"taylor",
-"wsl"
-]
-},
-{
-"k":"football",
-"t":"Rangers great Johnston, hero of Cup Winners' Cup final, dies aged 79",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-14T13:07:47Z",
-"n":[
-"albion",
-"bromwich",
-"former",
-"johnston",
-"rangers",
-"scotland",
-"west",
-"willie",
-"winners"
-]
-},
-{
-"k":"football",
-"t":"Can Man Utd find an answer to their defensive mess?",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-14T13:07:01Z",
-"n":[
-"man",
-"manchester",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Man City lawyer Pannick 'confident' as appeal begins",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-14T12:46:18Z",
-"n":[
-"city",
-"london",
-"man",
-"manchester",
-"pannick"
-]
-},
-{
-"k":"football",
-"t":"Lazio survive Rome derby of rage to suggest they can do a Leicester",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/14/gattuso-lazio-rome-derby-rage-leicester-serie-a",
-"d":"2026-12-14T12:31:06Z",
-"n":[
-"city",
-"europe",
-"lazio",
-"leicester",
-"liverpool",
-"rome",
-"there"
-]
-},
-{
-"k":"football",
-"t":"Ref Watch: Should Colwill's OG vs Man City have been disallowed?",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
-"d":"2026-12-14T12:16:00Z",
-"n":[
-"city",
-"colwill",
-"man",
-"og",
-"ref"
-]
-},
-{
-"k":"football",
-"t":"Merson: Keeping Man Utd up isn't hard - I could do it for free!",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13623707/keeping-man-utd-in-premier-league-isnt-as-hard-as-mauricio-pochettino-claims-says-paul-merson",
-"d":"2026-12-14T12:15:00Z",
-"n":[
-"keeping",
-"man",
-"manchester",
-"merson",
-"paul",
-"sky",
-"sports",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Harry Kane reveals twin 2027 targets to improve on memorable personal year",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/14/harry-kane-2027-ballon-dor-sports-peronality-of-the-year",
-"d":"2026-12-14T12:00:51Z",
-"n":[
-"ballon",
-"bbc",
-"england",
-"harry",
-"kane",
-"nations",
-"or",
-"personality",
-"peter",
-"shilton",
-"sports",
-"spoty",
-"world",
-"year"
-]
-},
-{
-"k":"football",
-"t":"Earps always makes headlines - was this one justified?",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13623699/mary-earps-looked-unimpressed-by-london-city-lionesses-display-in-humbling-defeat-to-chelsea-she-had-a-point",
-"d":"2026-12-14T12:00:00Z",
-"n":[
-"earps",
-"hunter",
-"laura",
-"sky",
-"sports",
-"super",
-"women"
-]
-},
-{
-"k":"football",
-"t":"Inter willing to let Stones leave after just six months",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13623724/john-stones-transfer-news-inter-milan-willing-to-let-former-man-city-defender-leave-in-january-after-just-six-months",
-"d":"2026-12-14T11:45:00Z",
-"n":[
-"city",
-"england",
-"inter",
-"italian",
-"john",
-"manchester",
-"milan",
-"stones"
-]
-},
-{
-"k":"football",
-"t":"Ipswich rue 'harsh' red card after Women's FA Cup exit",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cr78203gn69go?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-14T11:12:28Z",
-"n":[
-"david",
-"fa",
-"ipswich",
-"women",
-"wright"
-]
-},
-{
-"k":"football",
-"t":"Enzo Maresca says worrying about Manchester City’s appeal is a ‘waste of energy’ as hearing begins",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/enzo-maresca-man-city-appeal-verdict-premier-league-b3102208.html",
-"d":"2026-12-14T10:57:34Z",
-"n":[
-"city",
-"elsewhere",
-"enzo",
-"kc",
-"lord",
-"manchester",
-"maresca",
-"pannick"
-]
-},
-{
-"k":"football",
-"t":"The Hotspot | Power to the people: how Udinese’s stadium became a renewable energy community hub",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/sport/2026/dec/14/power-to-the-people-how-udinese-stadium-became-renewable-energy-community-hub-the-hotspot-newsletter",
-"d":"2026-12-14T10:40:58Z",
-"n":[
-"alps",
-"bluenergy",
-"draped",
-"hotspot",
-"julian",
-"le",
-"little",
-"power",
-"serie",
-"stadium",
-"sunlight",
-"there",
-"udine",
-"udinese",
-"zebras",
-"zebrette"
-]
-},
-{
-"k":"football",
-"t":"Hull vs Spurs: Prediction, betting tips and lineups",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/hull-tottenham-prediction-betting-tips-lineups-premier-league-odds-preview-lineups-b3100426.html",
-"d":"2026-12-14T09:56:47Z",
-"n":[
-"follow",
-"hull",
-"prediction",
-"spurs"
-]
-},
-{
-"k":"football",
-"t":"Worse under Poch? Man Utd's stats are declining as problems ramp up",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13623661/manchester-united-worse-under-mauricio-pochettino-key-stats-declining-as-problems-ramp-up-after-crystal-palace-defeat",
-"d":"2026-12-14T09:46:00Z",
-"n":[
-"man",
-"mauricio",
-"poch",
-"pochettino",
-"utd",
-"worse"
-]
-},
-{
-"k":"football",
-"t":"Is Johansson already in danger at Motherwell?",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/c9ly4k17kpl5o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-14T09:15:36Z",
-"n":[
-"alfred",
-"amy",
-"canavan",
-"johansson",
-"motherwell",
-"problems"
-]
-},
-{
-"k":"football",
-"t":"Premier League: 10 talking points from the weekend’s action",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action",
-"d":"2026-12-14T08:00:28Z",
-"n":[
-"alexander",
-"arsenal",
-"barney",
-"bournemouth",
-"brazil",
-"bruno",
-"guimaraes",
-"isak",
-"latest",
-"manchester",
-"marcus",
-"newcastle",
-"rashford",
-"ronay",
-"top",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Charlie Nicholas: ‘I knew my days were numbered when George Graham got the Arsenal job’",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/14/charlie-nicholas-arsenal-celtic-aberdeen-interview",
-"d":"2026-12-14T08:00:27Z",
-"n":[
-"anfield",
-"arizona",
-"arsenal",
-"celtic",
-"charlie",
-"conleth",
-"danny",
-"george",
-"gordon",
-"graham",
-"london",
-"mcgrain",
-"nicholas",
-"you"
-]
-},
-{
 "k":"cards",
 "t":"2026 Topps Stadium Club Football Review: Photography, Rookie Chases And What We Know So Far",
 "s":"Cardlines",
@@ -6389,28 +6364,6 @@
 "so",
 "stadium",
 "topps"
-]
-},
-{
-"k":"cards",
-"t":"Why Topps Is Shipping Chrome Football Boxes Unsealed: What Mega Box Buyers Should Know",
-"s":"Cardlines",
-"u":"https://cardlines.com/topps-chrome-football-unsealed-mega-boxes/",
-"d":"2026-12-05T06:57:09Z",
-"tag":"Topps",
-"n":[
-"bay",
-"box",
-"boxes",
-"but",
-"buyers",
-"cardlines",
-"chrome",
-"know",
-"mega",
-"shipping",
-"topps",
-"unsealed"
 ]
 }
 ]
