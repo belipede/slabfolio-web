@@ -1,5 +1,5 @@
 {
-"pulled":"2026-12-18T21:58:58Z",
+"pulled":"2026-12-19T05:11:32Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -23,6 +23,135 @@
 "julia",
 "scheffler",
 "unwrap"
+]
+},
+{
+"k":"football",
+"t":"Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
+"d":"2026-12-19T04:21:53Z",
+"n":[
+"future",
+"laborda",
+"mathias",
+"mls",
+"revolution",
+"vancouver",
+"whitecaps",
+"yet",
+"you"
+]
+},
+{
+"k":"football",
+"t":"Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
+"d":"2026-12-18T23:18:00Z",
+"n":[
+"gabriel",
+"jj",
+"man",
+"papers",
+"saturday",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"Premier League news: Pochettino denies United must spend big and backs Rashford",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+"d":"2026-12-18T22:42:02Z",
+"n":[
+"continue",
+"manchester",
+"marcus",
+"pochettino",
+"rashford",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+"d":"2026-12-18T22:34:00Z",
+"n":[
+"bayern",
+"bremen",
+"euro",
+"frosinone",
+"lazio"
+]
+},
+{
+"k":"football",
+"t":"Tottenham latest: De Zerbi says Richarlison 'decided everything'",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2026-12-18T22:30:00Z",
+"n":[
+"de",
+"richarlison",
+"tottenham",
+"zerbi"
+]
+},
+{
+"k":"football",
+"t":"European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
+"d":"2026-12-18T22:16:41Z",
+"n":[
+"bayern",
+"bremen",
+"despite",
+"europe",
+"european",
+"frosinone",
+"gattuso",
+"gennaro",
+"lazio",
+"nicolo",
+"rovella",
+"serie",
+"werder"
+]
+},
+{
+"k":"football",
+"t":"Sudan ask Fifa to grant them automatic place at World Cup 2030",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/fifa-world-cup-2030-sudan-b3105549.html",
+"d":"2026-12-18T22:00:50Z",
+"n":[
+"association",
+"fifa",
+"sudan",
+"world"
+]
+},
+{
+"k":"football",
+"t":"West Brom beat lacklustre Sheff Utd to go third",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/west-bromwich-albion-vs-sheffield-united/report/560760",
+"d":"2026-12-18T22:00:00Z",
+"n":[
+"brom",
+"championship",
+"hawthorns",
+"middlesbrough",
+"sheff",
+"sheffield",
+"united",
+"utd",
+"west",
+"wolves"
 ]
 },
 {
@@ -53,6 +182,19 @@
 "munich",
 "upamecano",
 "werder"
+]
+},
+{
+"k":"football",
+"t":"EFL latest: Rosenborg in advanced talks with Plymouth to appoint Cleverley",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+"d":"2026-12-18T21:39:00Z",
+"n":[
+"cleverley",
+"efl",
+"plymouth",
+"rosenborg"
 ]
 },
 {
@@ -88,26 +230,6 @@
 "madrid",
 "real",
 "saturday",
-"serie"
-]
-},
-{
-"k":"football",
-"t":"European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
-"d":"2026-12-18T20:30:34Z",
-"n":[
-"biancocelesti",
-"despite",
-"europe",
-"european",
-"frosinone",
-"gattuso",
-"gennaro",
-"lazio",
-"nicolo",
-"rovella",
 "serie"
 ]
 },
@@ -809,21 +931,6 @@
 },
 {
 "k":"football",
-"t":"Premier League news: Pochettino denies United must spend big and backs Rashford",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
-"d":"2026-12-18T13:14:59Z",
-"n":[
-"continue",
-"manchester",
-"marcus",
-"pochettino",
-"rashford",
-"united"
-]
-},
-{
-"k":"football",
 "t":"Arsenal to face PSG in Champions League play-off",
 "s":"BBC Sport",
 "u":"https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
@@ -1231,7 +1338,7 @@
 },
 {
 "k":"football",
-"t":"Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
+"t":"Nick Cushing may not set pulses racing but is a safe-hands choice for Arsenal | Tom Garry",
 "s":"The Guardian",
 "u":"https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl",
 "d":"2026-12-18T08:00:04Z",
@@ -1830,6 +1937,18 @@
 "tottenham",
 "two",
 "udogie"
+]
+},
+{
+"k":"football",
+"t":"USA working on deal to appoint Martinez as Pochettino successor",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
+"d":"2026-12-17T18:58:00Z",
+"n":[
+"martinez",
+"pochettino",
+"usa"
 ]
 },
 {
@@ -2841,19 +2960,6 @@
 },
 {
 "k":"football",
-"t":"Euro latest: Endrick reasserts desire to leave Real Madrid after cup win",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-"d":"2026-12-17T07:15:00Z",
-"n":[
-"endrick",
-"euro",
-"madrid",
-"real"
-]
-},
-{
-"k":"football",
 "t":"Can Palmer salvage his season with Chelsea?",
 "s":"BBC Sport",
 "u":"https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
@@ -3010,18 +3116,6 @@
 "thursday",
 "united",
 "utd"
-]
-},
-{
-"k":"football",
-"t":"Barca suffer Bayern defeat for first time since 2025 WCL final",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
-"d":"2026-12-16T23:15:00Z",
-"n":[
-"barca",
-"bayern",
-"wcl"
 ]
 },
 {
@@ -4939,18 +5033,6 @@
 },
 {
 "k":"football",
-"t":"Spurs latest: O'Hara fearful Tottenham could be relegated",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2026-12-15T13:00:00Z",
-"n":[
-"o'hara",
-"spurs",
-"tottenham"
-]
-},
-{
-"k":"football",
 "t":"'Liability' Fernandes among those who should not be at Man Utd - Rooney",
 "s":"BBC Sport",
 "u":"https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
@@ -6242,18 +6324,6 @@
 },
 {
 "k":"football",
-"t":"Southampton's problem & Derby on the rise - Championship talking points",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-"d":"2026-12-14T08:36:00Z",
-"n":[
-"championship",
-"derby",
-"southampton"
-]
-},
-{
-"k":"football",
 "t":"Premier League: 10 talking points from the weekend’s action",
 "s":"The Guardian",
 "u":"https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action",
@@ -6298,65 +6368,6 @@
 "mcgrain",
 "nicholas",
 "you"
-]
-},
-{
-"k":"football",
-"t":"The English coaches set to battle the Lionesses in Brazil",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-14T08:00:26Z",
-"n":[
-"brazil",
-"english",
-"englishwomen",
-"lionesses",
-"women",
-"world"
-]
-},
-{
-"k":"football",
-"t":"Scottish Football Podcast",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sounds/play/p0pt2fqp?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-14T08:00:00Z",
-"n":[
-"allan",
-"hibernian",
-"john",
-"rangers",
-"scott",
-"scottish",
-"walker"
-]
-},
-{
-"k":"football",
-"t":"The Silva-esque trait that proves Elliot Anderson is the answer to Man City’s midfield woe",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/elliot-anderson-man-city-bouaddi-fernandez-maresca-b3101894.html",
-"d":"2026-12-14T07:18:41Z",
-"n":[
-"anderson",
-"city",
-"elliot",
-"man",
-"silva-esque"
-]
-},
-{
-"k":"football",
-"t":"Who am I? Plus today's other quizzes",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/c6d91wvevy01o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-14T07:03:40Z",
-"n":[
-"am",
-"brainteaser",
-"five",
-"plus",
-"test"
 ]
 },
 {
