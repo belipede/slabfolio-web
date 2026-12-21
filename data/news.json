@@ -1,5 +1,5 @@
 {
-"pulled":"2026-12-20T21:36:33Z",
+"pulled":"2026-12-21T05:39:57Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -23,6 +23,213 @@
 "julia",
 "scheffler",
 "unwrap"
+]
+},
+{
+"k":"football",
+"t":"'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-21T00:00:44Z",
+"n":[
+"alan",
+"arsenal",
+"day",
+"gabriel",
+"harry",
+"maguire",
+"manchester",
+"match",
+"rooney",
+"shearer",
+"united",
+"var",
+"wayne"
+]
+},
+{
+"k":"football",
+"t":"European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
+"d":"2026-12-20T23:51:31Z",
+"n":[
+"allegri",
+"barcelona",
+"coruna",
+"deportivo",
+"european",
+"freiburg",
+"frenchman",
+"germany",
+"kylian",
+"la",
+"liga",
+"madrid",
+"mbappe",
+"napoli",
+"real"
+]
+},
+{
+"k":"football",
+"t":"Man Utd players need to acknowledge relegation battle - Rooney",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-20T23:17:20Z",
+"n":[
+"alan",
+"day",
+"man",
+"manchester",
+"match",
+"mauricio",
+"pochettino",
+"rooney",
+"shearer",
+"trafford",
+"united",
+"utd",
+"wayne"
+]
+},
+{
+"k":"football",
+"t":"Ipswich sack manager O'Neil after just six months",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-20T22:54:58Z",
+"n":[
+"gary",
+"ipswich",
+"o'neil",
+"town"
+]
+},
+{
+"k":"football",
+"t":"Bayern confident of Ngumoha deal - Monday's gossip",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-20T22:48:41Z",
+"n":[
+"amad",
+"atletico",
+"bayern",
+"diallo",
+"juventus",
+"liverpool",
+"madrid",
+"monday",
+"munich",
+"ngumoha",
+"nick",
+"rio",
+"woltemade"
+]
+},
+{
+"k":"football",
+"t":"Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
+"d":"2026-12-20T22:45:00Z",
+"n":[
+"chiesa",
+"liverpool",
+"monday",
+"papers",
+"richarlison",
+"turkey"
+]
+},
+{
+"k":"football",
+"t":"Xabi Alonso will not offer Alejandro Garnacho a way back from Aston Villa",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa",
+"d":"2026-12-20T22:30:17Z",
+"n":[
+"alejandro",
+"alonso",
+"argentinian",
+"aston",
+"chelsea",
+"emery",
+"garnacho",
+"villa",
+"xabi"
+]
+},
+{
+"k":"football",
+"t":"State of play as European football enters winter break",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-20T22:18:55Z",
+"n":[
+"bbc",
+"europe",
+"european",
+"sport",
+"state"
+]
+},
+{
+"k":"football",
+"t":"Euro latest: Bellingham scores Real Madrid's last goal of 2026 in win at Deportivo",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+"d":"2026-12-20T22:15:00Z",
+"n":[
+"bellingham",
+"deportivo",
+"euro",
+"madrid",
+"real"
+]
+},
+{
+"k":"football",
+"t":"Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
+"d":"2026-12-20T22:10:03Z",
+"n":[
+"arsenal",
+"arteta",
+"barney",
+"city",
+"emirates",
+"maguire",
+"manchester",
+"mikel",
+"ronay",
+"shortly",
+"stadium",
+"stranger",
+"then",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Everton’s Hikaru Kitagawa out of hospital after neck injury scare in WSL",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl",
+"d":"2026-12-20T21:38:38Z",
+"n":[
+"city",
+"everton",
+"hikaru",
+"kitagawa",
+"manchester",
+"match",
+"spurs",
+"super",
+"united",
+"women",
+"wsl"
 ]
 },
 {
@@ -118,28 +325,6 @@
 },
 {
 "k":"football",
-"t":"Bayern confident of Ngumoha deal - Monday's gossip",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-20T20:46:36Z",
-"n":[
-"amad",
-"atletico",
-"bayern",
-"diallo",
-"juventus",
-"liverpool",
-"madrid",
-"monday",
-"munich",
-"ngumoha",
-"nick",
-"rio",
-"woltemade"
-]
-},
-{
-"k":"football",
 "t":"'The team is alive' - Pochettino on Arsenal defeat",
 "s":"BBC Sport",
 "u":"https://www.bbc.co.uk/sport/football/videos/c6744jql9z4eo?at_medium=RSS&at_campaign=rss",
@@ -200,19 +385,6 @@
 },
 {
 "k":"football",
-"t":"Ipswich sack manager O'Neil after just six months",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-20T20:18:17Z",
-"n":[
-"gary",
-"ipswich",
-"o'neil",
-"town"
-]
-},
-{
-"k":"football",
 "t":"Birmingham beat West Ham to end five-game losing run",
 "s":"BBC Sport",
 "u":"https://www.bbc.co.uk/sport/football/videos/c3ewwlkrjql0o?at_medium=RSS&at_campaign=rss",
@@ -267,14 +439,13 @@
 },
 {
 "k":"football",
-"t":"Ipswich latest: Keane says Ipswich 'lost trust' in O'Neil",
+"t":"Ipswich latest: Three candidates in running for manager's job",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
 "d":"2026-12-20T20:09:00Z",
 "n":[
 "ipswich",
-"keane",
-"o'neil"
+"three"
 ]
 },
 {
@@ -307,7 +478,7 @@
 },
 {
 "k":"football",
-"t":"Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas",
+"t":"Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
 "s":"BBC Sport",
 "u":"https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
 "d":"2026-12-20T20:03:21Z",
@@ -390,7 +561,7 @@
 },
 {
 "k":"football",
-"t":"Brighton thrash Ipswich to increase pressure on O'Neil",
+"t":"Brighton thrash Ipswich to end O'Neil's tenure",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597",
 "d":"2026-12-20T19:55:00Z",
@@ -908,28 +1079,6 @@
 "gianni",
 "guardian",
 "infantino"
-]
-},
-{
-"k":"football",
-"t":"Everton’s Hikaru Kitagawa taken to hospital for tests on neck injury in WSL",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl",
-"d":"2026-12-20T17:21:13Z",
-"n":[
-"city",
-"everton",
-"hikaru",
-"japan",
-"kitagawa",
-"manchester",
-"match",
-"spurs",
-"super",
-"unfortunately",
-"united",
-"women",
-"wsl"
 ]
 },
 {
@@ -3376,20 +3525,6 @@
 "pochettino",
 "rashford",
 "united"
-]
-},
-{
-"k":"football",
-"t":"Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-"d":"2026-12-18T22:34:00Z",
-"n":[
-"bayern",
-"bremen",
-"euro",
-"frosinone",
-"lazio"
 ]
 },
 {
@@ -6381,118 +6516,6 @@
 "wamser",
 "wcl",
 "women"
-]
-},
-{
-"k":"football",
-"t":"Brighton latest: Hurzeler delighted as they ‘finish the job’ in Conference League",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-"d":"2026-12-16T22:00:00Z",
-"n":[
-"brighton",
-"conference",
-"hurzeler"
-]
-},
-{
-"k":"football",
-"t":"Chelsea emphatically secure WCL quarters spot with big win in Belgium",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/oud-heverlee-leuven-ladies-vs-chelsea-women/report/578281",
-"d":"2026-12-16T22:00:00Z",
-"n":[
-"belgium",
-"chelsea",
-"leuven",
-"oh",
-"wcl",
-"women"
-]
-},
-{
-"k":"football",
-"t":"Russo nets hat-trick as Arsenal earn place in WCL knockout play-offs",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/report/578279",
-"d":"2026-12-16T22:00:00Z",
-"n":[
-"alessia",
-"arsenal",
-"inter",
-"milan",
-"russo",
-"wcl",
-"women"
-]
-},
-{
-"k":"football",
-"t":"Man City drop into WCL play-offs despite Austria Wien victory",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/manchester-city-women-vs-austria-wien-women/report/578280",
-"d":"2026-12-16T22:00:00Z",
-"n":[
-"austria",
-"city",
-"joie",
-"man",
-"stadium",
-"wcl",
-"wien",
-"women"
-]
-},
-{
-"k":"football",
-"t":"Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
-"d":"2026-12-16T21:58:46Z",
-"n":[
-"andoni",
-"anfield",
-"bournemouth",
-"carabao",
-"frustrations",
-"iraola",
-"liverpool",
-"munoz"
-]
-},
-{
-"k":"football",
-"t":"Munoz scores twice to help Liverpool into Carabao Cup semi-finals",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
-"d":"2026-12-16T21:57:00Z",
-"n":[
-"anfield",
-"bournemouth",
-"carabao",
-"liverpool",
-"munoz",
-"victor"
-]
-},
-{
-"k":"football",
-"t":"Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
-"d":"2026-12-16T21:41:46Z",
-"n":[
-"but",
-"carabao",
-"conference",
-"crystal",
-"fa",
-"frank",
-"palace",
-"quinten",
-"sunderland",
-"thomas",
-"timber"
 ]
 },
 {
