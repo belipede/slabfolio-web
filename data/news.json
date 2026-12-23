@@ -1,5 +1,5 @@
 {
-"pulled":"2026-12-22T23:06:22Z",
+"pulled":"2026-12-23T05:59:41Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -23,6 +23,20 @@
 "julia",
 "scheffler",
 "unwrap"
+]
+},
+{
+"k":"football",
+"t":"Ruiz leaves Brighton after only four months",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-23T00:14:21Z",
+"n":[
+"arturo",
+"brighton",
+"ruiz",
+"super",
+"women"
 ]
 },
 {
@@ -233,16 +247,18 @@
 },
 {
 "k":"football",
-"t":"Ruiz leaves Brighton after only four months",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-22T18:54:36Z",
+"t":"PL Predictions: How will your team fare on Boxing Day?",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13626869/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
+"d":"2026-12-22T19:00:00Z",
 "n":[
-"arturo",
-"brighton",
-"ruiz",
-"super",
-"women"
+"boxing",
+"day",
+"jones",
+"knows",
+"lewis",
+"pl",
+"predictions"
 ]
 },
 {
@@ -298,13 +314,13 @@
 },
 {
 "k":"football",
-"t":"Spurs latest: No new striker? De Zerbi sends clear Solanke message",
+"t":"Spurs latest: De Zerbi - I'd rather lose than be dishonest in pursuit of penalties",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
 "d":"2026-12-22T17:00:00Z",
 "n":[
 "de",
-"solanke",
+"i'd",
 "spurs",
 "zerbi"
 ]
@@ -474,10 +490,10 @@
 "u":"https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
 "d":"2026-12-22T15:47:35Z",
 "n":[
-"februa",
 "hermoso",
 "jennifer",
 "luis",
+"rfef",
 "rubiales",
 "spain",
 "spanish",
@@ -584,6 +600,31 @@
 "rangers",
 "scot",
 "spfl"
+]
+},
+{
+"k":"football",
+"t":"Arsenal bottom of the class? WSL mid-season grades",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades",
+"d":"2026-12-22T15:00:00Z",
+"n":[
+"arsenal",
+"christmas",
+"players",
+"who",
+"wsl"
+]
+},
+{
+"k":"football",
+"t":"Forest latest: Norwich loan offer for goalkeeper turned down",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+"d":"2026-12-22T14:45:00Z",
+"n":[
+"forest",
+"norwich"
 ]
 },
 {
@@ -6409,56 +6450,6 @@
 "curtis",
 "findlay",
 "rangers"
-]
-},
-{
-"k":"football",
-"t":"Trey Nyoni revels in ‘perfect goal’ as part of rapid rise at Liverpool",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/18/trey-nyoni-rapid-liverpool-rise-puts-pressure-dominik-szoboszlai-ryan-gravenberch",
-"d":"2026-12-18T17:03:00Z",
-"n":[
-"adam",
-"andoni",
-"christie",
-"iraola",
-"liverpool",
-"nyoni",
-"rayan",
-"ryan",
-"so",
-"teenage",
-"trey",
-"tyler"
-]
-},
-{
-"k":"football",
-"t":"Ipswich boss O'Neil feels supported despite uncertainty over future",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-18T17:02:26Z",
-"n":[
-"gary",
-"ipswich",
-"o'neil",
-"town"
-]
-},
-{
-"k":"football",
-"t":"Nick Cushing targets trophies after being appointed Arsenal Women head coach",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league",
-"d":"2026-12-18T17:00:12Z",
-"n":[
-"arsenal",
-"cushing",
-"englishman",
-"nick",
-"super",
-"women",
-"wsl"
 ]
 },
 {
