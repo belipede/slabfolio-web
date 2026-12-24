@@ -1,5 +1,5 @@
 {
-"pulled":"2026-12-23T22:56:06Z",
+"pulled":"2026-12-24T06:03:27Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -27,6 +27,79 @@
 },
 {
 "k":"football",
+"t":"Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/24/australian-ange-postecoglou-trophy-al-nassr-saudi-super-cup-ronaldo-scores-penalty",
+"d":"2026-12-24T01:41:10Z",
+"n":[
+"al-ahli",
+"al-nassr",
+"ange",
+"arabian",
+"australian",
+"former",
+"kuwait",
+"postecoglou",
+"ronaldo",
+"saudi",
+"socceroos",
+"super",
+"tottenham"
+]
+},
+{
+"k":"football",
+"t":"Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+"d":"2026-12-23T23:26:01Z",
+"n":[
+"baggies",
+"brom",
+"derby",
+"english",
+"hoult",
+"leicester",
+"russell",
+"tributes",
+"west"
+]
+},
+{
+"k":"football",
+"t":"Footballing world pays tribute to former Premier League goalkeeper Russell Hoult",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/russell-hoult-dead-death-west-brom-b3107893.html",
+"d":"2026-12-23T23:04:35Z",
+"n":[
+"derby",
+"footballing",
+"hoult",
+"leicester",
+"russell"
+]
+},
+{
+"k":"football",
+"t":"Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+"d":"2026-12-23T22:58:11Z",
+"n":[
+"anfield",
+"arteta",
+"bayern",
+"continue",
+"iraola",
+"liverpool",
+"munich",
+"ngumoha",
+"rio",
+"saka"
+]
+},
+{
+"k":"football",
 "t":"Papers: Man Utd linked with 'Mick Jagger lookalike'",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/news/11095/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
@@ -38,6 +111,22 @@
 "papers",
 "thursday",
 "utd"
+]
+},
+{
+"k":"football",
+"t":"Rogers joins Bellingham in receiving council's highest honour",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-23T21:40:37Z",
+"n":[
+"bellingham",
+"borough",
+"council",
+"dudley",
+"halesowen-born",
+"morgan",
+"rogers"
 ]
 },
 {
@@ -79,23 +168,6 @@
 "hoult",
 "russell",
 "west"
-]
-},
-{
-"k":"football",
-"t":"Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
-"d":"2026-12-23T19:54:29Z",
-"n":[
-"arsenal",
-"arteta",
-"bukayo",
-"continue",
-"dijk",
-"iraola",
-"saka",
-"van"
 ]
 },
 {
@@ -2148,6 +2220,41 @@
 "merseyside",
 "neets",
 "stadium"
+]
+},
+{
+"k":"football",
+"t":"Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcast",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/audio/2026/dec/22/brilliant-barca-lazio-lead-bayern-fourth-football-weekly-podcast",
+"d":"2026-12-22T05:00:56Z",
+"n":[
+"apple",
+"bandini",
+"barca",
+"barcelona",
+"bayern",
+"brilliant",
+"europe",
+"jose",
+"la",
+"langdon",
+"lazio",
+"liga",
+"lowe",
+"madrid",
+"mark",
+"max",
+"mourinho",
+"nicky",
+"paul",
+"podcasts",
+"rate",
+"rushden",
+"sid",
+"spain",
+"watson",
+"weekly"
 ]
 },
 {
@@ -6367,77 +6474,6 @@
 "mary",
 "villa",
 "wsl"
-]
-},
-{
-"k":"football",
-"t":"Newcastle run riot against Brentford after Caoimhin Kelleher red card",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/brentford-newcastle-premier-league-goals-kelleher-red-card-b3105701.html",
-"d":"2026-12-19T14:50:49Z",
-"n":[
-"brentford",
-"caoimhin",
-"goalkeeper",
-"kelleher",
-"newcastle"
-]
-},
-{
-"k":"football",
-"t":"Sakamoto's late header earns Coventry a point at Bournemouth LIVE!",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/bournemouth-vs-coventry-city/live/559595",
-"d":"2026-12-19T14:48:00Z",
-"n":[
-"bournemouth",
-"coventry",
-"live",
-"sakamoto"
-]
-},
-{
-"k":"football",
-"t":"Brentford dealt double blow after Caoimhin Kelleher red card",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/brentford-newcastle-caoimhin-kelleher-red-card-harvey-barnes-goal-b3105678.html",
-"d":"2026-12-19T14:46:10Z",
-"n":[
-"brentford",
-"caoimhin",
-"kelleher",
-"newcastle"
-]
-},
-{
-"k":"football",
-"t":"Former Man United player Antony charged with assaulting girlfriend while in UK",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/antony-charged-assault-girlfriend-brazil-man-united-b3105657.html",
-"d":"2026-12-19T14:42:09Z",
-"n":[
-"antony",
-"former",
-"man",
-"uk",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
-"d":"2026-12-19T14:37:51Z",
-"n":[
-"andrews",
-"brentford",
-"but",
-"caoimhin",
-"keith",
-"kelleher",
-"newcastle",
-"nove"
 ]
 },
 {
