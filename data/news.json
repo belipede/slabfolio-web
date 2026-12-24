@@ -1,5 +1,5 @@
 {
-"pulled":"2026-12-24T13:52:18Z",
+"pulled":"2026-12-24T22:54:18Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -23,6 +23,213 @@
 "julia",
 "scheffler",
 "unwrap"
+]
+},
+{
+"k":"football",
+"t":"Premier League: 10 things to look out for this weekend",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+"d":"2026-12-24T20:00:32Z",
+"n":[
+"aston",
+"history",
+"hull",
+"leeds",
+"liverpool",
+"manchester",
+"united",
+"villa"
+]
+},
+{
+"k":"football",
+"t":"Arsenal back in for Vinicius Jr - Friday's gossip",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-24T18:59:18Z",
+"n":[
+"arsenal",
+"chelsea",
+"friday",
+"gittens",
+"jamie",
+"jr",
+"louis",
+"manchester",
+"page",
+"roma",
+"united",
+"vinicius"
+]
+},
+{
+"k":"football",
+"t":"Manchester United can look to rivals Forest for a sane recruitment strategy",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+"d":"2026-12-24T18:00:30Z",
+"n":[
+"anderson",
+"elliot",
+"england",
+"forest",
+"manchester",
+"midlands",
+"newcastle",
+"nottingham",
+"trafford",
+"united",
+"world"
+]
+},
+{
+"k":"football",
+"t":"'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cwq66lr4y4l5o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-24T16:49:14Z",
+"n":[
+"edinburgh",
+"hampden",
+"hearts",
+"hibernian",
+"it",
+"sunday",
+"tynecastle"
+]
+},
+{
+"k":"football",
+"t":"'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-24T16:25:39Z",
+"n":[
+"brazil",
+"four",
+"richarlison",
+"spurs",
+"tottenham",
+"trabzonspor"
+]
+},
+{
+"k":"football",
+"t":"David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+"d":"2026-12-24T16:00:27Z",
+"n":[
+"boxing",
+"critics",
+"david",
+"day",
+"dickinson",
+"everton",
+"fulham",
+"hill",
+"moyes",
+"scot",
+"stadium",
+"sunderland"
+]
+},
+{
+"k":"football",
+"t":"Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-24T15:38:55Z",
+"n":[
+"boro",
+"buoyant",
+"championship",
+"final",
+"morrison",
+"moylan",
+"parkin",
+"sam",
+"score"
+]
+},
+{
+"k":"football",
+"t":"The big Boxing Day Scottish Premiership questions",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-24T15:35:15Z",
+"n":[
+"boxing",
+"celtic",
+"day",
+"premiership",
+"rangers",
+"scottish"
+]
+},
+{
+"k":"football",
+"t":"Man Utd latest: Pochettino outlines need for 'warriors' in January",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2026-12-24T15:30:00Z",
+"n":[
+"man",
+"pochettino",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"WATCH: 25 moments from 2026 you need to see again",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year",
+"d":"2026-12-24T15:00:00Z",
+"n":[
+"watch"
+]
+},
+{
+"k":"football",
+"t":"Richarlison finally set for Tottenham exit with transfer agreed",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/richarlison-tottenham-transfer-update-trabzonspor-b3106346.html",
+"d":"2026-12-24T14:05:21Z",
+"n":[
+"brazilian",
+"richarlison",
+"spurs",
+"tottenham"
+]
+},
+{
+"k":"football",
+"t":"Sutton's predictions v Everything Everything drummer Michael Spearman",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-24T13:56:24Z",
+"n":[
+"ai",
+"bbc",
+"chris",
+"everything",
+"michael",
+"spearman",
+"sport",
+"sutton"
+]
+},
+{
+"k":"football",
+"t":"Southampton have done enough talking - Scienza",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cqx228j43021o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-24T13:49:45Z",
+"n":[
+"leo",
+"scienza",
+"southampton"
 ]
 },
 {
@@ -94,20 +301,6 @@
 "england",
 "ipswich",
 "talks"
-]
-},
-{
-"k":"football",
-"t":"Richarlison departs Spurs to join Trabzonspor in £10m deal",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-24T13:10:57Z",
-"n":[
-"brazil",
-"richarlison",
-"spurs",
-"tottenham",
-"trabzonspor"
 ]
 },
 {
@@ -247,7 +440,7 @@
 },
 {
 "k":"football",
-"t":"Brazil dream turns to nightmare for crisis-hit Indian football – but hope remains",
+"t":"Brazil dream turns to nightmare for crisis-hit Indian football",
 "s":"The Guardian",
 "u":"https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
 "d":"2026-12-24T12:00:26Z",
@@ -290,7 +483,7 @@
 },
 {
 "k":"football",
-"t":"Ipswich fail to reach agreement with England assistant Barry",
+"t":"Ipswich fail to reach agreement with England's Barry as new head coach",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/news/11095/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
 "d":"2026-12-24T11:55:00Z",
@@ -544,6 +737,24 @@
 "lamine",
 "mbappe",
 "munich"
+]
+},
+{
+"k":"football",
+"t":"The 100 best male footballers in the world 2026",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+"d":"2026-12-24T08:00:07Z",
+"n":[
+"british",
+"continue",
+"harry",
+"kane",
+"kylian",
+"lamine",
+"mbappe",
+"meet",
+"yamal"
 ]
 },
 {
@@ -1414,19 +1625,6 @@
 "now",
 "sam",
 "shaw"
-]
-},
-{
-"k":"football",
-"t":"Man Utd latest: 'It was a shock' - Lammens reveals Poch's big changes",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2026-12-23T10:00:00Z",
-"n":[
-"lammens",
-"man",
-"poch",
-"utd"
 ]
 },
 {
@@ -2318,7 +2516,7 @@
 },
 {
 "k":"football",
-"t":"Moving the Goalposts | Ten years of Season: ‘Our mission is to counter the male, pale and stale of modern football culture’",
+"t":"Moving the Goalposts | Ten years of SEASON: ‘Our mission is to counter the male, pale and stale of modern football culture’",
 "s":"The Guardian",
 "u":"https://www.theguardian.com/football/2026/dec/22/ten-years-of-season-countering-male-pale-and-stale-of-modern-football-culture",
 "d":"2026-12-22T12:25:34Z",
@@ -2642,23 +2840,6 @@
 "united",
 "wayne",
 "you"
-]
-},
-{
-"k":"football",
-"t":"The 100 best male footballers in the world 2026 – Nos 100-11",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-"d":"2026-12-22T08:00:06Z",
-"n":[
-"arsenal",
-"continue",
-"gabriel",
-"joao",
-"meet",
-"neves",
-"nos",
-"raphinha"
 ]
 },
 {
@@ -3015,6 +3196,18 @@
 "shaun",
 "sheep",
 "wallace"
+]
+},
+{
+"k":"football",
+"t":"Famous fans celebrate 50 years of Aardman's animation magic",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
+"d":"2026-12-21T22:01:00Z",
+"n":[
+"aardman",
+"celebrating",
+"famous"
 ]
 },
 {
@@ -3729,19 +3922,6 @@
 "pereira",
 "read",
 "vitor"
-]
-},
-{
-"k":"football",
-"t":"Richarlison finally set for Tottenham exit with transfer agreed",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/richarlison-tottenham-transfer-update-trabzonspor-b3106346.html",
-"d":"2026-12-21T12:02:03Z",
-"n":[
-"brazilian",
-"richarlison",
-"spurs",
-"tottenham"
 ]
 },
 {
@@ -6213,215 +6393,6 @@
 "u":"https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
 "d":"2026-12-19T20:17:15Z",
 "n":[
-"cody",
-"gakpo",
-"liverpool",
-"spurs",
-"tottenham"
-]
-},
-{
-"k":"football",
-"t":"Liverpool moving in ‘right direction’ after Spurs win claims Cody Gakpo",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/cody-gakpo-reaction-liverpool-tottenham-result-b3105779.html",
-"d":"2026-12-19T20:14:39Z",
-"n":[
-"anfield",
-"cody",
-"gakpo",
-"liverpool",
-"spurs"
-]
-},
-{
-"k":"football",
-"t":"European football: Afonso Moreira double sends Leverkusen top; Juventus beat Roma",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
-"d":"2026-12-19T20:12:14Z",
-"n":[
-"afonso",
-"bayer",
-"borussia",
-"bundesliga",
-"dortmund",
-"eintracht",
-"european",
-"frankfurt",
-"hosts",
-"juventus",
-"leverkusen",
-"moreira",
-"roma",
-"serie"
-]
-},
-{
-"k":"football",
-"t":"De Zerbi: 'We will wait for the excuse' after Spurs denied penalty",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13625933/roberto-de-zerbi-demands-answers-over-spurs-penalty-decision-we-will-wait-for-the-excuse",
-"d":"2026-12-19T20:09:00Z",
-"n":[
-"anfield",
-"de",
-"james",
-"liverpool",
-"maddison",
-"roberto",
-"spurs",
-"tottenham",
-"zerbi"
-]
-},
-{
-"k":"football",
-"t":"Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
-"d":"2026-12-19T20:00:45Z",
-"n":[
-"alexandra",
-"alf",
-"alliance",
-"arsenal",
-"arteta",
-"both",
-"crewe",
-"cricket",
-"day",
-"farman",
-"field",
-"heath",
-"jonathan",
-"lancashire",
-"lyr",
-"manchester",
-"newton",
-"pizza-throwing",
-"pochettino",
-"railway",
-"there",
-"united",
-"valentine",
-"wilson",
-"yorkshire"
-]
-},
-{
-"k":"football",
-"t":"Coventry earn late point to extend Bournemouth's winless run",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-19T20:00:40Z",
-"n":[
-"bournemouth",
-"city",
-"coventry",
-"marco",
-"rose",
-"sakamoto",
-"substitute",
-"tatsuhiro"
-]
-},
-{
-"k":"football",
-"t":"Barnes scores twice as Newcastle come back to thrash Brentford",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-19T20:00:34Z",
-"n":[
-"barnes",
-"brentford",
-"community",
-"gtech",
-"harvey",
-"newcastle",
-"stadium",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Calvert-Lewin at the double as Leeds see off 10-man Fulham",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-19T20:00:31Z",
-"n":[
-"calvert-lewin",
-"dominic",
-"elland",
-"fulham",
-"leeds",
-"road",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-19T20:00:18Z",
-"n":[
-"arsenal",
-"city",
-"erling",
-"etihad",
-"haaland",
-"hull",
-"man",
-"manchester"
-]
-},
-{
-"k":"football",
-"t":"Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
-"d":"2026-12-19T19:46:49Z",
-"n":[
-"andoni",
-"anfield",
-"city",
-"cody",
-"gakpo",
-"irao",
-"liverpool",
-"manchester",
-"netherlands",
-"spurs",
-"tottenham"
-]
-},
-{
-"k":"football",
-"t":"Gakpo double sees Liverpool jump to third in PL table",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/watch/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
-"d":"2026-12-19T19:39:00Z",
-"n":[
-"free",
-"gakpo",
-"highlights",
-"hotspur",
-"liverpool",
-"pl",
-"to",
-"tottenham",
-"watch"
-]
-},
-{
-"k":"football",
-"t":"Gakpo hits double to haunt Spurs again as Liverpool go third",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
-"d":"2026-12-19T19:25:00Z",
-"n":[
-"anfield",
 "cody",
 "gakpo",
 "liverpool",
