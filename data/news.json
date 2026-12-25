@@ -1,5 +1,5 @@
 {
-"pulled":"2026-12-25T05:59:19Z",
+"pulled":"2026-12-25T13:45:45Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -23,6 +23,138 @@
 "julia",
 "scheffler",
 "unwrap"
+]
+},
+{
+"k":"football",
+"t":"66 goals in 10 games - the most remarkable day in English football history?",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-25T12:02:24Z",
+"n":[
+"boxing",
+"day",
+"english",
+"if"
+]
+},
+{
+"k":"football",
+"t":"‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+"d":"2026-12-25T12:00:52Z",
+"n":[
+"andoni",
+"dominik",
+"head",
+"hungary",
+"iraola",
+"liverpool",
+"spurs",
+"szoboszlai",
+"tottenham"
+]
+},
+{
+"k":"football",
+"t":"How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+"d":"2026-12-25T11:00:51Z",
+"n":[
+"bartram",
+"bridge",
+"charlton",
+"chelsea",
+"christmas",
+"day",
+"east",
+"eve",
+"guardian",
+"sam",
+"south",
+"stamford"
+]
+},
+{
+"k":"football",
+"t":"Aston Villa latest: Buendia pens new Villa deal",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2026-12-25T10:03:00Z",
+"n":[
+"aston",
+"buendia",
+"villa"
+]
+},
+{
+"k":"football",
+"t":"Newcastle latest: Jaissle says Toon must stop Haaland on Boxing Day",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2026-12-25T09:45:00Z",
+"n":[
+"boxing",
+"day",
+"haaland",
+"jaissle",
+"newcastle",
+"toon"
+]
+},
+{
+"k":"football",
+"t":"Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+"d":"2026-12-25T08:00:49Z",
+"n":[
+"aaron",
+"ashley",
+"bristol",
+"championship",
+"city",
+"michael",
+"one",
+"oxford",
+"ramsey",
+"skubala",
+"united",
+"wales",
+"williams"
+]
+},
+{
+"k":"football",
+"t":"‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
+"d":"2026-12-25T08:00:48Z",
+"n":[
+"absolutely",
+"guardian",
+"story"
+]
+},
+{
+"k":"football",
+"t":"The stories that defined sport in 2026",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
+"d":"2026-12-25T08:00:00Z",
+"n":[
+"england",
+"here",
+"littler",
+"luke",
+"masters",
+"mcilroy",
+"rory",
+"sky",
+"sports",
+"world"
 ]
 },
 {
@@ -3171,20 +3303,6 @@
 },
 {
 "k":"football",
-"t":"Aston Villa latest: Ref was 'very fast' to send Gomes off, says McGinn",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2026-12-21T22:25:00Z",
-"n":[
-"aston",
-"gomes",
-"mcginn",
-"ref",
-"villa"
-]
-},
-{
-"k":"football",
 "t":"Alysson scores twice as 10-man Villa beat Chelsea in chaotic contest",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/watch/video/13626646/chelsea-0-2-aston-villa-premier-league-highlights",
@@ -6284,121 +6402,6 @@
 "rotherham",
 "steve",
 "two"
-]
-},
-{
-"k":"football",
-"t":"Tottenham rue missed opportunity as Cody Gakpo inspires Liverpool win",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/liverpool-tottenham-premier-league-goals-cody-gakpo-result-b3105757.html",
-"d":"2026-12-19T20:55:35Z",
-"n":[
-"cody",
-"dutchman",
-"gakpo",
-"liverpool",
-"reds",
-"spurs",
-"tottenham"
-]
-},
-{
-"k":"football",
-"t":"Ex-England manager Steve McClaren named interim boss of League Two club",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/steve-mcclaren-rotherham-alex-bruce-sacked-b3105790.html",
-"d":"2026-12-19T20:49:41Z",
-"n":[
-"ex-england",
-"mcclaren",
-"steve",
-"two"
-]
-},
-{
-"k":"football",
-"t":"Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-19T20:41:48Z",
-"n":[
-"barcola",
-"bradley",
-"de",
-"destiny",
-"liverpool",
-"roberto",
-"spurs",
-"tottenham",
-"udogie",
-"var",
-"zerbi"
-]
-},
-{
-"k":"football",
-"t":"McClaren takes interim charge of Rotherham after Bruce sacking",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-19T20:35:02Z",
-"n":[
-"alex",
-"bruce",
-"mcclaren",
-"rotherham",
-"steve",
-"two",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Liverpool deserved win in 'high-level' game - Iraola",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-19T20:29:47Z",
-"n":[
-"andoni",
-"anfield",
-"iraola",
-"liverpool",
-"tottenham"
-]
-},
-{
-"k":"football",
-"t":"'It's a clear foul!' - Maddison and Redknapp agree on Spurs' penalty appeal",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/watch/video/13625936/james-maddison-claims-spurs-denied-clear-penalty-at-anfield-jamie-redknapp-its-a-penalty",
-"d":"2026-12-19T20:20:00Z",
-"n":[
-"anfield",
-"barcola",
-"bradley",
-"destiny",
-"hotspur",
-"it",
-"james",
-"liverpool",
-"maddison",
-"redknapp",
-"spurs",
-"tottenham",
-"udogie"
-]
-},
-{
-"k":"football",
-"t":"Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13625687/xxxx-premier-league-hits-and-misses",
-"d":"2026-12-19T20:20:00Z",
-"n":[
-"city",
-"donnarumma",
-"gakpo",
-"man",
-"spurs"
 ]
 },
 {
