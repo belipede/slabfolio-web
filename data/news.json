@@ -1,5 +1,5 @@
 {
-"pulled":"2026-12-25T13:45:45Z",
+"pulled":"2026-12-25T22:54:28Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -9,6 +9,63 @@
 "The Independent"
 ],
 "items":[
+{
+"k":"football",
+"t":"De Zerbi says Tottenham must spend in January to keep up with competition",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+"d":"2026-12-25T22:30:05Z",
+"n":[
+"arsenal",
+"ausilio",
+"backs",
+"de",
+"dominic",
+"liverpool",
+"piero",
+"roberto",
+"solanke",
+"spurs",
+"tottenham",
+"zerbi"
+]
+},
+{
+"k":"football",
+"t":"United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+"d":"2026-12-25T22:30:04Z",
+"n":[
+"ca",
+"de",
+"ineos",
+"lausanne",
+"lausanne-sport",
+"manchester",
+"stade",
+"swiss",
+"there",
+"tuiliere",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
+"d":"2026-12-25T16:35:00Z",
+"n":[
+"balogun",
+"man",
+"mateta",
+"palace",
+"papers",
+"saturday",
+"utd"
+]
+},
 {
 "k":"football",
 "t":"First look: A fairy-tale comedy about a troll, a ghost and a witch",
@@ -6342,66 +6399,6 @@
 "sunday",
 "utd",
 "watkins"
-]
-},
-{
-"k":"football",
-"t":"Two-goal Gakpo offers Liverpool timely reminder of quality",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-19T21:58:13Z",
-"n":[
-"andoni",
-"cody",
-"gakpo",
-"iraola",
-"liverpool",
-"tottenham",
-"two-goal"
-]
-},
-{
-"k":"football",
-"t":"Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
-"d":"2026-12-19T21:47:37Z",
-"n":[
-"andoni",
-"anfield",
-"but",
-"cody",
-"de",
-"gakpo",
-"head",
-"iraola",
-"italian",
-"james",
-"liverpool",
-"maddison",
-"roberto",
-"solanke",
-"spurs",
-"tottenham",
-"unhappy",
-"zerbi"
-]
-},
-{
-"k":"football",
-"t":"Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
-"d":"2026-12-19T21:28:20Z",
-"n":[
-"alex",
-"bruce",
-"england",
-"ex-england",
-"mcclaren",
-"rotherham",
-"steve",
-"two"
 ]
 },
 {
