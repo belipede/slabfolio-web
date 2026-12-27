@@ -1,5 +1,5 @@
 {
-"pulled":"2026-12-26T21:49:25Z",
+"pulled":"2026-12-27T05:44:25Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -9,6 +9,336 @@
 "The Independent"
 ],
 "items":[
+{
+"k":"football",
+"t":"Gary Neville on Gianluigi Donnarumma after another costly error: ‘What is he doing?’",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/gianluigi-donnarumma-man-city-goal-newcastle-gary-neville-b3108722.html",
+"d":"2026-12-27T01:17:45Z",
+"n":[
+"city",
+"donnarumma",
+"gary",
+"gianluigi",
+"manchester",
+"neville",
+"newcastle"
+]
+},
+{
+"k":"football",
+"t":"Is the injury time out law flawed?",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-27T00:10:58Z",
+"n":[
+"city",
+"day",
+"glenn",
+"gomez",
+"hull",
+"joe",
+"liverpool",
+"match",
+"murray",
+"rooney",
+"ten",
+"wayne"
+]
+},
+{
+"k":"football",
+"t":"Donnarumma needs to be taken out of Man City team - Rooney",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-27T00:10:52Z",
+"n":[
+"city",
+"day",
+"donnarumma",
+"gianluigi",
+"glenn",
+"man",
+"manchester",
+"match",
+"murray",
+"newcastle",
+"rooney",
+"united",
+"wayne"
+]
+},
+{
+"k":"football",
+"t":"Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-26T23:41:23Z",
+"n":[
+"another",
+"city",
+"donnarumma",
+"enzo",
+"gianluigi",
+"manchester",
+"maresca",
+"newcastle"
+]
+},
+{
+"k":"football",
+"t":"'You have to think to change something' - Maresca on Donnarumma error",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-26T23:02:03Z",
+"n":[
+"city",
+"donnarumma",
+"enzo",
+"gianluigi",
+"italian",
+"manchester",
+"maresca",
+"newcastle",
+"united",
+"you"
+]
+},
+{
+"k":"football",
+"t":"Man City latest: Donnarumma deserves more respect, says Redknapp",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2026-12-26T22:42:00Z",
+"n":[
+"city",
+"donnarumma",
+"man",
+"redknapp"
+]
+},
+{
+"k":"football",
+"t":"Doku spares Donnarumma's blushes as Man City beat Newcastle",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-26T22:37:47Z",
+"n":[
+"city",
+"doku",
+"donnarumma",
+"gianluigi",
+"jeremy",
+"man",
+"manchester",
+"newcastle",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Contentious Hull equaliser earns draw with Liverpool",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-26T22:37:30Z",
+"n":[
+"city",
+"contentious",
+"gomez",
+"hull",
+"joe",
+"liverpool",
+"ten"
+]
+},
+{
+"k":"football",
+"t":"Early Maddison strike gives Spurs narrow win over Bournemouth",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-26T22:37:25Z",
+"n":[
+"bournemouth",
+"early",
+"james",
+"maddison",
+"marco",
+"rose",
+"spurs",
+"tottenham"
+]
+},
+{
+"k":"football",
+"t":"Ipswich end four-match losing streak with goalless draw against Brentford",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-26T22:37:20Z",
+"n":[
+"aluko",
+"brentford",
+"gary",
+"ipswich",
+"o'neil",
+"sone",
+"town"
+]
+},
+{
+"k":"football",
+"t":"Hinshelwood stars as Brighton dominate struggling Fulham",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-26T22:37:14Z",
+"n":[
+"brighton",
+"cottage",
+"craven",
+"fulham",
+"hinshelwood",
+"jack"
+]
+},
+{
+"k":"football",
+"t":"Sunderland win at Everton as pressure mounts on Moyes",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-26T22:37:09Z",
+"n":[
+"david",
+"everton",
+"moyes",
+"sunderland"
+]
+},
+{
+"k":"football",
+"t":"Gruev howler condemns Leeds to defeat at Villa",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-26T22:37:06Z",
+"n":[
+"aston",
+"emery",
+"gruev",
+"ilia",
+"leeds",
+"park",
+"unai",
+"united",
+"villa"
+]
+},
+{
+"k":"football",
+"t":"Jeremy Doku spares Gianluigi Donnarumma’s blushes as Man City win at Newcastle",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/newcastle-man-city-score-doku-donnaruma-murphy-haaland-b3108731.html",
+"d":"2026-12-26T22:32:55Z",
+"n":[
+"city",
+"doku",
+"donnarumma",
+"erling",
+"first-half",
+"gianluigi",
+"haaland",
+"jeremy",
+"man",
+"newcastle"
+]
+},
+{
+"k":"football",
+"t":"Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+"d":"2026-12-26T22:30:33Z",
+"n":[
+"arsenal",
+"arteta",
+"crystal",
+"hull",
+"mikel",
+"palace"
+]
+},
+{
+"k":"football",
+"t":"Donnarumma might 'need a rest' after latest error, admits Maresca",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
+"d":"2026-12-26T22:24:00Z",
+"n":[
+"city",
+"donnarumma",
+"enzo",
+"gianluigi",
+"manchester",
+"maresca"
+]
+},
+{
+"k":"football",
+"t":"Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights",
+"d":"2026-12-26T22:15:00Z",
+"n":[
+"city",
+"doku",
+"donnarumma",
+"highlights",
+"man",
+"manchester",
+"newcastle"
+]
+},
+{
+"k":"football",
+"t":"Papers: Alexander-Arnold to reject PL return",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
+"d":"2026-12-26T22:15:00Z",
+"n":[
+"alexander-arnold",
+"papers",
+"pl",
+"sunday"
+]
+},
+{
+"k":"football",
+"t":"Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+"d":"2026-12-26T22:11:36Z",
+"n":[
+"city",
+"doku",
+"donnarumma",
+"gianluigi",
+"italy",
+"manchester",
+"newcastle"
+]
+},
+{
+"k":"football",
+"t":"Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-26T22:00:02Z",
+"n":[
+"city",
+"cool",
+"donnarumma",
+"haaland",
+"man",
+"newcastle"
+]
+},
 {
 "k":"football",
 "t":"Newcastle United v Manchester City: Premier League – live",
@@ -36,22 +366,6 @@
 "top",
 "united",
 "updates"
-]
-},
-{
-"k":"football",
-"t":"Gary Neville on Gianluigi Donnarumma after another costly error: ‘What is he doing?’",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/gianluigi-donnarumma-man-city-goal-newcastle-gary-neville-b3108722.html",
-"d":"2026-12-26T21:33:23Z",
-"n":[
-"city",
-"donnarumma",
-"gary",
-"gianluigi",
-"manchester",
-"neville",
-"newcastle"
 ]
 },
 {
@@ -295,14 +609,13 @@
 },
 {
 "k":"football",
-"t":"Andoni Iraola left fuming as John Egan earns Hull point with controversial equaliser",
+"t":"Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
 "s":"The Guardian",
 "u":"https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
 "d":"2026-12-26T19:41:09Z",
 "n":[
 "alexis",
 "allister",
-"andoni",
 "east",
 "egan",
 "gomez",
@@ -3056,20 +3369,6 @@
 "miguel",
 "ostlere",
 "richard"
-]
-},
-{
-"k":"football",
-"t":"Man City latest: Maresca defends Donnarumma again after error against Hull",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2026-12-23T10:15:00Z",
-"n":[
-"city",
-"donnarumma",
-"hull",
-"man",
-"maresca"
 ]
 },
 {
@@ -6103,294 +6402,6 @@
 "premiership",
 "rangers",
 "scottish"
-]
-},
-{
-"k":"football",
-"t":"Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-20T21:04:39Z",
-"n":[
-"bruno",
-"christmas",
-"day",
-"fernandes",
-"head",
-"man",
-"manchester",
-"mauricio",
-"pochettino",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Man United relegation tracker: Is this actually going to happen?",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/man-utd-relegation-premier-league-odds-chances-points-b3105967.html",
-"d":"2026-12-20T20:52:32Z",
-"n":[
-"arsenal",
-"christmas",
-"day",
-"man",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Man United bottom of Premier League at Christmas but wobbling Arsenal also face questions - reaction",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/arsenal-man-utd-live-stream-score-premier-league-b3105950.html",
-"d":"2026-12-20T20:50:57Z",
-"n":[
-"arsenal",
-"christmas",
-"man",
-"manchester",
-"united"
-]
-},
-{
-"k":"football",
-"t":"'It became a basketball game' - Arteta dissatisfied despite Arsenal win",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cm0rrw1znypwo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-20T20:49:44Z",
-"n":[
-"arsenal",
-"arteta",
-"manchester",
-"mikel",
-"united"
-]
-},
-{
-"k":"football",
-"t":"'The team is alive' - Pochettino on Arsenal defeat",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/c6744jql9z4eo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-20T20:40:39Z",
-"n":[
-"arsenal",
-"christmas",
-"manchester",
-"mauricio",
-"pochettino",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Forest withstand nervy finish to earn win over Everton",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-20T20:30:09Z",
-"n":[
-"city",
-"delap",
-"everton",
-"forest",
-"ground",
-"liam",
-"nottingham"
-]
-},
-{
-"k":"football",
-"t":"Man Utd’s position at the bottom of the Premier League is a ‘disaster’, says Mauricio Pochettino",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/mauricio-pochettino-manchester-united-premier-league-b3106024.html",
-"d":"2026-12-20T20:24:10Z",
-"n":[
-"man",
-"manchester",
-"mauricio",
-"pochettino",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Manchester City thrash Everton to keep pressure on WSL leaders Chelsea",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/man-city-everton-result-wsl-arsenal-charlton-athletic-b3105926.html",
-"d":"2026-12-20T20:20:33Z",
-"n":[
-"chelsea",
-"city",
-"everton",
-"manchester",
-"wsl"
-]
-},
-{
-"k":"football",
-"t":"Birmingham beat West Ham to end five-game losing run",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/c3ewwlkrjql0o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-20T20:17:05Z",
-"n":[
-"birmingham",
-"chancelle",
-"city",
-"effa",
-"ham",
-"super",
-"united",
-"west",
-"women"
-]
-},
-{
-"k":"football",
-"t":"Brighton thrash Ipswich before Gary O’Neil sacked after 10-game winless run",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/brighton-ipswich-premier-league-gary-oneil-b3105949.html",
-"d":"2026-12-20T20:11:16Z",
-"n":[
-"amex",
-"brighton",
-"diego",
-"gary",
-"gomez",
-"ipswich",
-"neil",
-"stadium"
-]
-},
-{
-"k":"football",
-"t":"Rashford debate: EVERY word of Keane and Richards' heated exchange",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13626292/marcus-rashford-debate-every-word-of-roy-keane-and-micah-richards-heated-exchange-about-the-man-utd-player",
-"d":"2026-12-20T20:10:00Z",
-"n":[
-"arsenal",
-"every",
-"keane",
-"manchester",
-"marcus",
-"micah",
-"rashford",
-"richards",
-"roy",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Mikel Arteta makes extraordinary Harry Maguire allegation after contentious penalty incident",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/mikel-arteta-harry-maguire-arsenal-man-utd-penalty-b3106014.html",
-"d":"2026-12-20T20:07:55Z",
-"n":[
-"arteta",
-"gabriel",
-"harry",
-"maguire",
-"mikel"
-]
-},
-{
-"k":"football",
-"t":"Palace earn draw at Liverpool but drop into relegation play-off spot",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/ckd773vzpd2yo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-20T20:05:15Z",
-"n":[
-"crystal",
-"liverpool",
-"palace",
-"super",
-"women"
-]
-},
-{
-"k":"football",
-"t":"Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-20T20:03:21Z",
-"n":[
-"arsenal",
-"christmas",
-"man",
-"manchester",
-"mauricio",
-"pochettino",
-"reigning",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Gary O’Neil sacked by Ipswich Town",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/gary-oneil-ipswich-town-sacked-manager-b3105948.html",
-"d":"2026-12-20T20:03:20Z",
-"n":[
-"brighton",
-"christmas",
-"gary",
-"ipswich",
-"neil",
-"town"
-]
-},
-{
-"k":"football",
-"t":"Palace squander two-goal lead as Sunderland leave it late to earn point",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-20T20:03:18Z",
-"n":[
-"crystal",
-"danso",
-"kevin",
-"light",
-"palace",
-"stadium",
-"sunderland"
-]
-},
-{
-"k":"football",
-"t":"Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager",
-"d":"2026-12-20T20:03:00Z",
-"n":[
-"brighton",
-"corberan",
-"garcia",
-"gary",
-"ipswich",
-"neil",
-"pereira"
-]
-},
-{
-"k":"football",
-"t":"Brighton dismantle Ipswich to bring O'Neil's reign to an end",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-20T20:02:26Z",
-"n":[
-"brighton",
-"christmas",
-"diego",
-"fabian",
-"gary",
-"gomez",
-"hurzeler",
-"ipswich",
-"o'neil",
-"town"
 ]
 },
 {
