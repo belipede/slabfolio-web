@@ -1,5 +1,5 @@
 {
-"pulled":"2026-12-27T22:16:20Z",
+"pulled":"2026-12-28T06:31:43Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -11,6 +11,113 @@
 "items":[
 {
 "k":"football",
+"t":"'Totally obsessed' Fabregas tipped for top as coach",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-28T06:16:24Z",
+"n":[
+"cesc",
+"como",
+"fabregas",
+"spaniard",
+"totally"
+]
+},
+{
+"k":"football",
+"t":"Football Daily",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sounds/play/p0pwc3dz?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-28T00:34:00Z",
+"n":[
+"adam",
+"clery",
+"daily",
+"jones",
+"lloyd",
+"matt",
+"rick"
+]
+},
+{
+"k":"football",
+"t":"Who has made Troy's Premier League team of the week?",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-27T23:56:04Z",
+"n":[
+"deeney",
+"do",
+"troy"
+]
+},
+{
+"k":"football",
+"t":"Tony Popovic steps down to leave FA scrambling to find new Socceroos coach",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/28/tony-popovic-socceroos-coach-successor-search-begins-football",
+"d":"2026-12-27T23:24:49Z",
+"n":[
+"arabia",
+"asian",
+"australia",
+"coach",
+"fa",
+"popovic",
+"saudi",
+"socceroos",
+"tony",
+"world"
+]
+},
+{
+"k":"football",
+"t":"Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-27T23:21:56Z",
+"n":[
+"arsenal",
+"two"
+]
+},
+{
+"k":"football",
+"t":"How Rashford gave Man Utd something different in number nine role",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-27T23:21:05Z",
+"n":[
+"day",
+"dion",
+"dublin",
+"man",
+"manchester",
+"marcus",
+"match",
+"rashford",
+"united",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-27T23:01:46Z",
+"n":[
+"arsenal",
+"crystal",
+"frank",
+"havertz",
+"palace",
+"thomas",
+"var"
+]
+},
+{
+"k":"football",
 "t":"Watch: Match of the Day",
 "s":"BBC Sport",
 "u":"https://www.bbc.co.uk/iplayer/episode/m0035zc4?at_medium=RSS&at_campaign=rss",
@@ -19,6 +126,64 @@
 "day",
 "highlights",
 "match"
+]
+},
+{
+"k":"football",
+"t":"Should Arsenal's goal have been ruled out for handball?",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-27T23:01:18Z",
+"n":[
+"arsenal",
+"crystal",
+"day",
+"dion",
+"dublin",
+"havertz",
+"keown",
+"kyle",
+"martin",
+"match",
+"palace"
+]
+},
+{
+"k":"football",
+"t":"Dowman may prove answer to Arteta’s problems but Carragher’s canteen warning rings true | Ed Aarons",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
+"d":"2026-12-27T22:44:30Z",
+"n":[
+"aarons",
+"arsenal",
+"arteta",
+"carragher",
+"christmas",
+"crystal",
+"dowman",
+"ed",
+"mikel",
+"never",
+"palace",
+"teenager"
+]
+},
+{
+"k":"football",
+"t":"Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+"d":"2026-12-27T22:43:46Z",
+"n":[
+"arsenal",
+"arteta",
+"crystal",
+"frank",
+"havertz",
+"kai",
+"mikel",
+"palace"
 ]
 },
 {
@@ -51,6 +216,37 @@
 "kai",
 "palace",
 "thomas"
+]
+},
+{
+"k":"football",
+"t":"Keane: 'Complacent' Arsenal slacking and giving teams hope",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points",
+"d":"2026-12-27T22:00:00Z",
+"n":[
+"arsenal",
+"complacent",
+"crystal",
+"keane",
+"palace",
+"roy"
+]
+},
+{
+"k":"football",
+"t":"Papers: Inter Milan to offer Donnarumma a Man City exit?",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
+"d":"2026-12-27T22:00:00Z",
+"n":[
+"city",
+"donnarumma",
+"inter",
+"man",
+"milan",
+"monday",
+"papers"
 ]
 },
 {
@@ -266,12 +462,14 @@
 },
 {
 "k":"football",
-"t":"Arsenal latest: Wright calls for attacking reinforcements in January",
+"t":"Arsenal latest: Wright calls for attacking signings as Arteta quizzed on Lewis-Skelly omission",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
 "d":"2026-12-27T21:00:00Z",
 "n":[
 "arsenal",
+"arteta",
+"lewis-skelly",
 "wright"
 ]
 },
@@ -324,6 +522,26 @@
 "gary",
 "neville",
 "red"
+]
+},
+{
+"k":"football",
+"t":"Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
+"d":"2026-12-27T20:35:27Z",
+"n":[
+"bayern",
+"england",
+"forest",
+"manchester",
+"marcus",
+"mauricio",
+"munich",
+"nottingham",
+"pochettino",
+"rashford",
+"united"
 ]
 },
 {
@@ -6214,219 +6432,6 @@
 "portugal",
 "roberto",
 "usa"
-]
-},
-{
-"k":"football",
-"t":"West Ham latest: 'It's been a whirlwind' - Parker reflects on Hammers start",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
-"d":"2026-12-21T14:40:00Z",
-"n":[
-"ham",
-"hammers",
-"it",
-"parker",
-"west"
-]
-},
-{
-"k":"football",
-"t":"Merry Christos! Arsenal top of the tree, Manchester United hit bottom | Football Weekly – video",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/video/2026/dec/21/merry-christos-arsenal-top-of-the-tree-manchester-united-hit-bottom-football-weekly-video",
-"d":"2026-12-21T14:33:01Z",
-"n":[
-"arsenal",
-"barney",
-"brewin",
-"christos",
-"continue",
-"jarrett-bryan",
-"john",
-"jordan",
-"manchester",
-"max",
-"merry",
-"ronay",
-"rushden",
-"united",
-"weekly"
-]
-},
-{
-"k":"football",
-"t":"Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-21T14:14:15Z",
-"n":[
-"man",
-"manchester",
-"striker",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach",
-"d":"2026-12-21T14:01:54Z",
-"n":[
-"ex-portugal",
-"georgia",
-"manchester",
-"martinez",
-"mauricio",
-"pochettino",
-"roberto",
-"spaniard",
-"uni",
-"us",
-"usmnt",
-"vision"
-]
-},
-{
-"k":"football",
-"t":"Man Utd's most significant transfer window ever - but can they spend?",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13626463/man-utd-transfers",
-"d":"2026-12-21T14:00:00Z",
-"n":[
-"man",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Man United latest: Pochettino ‘can’t trust this group’ as club sink to bottom at Christmas",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/man-utd-relegation-pochettino-arsenal-premier-league-result-b3106141.html",
-"d":"2026-12-21T13:49:35Z",
-"n":[
-"arsenal",
-"christmas",
-"day",
-"man",
-"manchester",
-"pochettino",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a",
-"d":"2026-12-21T13:43:56Z",
-"n":[
-"christmas",
-"club",
-"de",
-"frosinone",
-"laurentiis",
-"lazio",
-"napoli",
-"serie",
-"tv",
-"twas"
-]
-},
-{
-"k":"football",
-"t":"Liverpool’s Milos Kerkez reveals response to online criticism: ‘I block whoever talks’",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/milos-kerkez-liverpool-block-social-media-b3106422.html",
-"d":"2026-12-21T13:42:45Z",
-"n":[
-"andoni",
-"iraola",
-"kerkez",
-"liverpool",
-"milos"
-]
-},
-{
-"k":"football",
-"t":"Rock bottom at Christmas but Manchester United offer glimpse of salvation",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/arsenal-manchester-united-goals-premier-league-result-b3106001.html",
-"d":"2026-12-21T13:39:49Z",
-"n":[
-"arsenal",
-"christmas",
-"emirates",
-"man",
-"manchester",
-"mauricio",
-"pochettino",
-"rock",
-"united"
-]
-},
-{
-"k":"football",
-"t":"England assistant Anthony Barry among three candidates in frame for Ipswich job",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/ipswich-next-manager-anthony-barry-vitor-pereira-gary-oneil-sacked-b3106418.html",
-"d":"2026-12-21T13:34:07Z",
-"n":[
-"anthony",
-"barry",
-"carlos",
-"corberan",
-"england",
-"gary",
-"ipswich",
-"neil",
-"pereira",
-"vitor"
-]
-},
-{
-"k":"football",
-"t":"Wales coach Craig Bellamy calls for ‘maximum punishment’ after alleged racism against Ben Cabango",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/ben-cabango-racism-wales-cardiff-swansea-b3106415.html",
-"d":"2026-12-21T13:28:53Z",
-"n":[
-"bellamy",
-"ben",
-"cabango",
-"cardiff",
-"craig",
-"swansea",
-"wales"
-]
-},
-{
-"k":"football",
-"t":"Fifa facing Sport Integrity Global Alliance review in 2027",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/fifa-independent-review-gianni-infantino-siga-b3106388.html",
-"d":"2026-12-21T13:23:50Z",
-"n":[
-"alliance",
-"fifa",
-"global",
-"integrity",
-"siga",
-"sport"
-]
-},
-{
-"k":"football",
-"t":"Buzz off! Swarm of bees stops game in Benin",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-21T13:11:29Z",
-"n":[
-"benin",
-"buzz",
-"swarm"
 ]
 },
 {
