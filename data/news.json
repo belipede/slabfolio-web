@@ -1,5 +1,5 @@
 {
-"pulled":"2026-12-28T22:27:50Z",
+"pulled":"2026-12-29T07:06:27Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -9,6 +9,62 @@
 "The Independent"
 ],
 "items":[
+{
+"k":"football",
+"t":"How to watch every midweek PL game on Sky Sports this week",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13628095/premier-league-watch-every-game-of-midweek-matchweek-18-festive-fixtures-on-sky-sports-and-stream-with-no-contract-on-now",
+"d":"2026-12-29T07:00:00Z",
+"n":[
+"pl",
+"sky",
+"sports"
+]
+},
+{
+"k":"football",
+"t":"Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-29T06:53:11Z",
+"n":[
+"arsenal",
+"bbc",
+"sport",
+"youth"
+]
+},
+{
+"k":"football",
+"t":"Who am I? Plus today's other quizzes",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro?at_medium=RSS&at_campaign=rss",
+"d":"2026-12-29T06:35:48Z",
+"n":[
+"am",
+"brainteaser",
+"five",
+"plus",
+"test"
+]
+},
+{
+"k":"football",
+"t":"Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+"d":"2026-12-28T23:18:38Z",
+"n":[
+"alvaro",
+"arbeloa",
+"forest",
+"fulham",
+"pereira",
+"spaniard",
+"vitor",
+"wolves"
+]
+},
 {
 "k":"football",
 "t":"Papers: Cherki considering his Man City future",
@@ -6364,61 +6420,6 @@
 "united",
 "wayne",
 "you"
-]
-},
-{
-"k":"football",
-"t":"The intense FA camps turning young ‘hobby referees’ into future professionals",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league",
-"d":"2026-12-22T08:00:02Z",
-"n":[
-"association",
-"fa",
-"npc"
-]
-},
-{
-"k":"football",
-"t":"Podcast: Unsung heroes to superstars - the 2026 awards",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sounds/play/p0pvkkm0?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-22T08:00:00Z",
-"n":[
-"celebrating",
-"scotland",
-"unsung"
-]
-},
-{
-"k":"football",
-"t":"The teenager capped by three countries and tipped to replace Kane",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-22T07:31:03Z",
-"n":[
-"england",
-"france",
-"harry",
-"kane",
-"portugal",
-"thomas",
-"tuchel",
-"venezuela"
-]
-},
-{
-"k":"football",
-"t":"Who am I? Plus today's other quizzes",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/c623jjkedkvpo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-22T07:18:25Z",
-"n":[
-"am",
-"brainteaser",
-"five",
-"plus",
-"test"
 ]
 },
 {
