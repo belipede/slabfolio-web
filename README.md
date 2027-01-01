@@ -30,3 +30,15 @@ To moderate, open the issue and add a label:
 - `fake`: a fake report. It disappears and costs the reporter 50 points.
 
 Open issues with no label show as pending. Once a find is published as verified its card details are locked, so later edits to the issue can't move it.
+
+## Price Watch
+
+Tells you when a card's **landed cost** (price + shipping to Singapore + fees, in S$) is at or under your max buy price. It never buys anything and never scrapes.
+
+- `scripts/price_watch.py` checks eBay through the official Browse API (`EBAY_GB` by default, shipping quoted to SG) and writes `data/price-watch.json`, which the app's **Price Watch** screen (Me › Tools) reads. Carousell has no public API, so each watch only gets a Carousell search link.
+- Your watches live in `data/watches.json` and settings in `data/price-watch-settings.json`. Changes from the app open a pre-filled issue with the `cappd-watch` marker; the **Price Watch** workflow applies it (only issues from the repo owner count), comments and closes it.
+- **Secrets** (Settings › Secrets and variables › Actions): `EBAY_CLIENT_ID`, `EBAY_CLIENT_SECRET` (eBay developer production keyset). Optional: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` for push alerts. FX rates come from Frankfurter (ECB) with no key.
+- **Check now**: Actions › Price Watch › Run workflow. The schedule is off; to turn it on, uncomment the `schedule` lines in `.github/workflows/price-watch.yml`.
+- Quiet hours (default 11 PM to 8 AM SGT) hold alerts for one morning digest. A listing alerts once, and again only if it drops 10% or more.
+- No keys needed to try it: `python3 scripts/price_watch.py --fixtures tests/fixtures/price-watch --dry-run`, or turn on **Demo data** in the app (`--demo` rebuilds `data/price-watch-demo.json`).
+- Tests: `python3 -m unittest tests/test_price_watch.py -v`

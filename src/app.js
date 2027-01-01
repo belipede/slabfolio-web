@@ -70,27 +70,28 @@ const myShared = () => { const gh = (S.gh || '').toLowerCase(); return gh ? shar
 
 // ---------- state / routing ----------
 let view = { tab: 'home', cq: '', cseg: 'owned', cf: '', csort: 'value', cmore: 60, set: null, grp: 0, par: 0, q: '', filter: 'all', news: 'football', np: '' };
-const ROUTES = ['home','cards','display','comps','hunt','news','feed','review','me','scan','grade'];
+const ROUTES = ['home','cards','display','comps','hunt','news','feed','review','me','scan','grade','watch'];
 const NAV_OF = { feed: 'hunt', review: 'hunt', scan: 'hunt', grade: 'me', comps: 'cards' };
 function go(tab){ closeSheet(); view.tab = tab; if (tab !== 'hunt') view.set = null; location.hash = tab; render(); window.scrollTo(0,0); }
 window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h && h !== view.tab && ROUTES.includes(h)){ view.tab = h; view.set = null; render(); } });
 document.querySelectorAll('nav.tabs button').forEach(b => b.onclick = () => b.dataset.tab === 'add' ? openAdd() : go(b.dataset.tab));
 
 function render(){
-  document.querySelectorAll('nav.tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === ({ hunt: 'home', feed: 'home', review: 'home', scan: 'home', news: 'home', comps: 'home', grade: 'me' }[view.tab] || view.tab)));
+  document.querySelectorAll('nav.tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === ({ hunt: 'home', feed: 'home', review: 'home', scan: 'home', news: 'home', comps: 'home', grade: 'me', watch: 'me' }[view.tab] || view.tab)));
   const a = $('#app');
   if (view.tab === 'home') a.innerHTML = renderDash();
   else if (view.tab === 'cards') a.innerHTML = renderCards();
   else if (view.tab === 'display') a.innerHTML = renderDisplay();
   else if (view.tab === 'comps') a.innerHTML = renderComps();
   else if (view.tab === 'grade') a.innerHTML = renderGrade();
+  else if (view.tab === 'watch') a.innerHTML = renderWatch();
   else if (view.tab === 'hunt') a.innerHTML = view.set ? renderSet() : renderHunt();
   else if (view.tab === 'feed') a.innerHTML = renderFeed();
   else if (view.tab === 'news') a.innerHTML = renderNews();
   else if (view.tab === 'scan') a.innerHTML = renderScan();
   else if (view.tab === 'review') a.innerHTML = renderReview();
   else a.innerHTML = renderMe();
-  bind(); bindChart(); if (view.tab === 'home') countUp();
+  bind(); bindChart(); if (view.tab === 'home') countUp(); if (view.tab === 'watch') bindWatch(a);
   if (!S.mode && !askMode.done){ askMode.done = true; askMode(); }
 }
 const defaultPar = g => Math.max(0, g.pars.findIndex(p => p.r === 1 && !/Plate|Club|Rose|Gloves|Manufacturer/.test(p.n)));
@@ -802,6 +803,7 @@ function renderDash(){
   const rangeD = pts.length >= 2 ? pts[pts.length - 1].v - pts[0].v : null;
   const who = S.user && S.user !== 'ben' ? '@' + S.user : 'collector';
   const head = `<header class="top home"><div class="brand">${LOGO}<span>Cappd</span></div><button class="chip-streak" data-act="badges" aria-label="Streak and badges">${ICONS.fire}${(S.streak || {}).n || 1}</button>${modeSeg()}</header>
+  ${PW.loaded && pwUnseen() ? `<div class="banner" data-go="watch" role="button" style="cursor:pointer"><b>Price Watch:</b> ${pwUnseen()} new listing${pwUnseen() > 1 ? 's' : ''} at or under your max ›</div>` : ''}
   ${S.sampleCards ? `<div class="banner">This is a <b>sample collection</b> with made-up prices${pro() ? ' and a made-up value chart' : ''}. Import your own from <b>Me</b>.</div>` : ''}`;
   const chart = pts.length >= 2 ? chartHtml(pts) : `<div class="chart0">Your value chart starts today and fills in day by day.</div>`;
   const hero = `<section class="hero2"><div class="pitch" aria-hidden="true"></div><div class="hg">${greet()}, ${esc(who)}</div>
@@ -1193,7 +1195,7 @@ function renderMe(){
   <div class="btns"><button class="btn ghost" id="exp">${view.exp ? 'Hide' : 'Export data'}</button><button class="btn ghost" id="restore">Restore</button></div>
   ${view.exp ? `<textarea class="inp" id="expt" readonly style="margin-top:8px">${esc(JSON.stringify(S))}</textarea><div class="btns"><button class="btn" id="copyexp">Copy</button><button class="btn ghost" id="saveexp">Save as file</button></div>` : ''}
   ${view.rest ? `<textarea class="inp" id="restt" style="margin-top:8px" placeholder="Paste an export here"></textarea><button class="btn" id="restgo">Restore this backup</button>` : ''}</div>
-  <div class="prof"><b>Tools</b><button class="btn ghost" data-act="badges">Trophy cabinet</button><button class="btn ghost" data-go="hunt">Card Finder (pull registry)</button><button class="btn ghost" data-go="news">News</button><button class="btn ghost" data-go="grade">Grading calculator</button><button class="btn ghost" data-go="scan">Scan my collection for the pull registry</button></div>
+  <div class="prof"><b>Tools</b><button class="btn ghost" data-go="watch">Price Watch${PW.loaded && pwUnseen() ? ` · ${pwUnseen()} new` : ''}</button><button class="btn ghost" data-act="badges">Trophy cabinet</button><button class="btn ghost" data-go="hunt">Card Finder (pull registry)</button><button class="btn ghost" data-go="news">News</button><button class="btn ghost" data-go="grade">Grading calculator</button><button class="btn ghost" data-go="scan">Scan my collection for the pull registry</button></div>
   ${pro() ? `<div class="prof"><b>Card Finder points</b>
   <div class="sub" style="margin-top:6px">Username</div><input class="inp" id="uname" value="${esc(S.user)}" style="margin-top:6px">
   <div class="sub" style="margin-top:10px">GitHub username, so finds you share publicly count here</div><input class="inp" id="ghname" value="${esc(S.gh || '')}" placeholder="e.g. belipede" autocapitalize="off" autocorrect="off" style="margin-top:6px">
@@ -1273,6 +1275,8 @@ function bindApp(a){
   const cl = $('#clear'); if (cl) cl.onclick = () => { if (cl.dataset.armed){ localStorage.removeItem(KEY); location.hash = ''; location.reload(); } else { cl.dataset.armed = 1; cl.textContent = 'Tap again'; } };
 }
 
+/*__PRICE_WATCH__*/
+
 touchStreak();
 const h0 = location.hash.slice(1); if (ROUTES.includes(h0)) view.tab = h0;
 render();
@@ -1289,4 +1293,4 @@ async function refreshData(){
   if (changed && !typing && view.tab !== 'me' && view.tab !== 'grade') render();
 }
 refreshData();
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refreshData(); });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible'){ refreshData(); loadPW().then(ch => { if (ch && ['watch', 'home'].includes(view.tab)) render(); }); } });
