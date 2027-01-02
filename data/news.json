@@ -1,5 +1,5 @@
 {
-"pulled":"2027-01-01T19:51:41Z",
+"pulled":"2027-01-02T06:13:07Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -9,6 +9,404 @@
 "The Independent"
 ],
 "items":[
+{
+"k":"football",
+"t":"Moyes 'knows Everton DNA' - but can he stop their slump?",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+"d":"2027-01-01T23:51:39Z",
+"n":[
+"david",
+"defeat",
+"dna",
+"everton",
+"leeds",
+"moyes",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+"d":"2027-01-01T23:20:45Z",
+"n":[
+"calvert-lewin",
+"daniel",
+"english",
+"european",
+"everton",
+"farke",
+"leeds"
+]
+},
+{
+"k":"football",
+"t":"PL Predictions: How will your team fare this weekend?",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
+"d":"2027-01-01T23:20:00Z",
+"n":[
+"jones",
+"knows",
+"lewis",
+"pl",
+"predictions"
+]
+},
+{
+"k":"football",
+"t":"Key man Rice is Arsenal's 'thermostat', says Arteta",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+"d":"2027-01-01T23:17:56Z",
+"n":[
+"arsenal",
+"arteta",
+"declan",
+"key",
+"mikel",
+"rice"
+]
+},
+{
+"k":"football",
+"t":"My family received death threats - Calvert-Lewin",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+"d":"2027-01-01T23:00:55Z",
+"n":[
+"calvert-lewin",
+"dominic",
+"everton",
+"leeds",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Everton have been in more difficult positions before - Moyes",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+"d":"2027-01-01T22:55:23Z",
+"n":[
+"david",
+"everton",
+"moyes"
+]
+},
+{
+"k":"football",
+"t":"Transfer news LIVE: Man Utd plan revealed, Arsenal rival Chelsea for Scott, Liverpool update",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/transfer-news-live-man-utd-arsenal-liverpool-rashfrod-b3110543.html",
+"d":"2027-01-01T22:53:56Z",
+"n":[
+"arsenal",
+"chelsea",
+"live",
+"liverpool",
+"man",
+"scott",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"I'm happy to have Calvert-Lewin - Farke",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+"d":"2027-01-01T22:46:49Z",
+"n":[
+"calvert-lewin",
+"daniel",
+"dominic",
+"everton",
+"farke",
+"i'm",
+"leeds",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Dominic Calvert-Lewin haunts Everton as Leeds stroll to commanding win",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/leeds-everton-dominic-calvertlewin-daniel-farke-sean-longstaff-b3111202.html",
+"d":"2027-01-01T22:46:48Z",
+"n":[
+"calvert-lewin",
+"daniel",
+"dominic",
+"everton",
+"farke",
+"leeds",
+"longstaff",
+"noah",
+"okafor",
+"sean"
+]
+},
+{
+"k":"football",
+"t":"Leeds beat struggling Everton to jump into top four",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+"d":"2027-01-01T22:39:12Z",
+"n":[
+"calvert-lewin",
+"david",
+"dominic",
+"everton",
+"leeds",
+"moyes",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Premier League news: Maresca to make late keeper call, Arteta says Rice is ‘thermostat’",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
+"d":"2027-01-01T22:30:46Z",
+"n":[
+"arsenal",
+"arteta",
+"city",
+"continue",
+"donnarumma",
+"manchester",
+"maresca",
+"rice"
+]
+},
+{
+"k":"football",
+"t":"Leeds latest: Champions League hopes 'a reality' - but where will Leeds finish?",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2027-01-01T22:30:00Z",
+"n":[
+"leeds"
+]
+},
+{
+"k":"football",
+"t":"Arsenal latest: 'He changes the temperature' - Rice is our thermostat, says Arteta",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2027-01-01T22:30:00Z",
+"n":[
+"arsenal",
+"arteta",
+"rice"
+]
+},
+{
+"k":"football",
+"t":"Arteta: Saka closing in on Arsenal return against Ipswich",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
+"d":"2027-01-01T22:30:00Z",
+"n":[
+"arsenal",
+"arteta",
+"bukayo",
+"gunners",
+"ipswich",
+"mikel",
+"saka"
+]
+},
+{
+"k":"football",
+"t":"Aaron Ramsey starts Bristol City reign with defeat against in-form West Ham",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/bristol-city-west-ham-aaron-ramsey-result-championship-b3111203.html",
+"d":"2027-01-01T22:28:20Z",
+"n":[
+"aaron",
+"bristol",
+"city",
+"ham",
+"oxford",
+"ramsey",
+"robins",
+"west"
+]
+},
+{
+"k":"football",
+"t":"Everton latest: Redknapp concerned after 'abysmal' performance at Leeds",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+"d":"2027-01-01T22:20:00Z",
+"n":[
+"everton",
+"leeds",
+"redknapp"
+]
+},
+{
+"k":"football",
+"t":"Calvert-Lewin: Scoring against Everton was about more than football",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
+"d":"2027-01-01T22:17:00Z",
+"n":[
+"calvert-lewin",
+"dominic",
+"everton",
+"leeds",
+"scoring",
+"toffees"
+]
+},
+{
+"k":"football",
+"t":"Papers: Man Utd open talks for defender amid PSG interest",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk",
+"d":"2027-01-01T22:15:00Z",
+"n":[
+"man",
+"papers",
+"psg",
+"saturday",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"Leeds dominate Everton as Calvert-Lewin haunts former side",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
+"d":"2027-01-01T22:04:00Z",
+"n":[
+"calvert-lewin",
+"everton",
+"free",
+"highlights",
+"leeds",
+"to",
+"watch"
+]
+},
+{
+"k":"football",
+"t":"Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2027-01-01T22:00:00Z",
+"n":[
+"garnacho",
+"roma",
+"villa"
+]
+},
+{
+"k":"football",
+"t":"Chelsea latest: Alonso explains FPL ban for staff and players",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2027-01-01T22:00:00Z",
+"n":[
+"alonso",
+"chelsea",
+"fpl"
+]
+},
+{
+"k":"football",
+"t":"Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
+"d":"2027-01-01T22:00:00Z",
+"n":[
+"calvert-lewin",
+"dominic",
+"england",
+"everton",
+"james",
+"jordan",
+"leeds",
+"pickford",
+"trafford"
+]
+},
+{
+"k":"football",
+"t":"Burnley equal 2026 home win total with New Year’s Day comeback",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/burnley-sheffield-united-goals-score-result-championship-b3111173.html",
+"d":"2027-01-01T20:25:14Z",
+"n":[
+"burnley",
+"clarets",
+"day",
+"lincoln",
+"moor",
+"sheffield",
+"turf",
+"united",
+"year"
+]
+},
+{
+"k":"football",
+"t":"Turki Alalshikh in attendance at Derby amid prospective takeover",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/turki-alalshikh-derby-takeover-blackburn-result-b3111140.html",
+"d":"2027-01-01T20:19:24Z",
+"n":[
+"alalshikh",
+"blackburn",
+"derby",
+"park",
+"pride",
+"rams",
+"saudi",
+"turki"
+]
+},
+{
+"k":"football",
+"t":"Man Utd's Quansah interest dismissed - Saturday's gossip",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+"d":"2027-01-01T20:17:58Z",
+"n":[
+"ait-nouri",
+"city",
+"elliott",
+"england",
+"harvey",
+"hull",
+"jarell",
+"man",
+"manchester",
+"quansah",
+"rayan",
+"saturday",
+"united",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"Man Utd latest: Would you sell Amad to AC Milan? Have your say!",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2027-01-01T20:00:00Z",
+"n":[
+"ac",
+"amad",
+"man",
+"milan",
+"utd"
+]
+},
 {
 "k":"football",
 "t":"Leeds United v Everton: Premier League – live",
@@ -30,18 +428,6 @@
 "top",
 "turf",
 "united"
-]
-},
-{
-"k":"football",
-"t":"Chelsea latest: 'Roma in talks to sign Garnacho'",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2027-01-01T19:28:00Z",
-"n":[
-"chelsea",
-"garnacho",
-"roma"
 ]
 },
 {
@@ -115,7 +501,7 @@
 },
 {
 "k":"football",
-"t":"Transfer Centre LIVE! 'AC Milan and Man Utd begin Amad talks'",
+"t":"Transfer Centre LIVE! AC Milan approach Man Utd for Amad",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
 "d":"2027-01-01T18:30:00Z",
@@ -164,18 +550,19 @@
 "n":[
 "aidan",
 "brom",
+"burnley",
 "championship",
 "conway",
 "hellberg",
 "kim",
-"lincoln",
 "middlesbrough",
 "morris",
-"norwich",
 "preston",
+"sheffield",
 "stoke",
 "teessiders",
 "tommy",
+"united",
 "west"
 ]
 },
@@ -191,23 +578,6 @@
 "mamelodi",
 "sales",
 "sundowns"
-]
-},
-{
-"k":"football",
-"t":"Turki Alalshikh in attendance at Derby amid prospective takeover",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/turki-alalshikh-derby-takeover-blackburn-result-b3111140.html",
-"d":"2027-01-01T17:43:21Z",
-"n":[
-"alalshikh",
-"blackburn",
-"derby",
-"park",
-"pride",
-"rams",
-"saudi",
-"turki"
 ]
 },
 {
@@ -412,21 +782,6 @@
 },
 {
 "k":"football",
-"t":"FNF Prediction: A slow burner but Leeds to go marching on?",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
-"d":"2027-01-01T15:00:00Z",
-"n":[
-"fnf",
-"jones",
-"knows",
-"leeds",
-"lewis",
-"prediction"
-]
-},
-{
-"k":"football",
 "t":"Servais double steers Millwall past Wolves",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/report/560791",
@@ -440,34 +795,6 @@
 "servais",
 "sky",
 "wolves"
-]
-},
-{
-"k":"football",
-"t":"Transfer news LIVE: Man Utd plan revealed, Arsenal rival Chelsea for Scott, Liverpool update",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/transfer-news-live-man-utd-arsenal-liverpool-rashfrod-b3110543.html",
-"d":"2027-01-01T14:03:30Z",
-"n":[
-"arsenal",
-"chelsea",
-"live",
-"liverpool",
-"man",
-"scott",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Man Utd latest: Poch will think long term with transfer window dealings",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2027-01-01T14:02:00Z",
-"n":[
-"man",
-"poch",
-"utd"
 ]
 },
 {
@@ -543,22 +870,6 @@
 "brighton",
 "charlton",
 "solly"
-]
-},
-{
-"k":"football",
-"t":"Premier League news: Maresca to make late keeper call, Alonso on fantasy football ban",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
-"d":"2027-01-01T13:00:19Z",
-"n":[
-"alonso",
-"city",
-"continue",
-"donnarumma",
-"fpl",
-"manchester",
-"maresca"
 ]
 },
 {
@@ -1008,18 +1319,6 @@
 },
 {
 "k":"football",
-"t":"Everton latest: Offer made for Espanyol striker",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-"d":"2026-12-31T17:00:00Z",
-"n":[
-"espanyol",
-"everton",
-"offer"
-]
-},
-{
-"k":"football",
 "t":"Parkinson on setting standards that help Wrexham's Premier League bid",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/news/11095/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
@@ -1030,19 +1329,6 @@
 "phil",
 "we're",
 "wrexham"
-]
-},
-{
-"k":"football",
-"t":"Villa latest: 'Club appeal against Mings' red card in Liverpool loss'",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2026-12-31T16:57:00Z",
-"n":[
-"club",
-"liverpool",
-"mings",
-"villa"
 ]
 },
 {
@@ -1306,18 +1592,6 @@
 "championships",
 "make",
 "sport"
-]
-},
-{
-"k":"football",
-"t":"Arsenal latest: Should Dowman start more for Gunners?",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2026-12-31T12:38:00Z",
-"n":[
-"arsenal",
-"dowman",
-"gunners"
 ]
 },
 {
@@ -3815,18 +4089,6 @@
 },
 {
 "k":"football",
-"t":"Leeds latest: Farke not willing to talk Europe until his side hit 40 points",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2026-12-29T22:17:00Z",
-"n":[
-"europe",
-"farke",
-"leeds"
-]
-},
-{
-"k":"football",
 "t":"Rulli earns Man City draw with Everton after replacing Donnarumma",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/everton-vs-manchester-city/report/559617",
@@ -6164,284 +6426,21 @@
 ]
 },
 {
-"k":"football",
-"t":"Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-27T19:13:56Z",
+"k":"cards",
+"t":"2026 Panini Flawless FIFA World Cup Soccer Review: Is It Worth $13,500?",
+"s":"Cardlines",
+"u":"https://cardlines.com/2026-panini-flawless-fifa-world-cup-soccer/",
+"d":"2027-01-02T03:21:52Z",
+"tag":"Panini",
 "n":[
-"forest",
-"glasner",
-"man",
-"manchester",
-"nottingham",
-"oliver",
-"set",
-"trafford",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Manchester United off bottom after Tielemans and Rashford floor Nottingham Forest",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
-"d":"2026-12-27T18:40:31Z",
-"n":[
-"amorim",
-"continue",
-"everton",
-"forest",
-"manchester",
-"marcus",
-"mauricio",
-"nottingham",
-"pochettino",
-"rashford",
-"ruben",
-"tielemans",
-"trafford",
-"united",
-"wythenshawe"
-]
-},
-{
-"k":"football",
-"t":"Rashford scores as Man Utd beat Forest to rise out of relegation zone",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/watch/video/13627915/manchester-united-2-0-nottingham-forest-premier-league-highlights",
-"d":"2026-12-27T18:31:00Z",
-"n":[
-"forest",
-"highlights",
-"man",
-"manchester",
-"nottingham",
-"rashford",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Rashford to the rescue as Man Utd win to move out of drop zone",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
-"d":"2026-12-27T18:30:00Z",
-"n":[
-"forest",
-"man",
-"manchester",
-"marcus",
-"nottingham",
-"rashford",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Man United v Nottingham Forest LIVE: Tielemans and Rashford lift Red Devils off bottom in crucial win",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/manchester-united-nottingham-forest-live-stream-score-premier-league-result-b3108833.html",
-"d":"2026-12-27T18:26:29Z",
-"n":[
-"devils",
-"forest",
-"live",
-"man",
-"nottingham",
-"pochettino",
-"rashford",
-"red",
-"tielemans",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Joao Pedro among world's best, says Alonso... but is striker injured again?",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
-"d":"2026-12-27T17:13:00Z",
-"n":[
-"alonso",
-"chelsea",
-"coventry",
-"joao",
-"pedro",
-"xabi"
-]
-},
-{
-"k":"football",
-"t":"Xabi Alonso reveals new Joao Pedro injury issue after Chelsea hat-trick",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/joao-pedro-injury-update-chelsea-xabi-alonso-coventry-b3108861.html",
-"d":"2026-12-27T16:45:59Z",
-"n":[
-"alonso",
-"blues",
-"chelsea",
-"city",
-"coventry",
-"joao",
-"pedro",
-"xabi"
-]
-},
-{
-"k":"football",
-"t":"Joao Pedro magic downs Coventry to show Chelsea’s true potential",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/coventry-chelsea-result-joao-pedro-hat-trick-highlights-b3108855.html",
-"d":"2026-12-27T16:36:42Z",
-"n":[
-"alonso",
-"aston",
-"blues",
-"brazilian",
-"chelsea",
-"coventry",
-"frank",
-"joao",
-"lampard",
-"pedro",
-"sky",
-"villa",
-"xabi"
-]
-},
-{
-"k":"football",
-"t":"Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-27T16:20:12Z",
-"n":[
-"altena",
-"edinburgh",
-"english",
-"hearts",
-"hibernian",
-"hibs",
-"jordi",
-"tom",
-"x-factor"
-]
-},
-{
-"k":"football",
-"t":"Joao Pedro scores hat-trick as Chelsea see off Coventry",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/watch/video/13627883/coventry-1-3-chelsea-premier-league-highlights",
-"d":"2026-12-27T16:11:00Z",
-"n":[
-"chelsea",
-"coventry",
-"highlights",
-"joao",
-"pedro"
-]
-},
-{
-"k":"football",
-"t":"João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
-"d":"2026-12-27T16:07:39Z",
-"n":[
-"alonso",
-"brazilian",
-"chelsea",
-"coventry",
-"joao",
-"pedro",
-"xabi"
-]
-},
-{
-"k":"football",
-"t":"Joao Pedro hat-trick guides Chelsea to win at Coventry",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
-"d":"2026-12-27T16:00:00Z",
-"n":[
-"arena",
-"cbs",
-"chelsea",
-"city",
-"coventry",
-"joao",
-"pedro"
-]
-},
-{
-"k":"football",
-"t":"Joao Pedro suffers injury scare but issues two word reaction on hat-trick return",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/joao-pedro-chelsea-injury-hat-trick-goals-latest-b3108843.html",
-"d":"2026-12-27T15:57:04Z",
-"n":[
-"blues",
-"joao",
-"pedro"
-]
-},
-{
-"k":"football",
-"t":"Reaction as Hearts edge by Hibs in Edinburgh derby",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sounds/play/p0pwb7xc?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-27T15:31:00Z",
-"n":[
-"edinburgh",
-"gordon",
-"hearts",
-"hibs",
-"premiership",
-"reaction",
-"richard",
-"scottish"
-]
-},
-{
-"k":"football",
-"t":"Jordi Altena cracker downs Hibernian as Hearts close gap to Celtic",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/hearts-hibernian-result-highlights-jordi-altena-goal-b3108829.html",
-"d":"2026-12-27T15:07:27Z",
-"n":[
-"altena",
-"celtic",
-"edinburgh",
-"hearts",
-"hibernian",
-"jordi"
-]
-},
-{
-"k":"football",
-"t":"Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
-"d":"2026-12-27T14:47:35Z",
-"n":[
-"altena",
-"braga",
-"celtic",
-"claudio",
-"dutch",
-"edinburgh",
-"hearts",
-"hibernian",
-"hibs",
-"jordi",
-"rangers",
-"scottish",
-"win"
+"but",
+"cardlines",
+"fifa",
+"flawless",
+"panini",
+"review",
+"world",
+"worth"
 ]
 },
 {
