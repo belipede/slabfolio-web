@@ -1,5 +1,5 @@
 {
-"pulled":"2027-01-02T06:13:07Z",
+"pulled":"2027-01-02T13:45:34Z",
 "sources":[
 "BBC Sport",
 "Cardboard Connection",
@@ -9,6 +9,434 @@
 "The Independent"
 ],
 "items":[
+{
+"k":"football",
+"t":"Brighton v Man United LIVE: Visitors back level after crazy five minutes with three goals",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/man-utd-brighton-live-score-stream-premier-league-result-b3111303.html",
+"d":"2027-01-02T13:42:56Z",
+"n":[
+"brighton",
+"live",
+"man",
+"manchester",
+"united",
+"visitors"
+]
+},
+{
+"k":"football",
+"t":"Rafael Benítez makes shock return as Ipswich manager; Fleetwood say Neal sacked for ‘discriminatory behaviour’ – matchday live",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+"d":"2027-01-02T13:34:55Z",
+"n":[
+"alex",
+"answers",
+"benitez",
+"bruno",
+"declan",
+"dijk",
+"email",
+"fernandes",
+"fleetwood",
+"gmt",
+"ipswich",
+"latest",
+"neal",
+"rafael",
+"rice",
+"seven",
+"so",
+"today",
+"top",
+"van",
+"virgil"
+]
+},
+{
+"k":"football",
+"t":"Brighton v Manchester United: Premier League – live",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
+"d":"2027-01-02T13:33:52Z",
+"n":[
+"barry",
+"brighton",
+"follow",
+"gmt",
+"instagram",
+"mail",
+"manchester",
+"mauricio",
+"pochettino",
+"table",
+"united"
+]
+},
+{
+"k":"football",
+"t":"Arsenal v Ipswich Town, Liverpool v Coventry City, and more: Premier League – live",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/live/2027/jan/02/arsenal-ipswich-town-liverpool-coventry-city-premier-league-live",
+"d":"2027-01-02T13:30:49Z",
+"n":[
+"arsenal",
+"benitez",
+"brentford",
+"city",
+"clockwatch",
+"continue",
+"coventry",
+"crystal",
+"follow",
+"forest",
+"fulham",
+"gmt",
+"goals",
+"hull",
+"instagram",
+"ipswich",
+"liverpool",
+"mail",
+"nottingham",
+"palace",
+"scott",
+"sunderland",
+"table",
+"town",
+"welcome"
+]
+},
+{
+"k":"football",
+"t":"Nottingham Forest vs Fulham team news LIVE!",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/nottingham-forest-vs-fulham/live/559632",
+"d":"2027-01-02T13:30:00Z",
+"n":[
+"forest",
+"fulham",
+"live",
+"nottingham"
+]
+},
+{
+"k":"football",
+"t":"Brentford vs Crystal Palace team news LIVE!",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/brentford-vs-crystal-palace/live/559626",
+"d":"2027-01-02T13:30:00Z",
+"n":[
+"brentford",
+"crystal",
+"live",
+"palace"
+]
+},
+{
+"k":"football",
+"t":"Benitez appointed as Ipswich boss",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+"d":"2027-01-02T12:48:39Z",
+"n":[
+"benitez",
+"ipswich",
+"rafael",
+"town"
+]
+},
+{
+"k":"football",
+"t":"Transfer news LIVE: Man Utd eye two centre-backs, Juve reject bid for Arsenal target, Liverpool update",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/transfer-news-live-man-utd-arsenal-liverpool-rashfrod-b3111255.html",
+"d":"2027-01-02T12:41:09Z",
+"n":[
+"arsenal",
+"juve",
+"live",
+"liverpool",
+"man",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"Fleetwood terminated Harrison Neal contract due to ‘discriminatory behaviour’",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/harrison-neal-fleetwood-cheltenham-contract-terminated-b3111304.html",
+"d":"2027-01-02T12:36:35Z",
+"n":[
+"cheltenham",
+"eve",
+"fleetwood",
+"harrison",
+"neal",
+"two",
+"year"
+]
+},
+{
+"k":"football",
+"t":"Fleetwood fired Neal for 'discriminatory behaviour'",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o?at_medium=RSS&at_campaign=rss",
+"d":"2027-01-02T12:29:50Z",
+"n":[
+"fleetwood",
+"harrison",
+"neal",
+"town",
+"two"
+]
+},
+{
+"k":"football",
+"t":"'Flabbergasted!' - Merse reacts to Ipswich's Benitez appointment",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/watch/video/13629335/rafa-benitez-paul-merson-reacts-to-ipswichs-appointment-of-former-liverpool-boss",
+"d":"2027-01-02T12:11:00Z",
+"n":[
+"benitez",
+"flabbergasted",
+"ipswich",
+"merse",
+"merson",
+"paul",
+"rafa"
+]
+},
+{
+"k":"football",
+"t":"Rafael Benitez makes bombshell Premier League return as new Ipswich manager",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/rafael-benitez-ipswich-town-new-manager-b3111288.html",
+"d":"2027-01-02T11:31:13Z",
+"n":[
+"benitez",
+"boys",
+"ipswich",
+"portman",
+"rafael",
+"road",
+"spanish",
+"tractor"
+]
+},
+{
+"k":"football",
+"t":"Man Utd latest: Pochettino without 10 first-team players for Brighton game",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+"d":"2027-01-02T11:30:00Z",
+"n":[
+"brighton",
+"man",
+"pochettino",
+"utd"
+]
+},
+{
+"k":"football",
+"t":"'What? Is this a joke?!' - O'Hara's HILARIOUS live reaction to Benitez's appointment",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/watch/video/13629329/rafael-benitez-jamie-ohara-left-stunned-at-ipswich-announcement-of-new-manager",
+"d":"2027-01-02T11:15:00Z",
+"n":[
+"alan",
+"benitez",
+"clinton",
+"everton",
+"hilarious",
+"ipswich",
+"jamie",
+"liverpool",
+"morrison",
+"o'hara",
+"pardew",
+"rafa"
+]
+},
+{
+"k":"football",
+"t":"Ipswich reject Forest's bid for defender Davis",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo?at_medium=RSS&at_campaign=rss",
+"d":"2027-01-02T11:11:40Z",
+"n":[
+"davis",
+"forest",
+"ipswich",
+"leif",
+"nottingham",
+"town"
+]
+},
+{
+"k":"football",
+"t":"WILD! Three goals in four mins as Man Utd level at Brighton LIVE!",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/live/559627",
+"d":"2027-01-02T11:00:00Z",
+"n":[
+"brighton",
+"live",
+"man",
+"three",
+"utd",
+"wild"
+]
+},
+{
+"k":"football",
+"t":"Ipswich appoint Benitez as manager",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/news/11095/13626924/rafa-benitez-appointed-ipswich-head-coach-on-contract-until-2029-following-gary-oneil-sacking",
+"d":"2027-01-02T11:00:00Z",
+"n":[
+"benitez",
+"ipswich",
+"rafa"
+]
+},
+{
+"k":"football",
+"t":"Leeds star Dominic Calvert-Lewin admits goal against Everton ‘extra special’ after death threats",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/leeds-dominic-calvert-lewin-everton-death-threats-b3111282.html",
+"d":"2027-01-02T10:46:31Z",
+"n":[
+"calvert-lewin",
+"dominic",
+"elland",
+"england",
+"everton",
+"leeds",
+"road",
+"whites"
+]
+},
+{
+"k":"football",
+"t":"Liverpool vs Coventry team news LIVE!",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/liverpool-vs-coventry-city/live/559630",
+"d":"2027-01-02T10:00:00Z",
+"n":[
+"coventry",
+"live",
+"liverpool"
+]
+},
+{
+"k":"football",
+"t":"'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+"d":"2027-01-02T09:26:07Z",
+"n":[
+"pulis",
+"tony"
+]
+},
+{
+"k":"football",
+"t":"Brazil is ready to welcome you to the Women’s World Cup: it will be one big party | Júlia Belas Trindade",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2027/jan/02/brazil-welcome-party-2027-womens-world-cup",
+"d":"2027-01-02T08:00:44Z",
+"n":[
+"belas",
+"brazil",
+"even",
+"julia",
+"trindade",
+"women",
+"world"
+]
+},
+{
+"k":"football",
+"t":"Old Firm clash pits beleaguered O’Neill against merry McInnes at Ibrox",
+"s":"The Guardian",
+"u":"https://www.theguardian.com/football/2027/jan/02/old-firm-celtic-rangers-martin-oneill-derek-mcinnes-ibrox",
+"d":"2027-01-02T08:00:44Z",
+"n":[
+"celtic",
+"derek",
+"firm",
+"glasgow",
+"ibrox",
+"martin",
+"mcinnes",
+"meanwhile",
+"neill",
+"ran",
+"rangers",
+"seldom"
+]
+},
+{
+"k":"football",
+"t":"After Xabi Alonso’s rollercoaster six months, Chelsea have a route to redemption",
+"s":"The Independent",
+"u":"https://www.independent.co.uk/sport/football/chelsea-xabi-alonso-season-review-blueco-b3109697.html",
+"d":"2027-01-02T07:00:00Z",
+"n":[
+"alonso",
+"blueco",
+"chelsea",
+"comment",
+"xabi"
+]
+},
+{
+"k":"football",
+"t":"Who am I? Plus today's other quizzes",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
+"d":"2027-01-02T06:37:08Z",
+"n":[
+"am",
+"brainteaser",
+"five",
+"plus",
+"test"
+]
+},
+{
+"k":"football",
+"t":"'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+"d":"2027-01-02T06:33:31Z",
+"n":[
+"arsenal",
+"cesc",
+"europe",
+"fabregas",
+"i'm",
+"now"
+]
+},
+{
+"k":"football",
+"t":"Cesc Fabregas: Arsenal, Chelsea & his managerial ambitions",
+"s":"BBC Sport",
+"u":"https://www.bbc.co.uk/sounds/play/p0pvfhf4?at_medium=RSS&at_campaign=rss",
+"d":"2027-01-02T00:00:00Z",
+"n":[
+"arsenal",
+"cesc",
+"chelsea",
+"fabregas",
+"la",
+"london",
+"masia"
+]
+},
 {
 "k":"football",
 "t":"Moyes 'knows Everton DNA' - but can he stop their slump?",
@@ -33,11 +461,9 @@
 "d":"2027-01-01T23:20:45Z",
 "n":[
 "calvert-lewin",
-"daniel",
 "english",
 "european",
 "everton",
-"farke",
 "leeds"
 ]
 },
@@ -238,19 +664,19 @@
 },
 {
 "k":"football",
-"t":"Everton latest: Redknapp concerned after 'abysmal' performance at Leeds",
+"t":"Everton latest: O'Hara fears 'no encouraging signs' for Toffees",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
 "d":"2027-01-01T22:20:00Z",
 "n":[
 "everton",
-"leeds",
-"redknapp"
+"o'hara",
+"toffees"
 ]
 },
 {
 "k":"football",
-"t":"Calvert-Lewin: Scoring against Everton was about more than football",
+"t":"Calvert-Lewin: My family received death threats after Everton exit",
 "s":"Sky Sports",
 "u":"https://www.skysports.com/football/news/11095/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
 "d":"2027-01-01T22:17:00Z",
@@ -259,7 +685,6 @@
 "dominic",
 "everton",
 "leeds",
-"scoring",
 "toffees"
 ]
 },
@@ -390,20 +815,6 @@
 "rayan",
 "saturday",
 "united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Man Utd latest: Would you sell Amad to AC Milan? Have your say!",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-"d":"2027-01-01T20:00:00Z",
-"n":[
-"ac",
-"amad",
-"man",
-"milan",
 "utd"
 ]
 },
@@ -778,6 +1189,18 @@
 "spurs",
 "trabzonspor",
 "turkey"
+]
+},
+{
+"k":"football",
+"t":"Ipswich latest: 'An honour' - Benitez on his shock Town appointment",
+"s":"Sky Sports",
+"u":"https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+"d":"2027-01-01T14:27:00Z",
+"n":[
+"benitez",
+"ipswich",
+"town"
 ]
 },
 {
@@ -3596,18 +4019,6 @@
 },
 {
 "k":"football",
-"t":"Ipswich latest: Aluko set to take charge for Arsenal visit",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-"d":"2026-12-30T11:00:00Z",
-"n":[
-"aluko",
-"arsenal",
-"ipswich"
-]
-},
-{
-"k":"football",
 "t":"Fifa said NI players needed British passport in 2006",
 "s":"BBC Sport",
 "u":"https://www.bbc.co.uk/sport/football/articles/c8wyydpyw7gqo?at_medium=RSS&at_campaign=rss",
@@ -5999,430 +6410,6 @@
 "kai",
 "mikel",
 "palace"
-]
-},
-{
-"k":"football",
-"t":"Thomas Frank insists Arsenal’s goal against Palace should have been disallowed: ‘We need more cameras’",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/kai-havertz-goal-arsenal-crystal-palace-var-thomas-frank-b3108923.html",
-"d":"2026-12-27T22:03:51Z",
-"n":[
-"arsenal",
-"frank",
-"havertz",
-"kai",
-"palace",
-"thomas"
-]
-},
-{
-"k":"football",
-"t":"Keane: 'Complacent' Arsenal slacking and giving teams hope",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points",
-"d":"2026-12-27T22:00:00Z",
-"n":[
-"arsenal",
-"complacent",
-"crystal",
-"keane",
-"palace",
-"roy"
-]
-},
-{
-"k":"football",
-"t":"Papers: Inter Milan to offer Donnarumma a Man City exit?",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
-"d":"2026-12-27T22:00:00Z",
-"n":[
-"city",
-"donnarumma",
-"inter",
-"man",
-"milan",
-"monday",
-"papers"
-]
-},
-{
-"k":"football",
-"t":"Arsenal goal was handball - Frank",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-27T21:50:12Z",
-"n":[
-"arsenal",
-"crystal",
-"frank",
-"palace",
-"park",
-"selhurst",
-"thomas"
-]
-},
-{
-"k":"football",
-"t":"Arteta unhappy with 'messy' Arsenal performance",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-27T21:50:09Z",
-"n":[
-"arsenal",
-"arteta",
-"crystal",
-"mikel",
-"palace",
-"park",
-"selhurst"
-]
-},
-{
-"k":"football",
-"t":"Disasi header earns Palace deserved draw against Arsenal",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-27T21:32:28Z",
-"n":[
-"arsenal",
-"crystal",
-"disasi",
-"palace",
-"park",
-"selhurst"
-]
-},
-{
-"k":"football",
-"t":"Rashford scores stunner as Man Utd beat Forest",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-27T21:32:23Z",
-"n":[
-"forest",
-"man",
-"manchester",
-"nottingham",
-"rashford",
-"trafford",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Joao Pedro scores hat-trick as Chelsea win at Coventry",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-27T21:32:14Z",
-"n":[
-"chelsea",
-"coventry",
-"joao",
-"league",
-"pedro"
-]
-},
-{
-"k":"football",
-"t":"'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-27T21:32:06Z",
-"n":[
-"chelsea",
-"fantasy",
-"fpl",
-"joao",
-"lethal",
-"morgan",
-"pedro",
-"rogers"
-]
-},
-{
-"k":"football",
-"t":"'I hate myself today' - Glasner 'upset' at Man Utd goals",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-27T21:30:29Z",
-"n":[
-"forest",
-"glasner",
-"man",
-"manchester",
-"nottingham",
-"oliver",
-"sunday",
-"trafford",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"A rare win - but who rated highest for Man Utd against Nottm Forest?",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-27T21:30:23Z",
-"n":[
-"forest",
-"man",
-"manchester",
-"marcus",
-"nottingham",
-"nottm",
-"rashford",
-"tielemans",
-"trafford",
-"united",
-"utd",
-"youri"
-]
-},
-{
-"k":"football",
-"t":"Palace latest: Frank disagrees with 'inconclusive' VAR call for Havertz goal",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-"d":"2026-12-27T21:30:00Z",
-"n":[
-"frank",
-"havertz",
-"palace",
-"var"
-]
-},
-{
-"k":"football",
-"t":"Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
-"d":"2026-12-27T21:25:36Z",
-"n":[
-"arsenal",
-"because",
-"crystal",
-"disasi",
-"havertz",
-"palace",
-"then"
-]
-},
-{
-"k":"football",
-"t":"Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-27T21:11:37Z",
-"n":[
-"man",
-"manchester",
-"marcus",
-"rashford",
-"simon",
-"stone",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-27T21:09:17Z",
-"n":[
-"arsenal",
-"crystal",
-"disasi",
-"palace",
-"park",
-"selhurst",
-"tzolis"
-]
-},
-{
-"k":"football",
-"t":"Disasi punishes wasteful Arsenal as Palace fightback for late draw",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/watch/video/13627946/crystal-palace-1-1-arsenal-premier-league-highlights",
-"d":"2026-12-27T21:05:00Z",
-"n":[
-"arsenal",
-"crystal",
-"disasi",
-"highlights",
-"palace"
-]
-},
-{
-"k":"football",
-"t":"Crystal Palace fight back to frustrate Arsenal in draw",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
-"d":"2026-12-27T21:00:00Z",
-"n":[
-"arsenal",
-"crystal",
-"palace",
-"park",
-"selhurst"
-]
-},
-{
-"k":"football",
-"t":"Inter weigh up Donnarumma move - Monday's gossip",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-27T20:48:13Z",
-"n":[
-"arsenal",
-"city",
-"de",
-"donnarumma",
-"gianluigi",
-"inter",
-"juventus",
-"kenan",
-"koni",
-"liverpool",
-"manchester",
-"milan",
-"monday",
-"winter",
-"yildiz"
-]
-},
-{
-"k":"football",
-"t":"'Embarrassing...should be a RED' - Gary Neville slams players for exaggerating contact",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/watch/video/13627939/gary-neville-slams-players-for-exaggerating-contact-and-suggests-red-card-as-punishment",
-"d":"2026-12-27T20:39:00Z",
-"n":[
-"embarrassing",
-"gary",
-"neville",
-"red"
-]
-},
-{
-"k":"football",
-"t":"Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
-"d":"2026-12-27T20:35:27Z",
-"n":[
-"bayern",
-"england",
-"forest",
-"manchester",
-"marcus",
-"mauricio",
-"munich",
-"nottingham",
-"pochettino",
-"rashford",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Mauricio Pochettino gives verdict on Marcus Rashford’s Man United future",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/mauricio-pochettino-marcus-rashford-manchester-united-future-transfer-latest-b3108897.html",
-"d":"2026-12-27T20:31:05Z",
-"n":[
-"bayern",
-"man",
-"marcus",
-"mauricio",
-"munich",
-"pochettino",
-"rashford",
-"trafford",
-"united"
-]
-},
-{
-"k":"football",
-"t":"Manchester United face up to pressure and offer hope of survival",
-"s":"The Independent",
-"u":"https://www.independent.co.uk/sport/football/manchester-united-nottingham-forest-goals-premier-league-result-mauricio-pochettino-b3108894.html",
-"d":"2026-12-27T19:50:17Z",
-"n":[
-"devils",
-"forest",
-"man",
-"manchester",
-"mauricio",
-"nottingham",
-"pochettino",
-"red",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
-"s":"The Guardian",
-"u":"https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
-"d":"2026-12-27T19:37:18Z",
-"n":[
-"amid",
-"dreams",
-"fernandes",
-"forest",
-"freedom",
-"manchester",
-"nottingham",
-"pochettino",
-"rashford",
-"theatre",
-"trafford",
-"united",
-"unwin"
-]
-},
-{
-"k":"football",
-"t":"Poch says Rashford Man Utd exit 'not on the table' amid Bayern interest",
-"s":"Sky Sports",
-"u":"https://www.skysports.com/football/news/11095/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
-"d":"2026-12-27T19:36:00Z",
-"n":[
-"bayern",
-"man",
-"manchester",
-"marcus",
-"mauricio",
-"munich",
-"poch",
-"pochettino",
-"rashford",
-"rashord",
-"united",
-"utd"
-]
-},
-{
-"k":"football",
-"t":"Pochettino 'so happy' with win over Forest",
-"s":"BBC Sport",
-"u":"https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
-"d":"2026-12-27T19:14:52Z",
-"n":[
-"forest",
-"manchester",
-"mauricio",
-"nottingham",
-"pochettino",
-"trafford",
-"united"
 ]
 },
 {
